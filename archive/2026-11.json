@@ -1,5 +1,209 @@
 [
  {
+  "date": "2026-11-23",
+  "sent_at": "06:32",
+  "news": [
+   {
+    "title": "LG유플러스, AI 사업 성과 확대 중심 조직개편 단행",
+    "url": "https://www.epnc.co.kr/news/articleView.html?idxno=410116",
+    "source": "테크월드",
+    "pub_date": "26.11.22",
+    "section": "hr",
+    "so_what": "AI 사업 확대 조직개편, 계열사 IT 인력 재배치 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GOGJFSS1jTm5XRHFpYkx0eHNaSmhDbVRkem44dDN1R2E4S0R5MXkwQ1BPUnFRbXM5QmUyMlBjZTYwVWxRT0U2RFRzcXk1a0c3R2lPYzVsMkZKWW96NkNxMU03dS15ak55?oc=5"
+   },
+   {
+    "title": "중소기업 96% \"신입사원 1년내 퇴사 경험\"…인센티브 강화 필요",
+    "url": "https://www.mt.co.kr/amp/industry/2026/11/22/2026112209505038785",
+    "source": "머니투데이",
+    "pub_date": "26.11.22",
+    "section": "hr",
+    "so_what": "중소기업 신입 조기퇴사 실태, 계열사 신입 리텐션 설계 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pWXg2LXF3Rlp1bEgzUUFBRXZ6ZjZwbERrMEtDa05JUTRLOTFNMGlub0lFVXZUS1ozMGRVYTBGNEtrQ1NMOUlVUUljNGVQcTQ4c1BVTHNuR1YyeGp4ekR0VlJBQllIV2lhd1NlZVpSZzFpQdIBckFVX3lxTE5pWXg2LXF3Rlp1bEgzUUFBRXZ6ZjZwbERrMEtDa05JUTRLOTFNMGlub0lFVXZUS1ozMGRVYTBGNEtrQ1NMOUlVUUljNGVQcTQ4c1BVTHNuR1YyeGp4ekR0VlJBQllIV2lhd1NlZVpSZzFpQQ?oc=5"
+   },
+   {
+    "title": "한국 남녀 임금 격차 여전히 OECD 최대…여성이 28% 적어",
+    "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1443352",
+    "source": "연합뉴스 한민족센터",
+    "pub_date": "26.11.23",
+    "section": "hr",
+    "so_what": "남녀 임금격차 OECD 최대 수준, 보상 공시·formation 점검 근거",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zWDJoN3RpOC00SHQzRFZ3NElpQ01McUlDQ2k4bHVVUk11TkwzMzVIaEFNYnhWeXM0RHZXTUZFenRUaFR0M21VZjhmcU9KRmdKR0RHTEZTTWt0NFpPY0hqNE5sdnI5c051UkJSY2Vkd09DTEc0?oc=5"
+   },
+   {
+    "title": "보안담당자 82.1% “AI 취약점 탐색·공격 자동화 가장 우려”…생성형 AI 관리도 과제",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209654",
+    "source": "데일리시큐",
+    "pub_date": "26.11.22",
+    "section": "hr",
+    "so_what": "AI 공격 자동화 우려 82.1%, 계열사 보안인력 역량 점검 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xNm40elVQc05zeTdDS2p0NlR5U3dpWlJfUTc0Sk9MYjNzV2ZNUzZfNFlac3JYT1dWUktwS0pfeG9aelh6cHJvZGprejREZlRIUGhpdExUYnJZNlV0TWhHbVNYWXZWLWd2dm1KUg?oc=5"
+   },
+   {
+    "title": "혁신형 제약기업 35곳 내년 재인증...R&D 투자 넘어 개발 성과 평가",
+    "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=302260",
+    "source": "파이낸셜포스트",
+    "pub_date": "26.11.21",
+    "section": "hr",
+    "so_what": "제약사 재인증 평가 기준 변화, 바이오 계열사 R&D 성과지표 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mRHd6Tk53dkRxaDdoclc5R290dFlwZkVGY0FXSTJ5Qml3Tzg5SmlYQTNNOW81MXc5ak5pR0dxS2R5OHdRQ2otWkRWSTh3MkRHa3FEbUFlQlA4NFF3YllRMUJBUFgtWG90T2d4cF9OMzlVMUFM?oc=5"
+   },
+   {
+    "title": "4분 만에 후보자 탐색부터 연락까지… 스태핑 AI 에이전트, 채용 전 과정을 삼키다",
+    "url": "https://www.outsourcing.co.kr/news/articleView.html?idxno=204411",
+    "source": "아웃소싱타임스",
+    "pub_date": "26.11.23",
+    "section": "hr",
+    "so_what": "AI 채용 에이전트 도입 사례, 그룹 채용 프로세스 효율화 검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xTUU4WlJMYm56SzJDX3IwV19TZUNNNDRBQ2M0UDVWVlYtUElVYnI5b3c4MU1HM05FMWl3T0FrTnljdEJMcVZ4b21TZzQ1ZXBZdnRZaDlRTDQ1NFpVMkxxd2hMNzFUZEFvSTRGZVM4YlJ4dw?oc=5"
+   },
+   {
+    "title": "세무서 전화상담 절반 이상 AI가 처리…OECD, 한국 사례 소개",
+    "url": "https://stock.mk.co.kr/news/view/1203814",
+    "source": "매일경제 마켓",
+    "pub_date": "26.11.23",
+    "section": "ai_tech",
+    "so_what": "공공 AI 상담 대체율 사례, 고객센터 AI 전환 효과 검토 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LQVJOSmM2NGRZa2l1TzJSXzJWc1c3UDFTdTRtQm5PUnc4T2d3Nm9Ja2QzMTFSSTU4NkFPZ0c0RWoyMFMyVWN6YXNWVEdEeTFlY0E?oc=5"
+   },
+   {
+    "title": "화웨이 “AI 은행 전환, 성능보다 업무 재설계가 핵심”",
+    "url": "https://www.insnews.co.kr/news/articleView.html?idxno=93896",
+    "source": "한국보험신문",
+    "pub_date": "26.11.23",
+    "section": "ai_tech",
+    "so_what": "금융권 AI 전환은 업무 재설계가 핵심, 저축은행·증권 적용 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04ZXp3c2VtUVMzdFAyX0l0WE5CSXB1V1R3STVzazRCUGdJQXNNNFQ0VnlJU0pidnJ0NDFsUDluY1hIbjlOd1dhandLRS1kZldRYnltdC1tV1ZtY1B0ZG5tODdTV0I2MnN4MG000gFvQVVfeXFMTUx1REhoYnB3RnZESjhwaWtxdDg5Yi1ycTdBZjZvSVZrVTh1WFljeDdITVZTbC1GY3dUMnBsU05uQkp0ek9tN0k3dXpWZGpyODNWUmRGSk9nM0tod1BDSzRHWGVRaGlyQXdfX3dvVU5F?oc=5"
+   },
+   {
+    "title": "엔에이블 이메일 보안 서비스 침해 — 클라우드 공유 인프라의 취약한 고리가 드러났다",
+    "url": "https://www.newsyonhap.com/news/139088",
+    "source": "뉴스N연합",
+    "pub_date": "26.11.22",
+    "section": "ai_tech",
+    "so_what": "클라우드 공유 인프라 침해 사례, 계열사 SaaS 보안 점검 필요",
+    "gnews": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByaDZqWEgyRDZkQS1IN21MczhCa1h2RE1RWjZOY21MMnM4Q3ZYWkJYS3g4aC13SU1hdTRtSC0wSjJjYXl5bS1vQVlxcFJuZHc?oc=5"
+   },
+   {
+    "title": "K-철강, 불황 속 AI 전환 속도…인재 확보·공정 혁신 경쟁",
+    "url": "https://m.tf.co.kr/amp/economy/2391447.htm",
+    "source": "더팩트",
+    "pub_date": "26.11.23",
+    "section": "ai_tech",
+    "so_what": "제조 AI 전환 인재 경쟁 사례, 그룹 AI 인재 확보 전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tZHNaTnN5NzAwZ3NKMGJaeDNBSlBDNmNNNVJJRnZpSEdFcElLTG5TRUJCTFNhd2UwQ1pxQWlPX29sWmxMb1BxaUF3blBpd2gyRng3VtIBVEFVX3lxTE0tZHNaTnN5NzAwZ3NKMGJaeDNBSlBDNmNNNVJJRnZpSEdFcElLTG5TRUJCTFNhd2UwQ1pxQWlPX29sWmxMb1BxaUF3blBpd2gyRng3Vg?oc=5"
+   },
+   {
+    "title": "AI 전력망 호황에 대형 변압기 수출 31% 증가…소형은 39% 급감",
+    "url": "https://www.hankyung.com/article/2026112224611",
+    "source": "한국경제",
+    "pub_date": "26.11.22",
+    "section": "macro_industry",
+    "so_what": "AI 전력망 수요 확대, 네트워크·IT 인프라 투자 환경 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZRFRMeDZpUXk0bUlSNnZuTS1QTHIwVTd4bV92Z25WdzY0NGROTVVUNHR1ZUJmcHJUUVVOV0xCSlpMWk94cFcyYmctUDdjY3hOZ3JWWnpiSW9ydw?oc=5"
+   },
+   {
+    "title": "원·달러 환율, 연말 1380원 전망…외국인 주식 매도·美 긴축 변수",
+    "url": "https://bloomingbit.io/feed/news/124971",
+    "source": "블루밍비트",
+    "pub_date": "26.11.22",
+    "section": "macro_industry",
+    "so_what": "연말 환율 1380원 전망, 금융 계열사 외화 리스크 점검 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLRVZSMld5Q2NLV1FKZFhhYVRrb3hIZjVzTzgyZzJNVXZVZlZGWUFIZjZFZ3Q3OVUtS3BsQ29ETXh3TTRWb0VrTHJBOXJkejZJ?oc=5"
+   },
+   {
+    "title": "\"금리 이달 올리고 내년에 추가 인상…최종 3.5% 전망\"",
+    "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01138166645648672",
+    "source": "마켓인",
+    "pub_date": "26.11.23",
+    "section": "macro_industry",
+    "so_what": "금리 추가 인상 전망, 저축은행 조달비용과 여신 전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE93NVFPVV9XMXREb3FDVmJ2U2szYTRXTDB3Q0U4aFpMX1dxQm54OTNDVWdPREtwT2NkVl9kOG5qZDZqLW11U0lSTWQwUEJ0LWxGNlZrcmpUcFhFLXhCTmdLYlh6RURad2c1a3plLXAzZGxWXzQ?oc=5"
+   },
+   {
+    "title": "\"서울 불패 신화 깨질 수도\"…집값 추가 하락 경고한 전문가의 근거는",
+    "url": "https://www.newsis.com/view/NISX20261119_0003874331",
+    "source": "뉴시스",
+    "pub_date": "26.11.23",
+    "section": "macro_industry",
+    "so_what": "서울 집값 하락 경고, 부동산 담보 여신 리스크 점검 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYa1QwY0x4T0hXOWZXMExaa2otSHpFSjduTmRiSEVoQ2ZwVGxpRmhURFVJYTRrRFloU05PNzQ3Q0JIVjN2aE9YMXQwY2dVWkJYLUxHTnEzWjY0cWdicGFqMtIBeEFVX3lxTE5CU1IxeWk5dVdpazNIOGhqN2tJd0FleW42ci01bU4yZ19kNnRQUzdjT2dPel95OHZlRHJuMVNHejM3cnVNTFpoOW5jMlVJd3B2MTAtTlE3UGVrSmlSdXdjRUhweC02MXFlTkpkOU1ETlFFLXVTYkRRMA?oc=5"
+   },
+   {
+    "title": "AI 결합한 의료·헬스케어 스타트업에 벤처투자금 몰렸다",
+    "url": "https://www.mt.co.kr/future/2026/11/22/2026112215104528505",
+    "source": "머니투데이",
+    "pub_date": "26.11.22",
+    "section": "invest_ma",
+    "so_what": "AI 결합 헬스케어 투자 쏠림, 바이오 계열사 투자 방향 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85UlZTTVJiRGtwVVVwdVo3dUpqSkZLd3dWQUtwTFRmOWRnTkp0UVhIbElJbjU3U3ZqLW5WTmVNbU5vbk9yNVpIdEs2a0w1SF9NSmx4NlNkUGlVU3hNT2lGRjdKeXVINXhuVnfSAW9BVV95cUxOR3NpeXpFUHNhWFJlZC1WWWxQXzV6UGFEdzcxQW1Sc1lMcUFNbXNmM1NSdW14YzZFYWQ0RkdsdnlmdjdjZEY3dmFNN3FoMWdCWVhfUUMzVGxUTzB1RjNKd1BQWTRheEJPZGpUSUJ2eGc?oc=5"
+   },
+   {
+    "title": "KKR, 에지코어 과반 지분 인수 협상…기업가치 80억달러 넘을 듯",
+    "url": "https://economybloc.com/news/126313/",
+    "source": "이코노미블록",
+    "pub_date": "26.11.21",
+    "section": "invest_ma",
+    "so_what": "KKR 에지코어 인수 협상, 대형 사모투자 밸류에이션 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBmYk9XSi1ZSjB3WktKX21TNDE4Nl9BMGREbThWVVJrUWFiZktEMjhXSVk4c0FVSEd3SHdOY0F0cEFva0J6cHQ3em1HRUg?oc=5"
+   },
+   {
+    "title": "아델, 코스닥 상장 철회…수요예측서 기관 눈높이 못 맞췄다",
+    "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611220934247880039",
+    "source": "대한경제",
+    "pub_date": "26.11.22",
+    "section": "invest_ma",
+    "so_what": "아델 상장 철회, 기관 수요예측 기준 점검 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5feTZJUmEzQXpQelhtUFAyUmVjd204c1otQzh2ZW5JczMzZGl0WXhjSktGSy1uV3NCMTdoY3pQS3B2RHgtbXA5NkdMVzdBZW8xWEZYVWFTRktmLWZZMmlVdzJ6YlZZeHRVbFY3U1kzYUJZVThp?oc=5"
+   },
+   {
+    "title": "경과원, 바이오스타트업 투자유치 지원…참여기업 첫 성과",
+    "url": "https://www.bizwnews.com/news/articleView.html?idxno=152715",
+    "source": "비즈월드",
+    "pub_date": "26.11.22",
+    "section": "invest_ma",
+    "so_what": "바이오 스타트업 투자유치 지원 성과, 그룹 바이오 투자 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PNFV2TURXdWFVbHFmTG9nbjIyT1hEZXM5YlFCZGNYb1ZSV3ZVbTZRTVZEWHhIalllMGxrN193NHp5R1lXM3ktSXZ6TnBIZHdYbHUwdEVPdlVVT2EwaFBuMGhJM3c2eTI0czlB?oc=5"
+   },
+   {
+    "title": "\"신약 개발해도 결국 만들어야\"···바이오 AX 승부처는 '제조'",
+    "url": "https://www.hellodd.com/news/articleView.html?idxno=113957",
+    "source": "헬로디디",
+    "pub_date": "26.11.22",
+    "section": "innovation",
+    "so_what": "바이오 AX 승부처는 제조, 바이오 계열사 생산역량 점검 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CSlhjRFBDUDdCVm5GLTNuc1ZxRERwVzRxajdDX3RISzBYMVVWdnpWSENvLUg1Zk9STlhQbS0tRWxRSTAtTTFvTTRvTEFLcmJfU3MzbUJYQURFTkJkS1gtMFMtZFhFM2lHQXc?oc=5"
+   },
+   {
+    "title": "5년 만에 CTO 바꾼 LGU+…SW 전문가 앞세워 'AI 사업화' 속도",
+    "url": "https://www.news1.kr/it-science/cc-newmedia/6362041",
+    "source": "뉴스1",
+    "pub_date": "26.11.23",
+    "section": "innovation",
+    "so_what": "LGU+ CTO 교체와 AI 사업화, 네트워크·IT 계열사 리더십 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41R1dvZTg5NzdYQnBISUlSSWg4VXJOUlNFbXphQmJOMDJiNjQ2X2s5Y2ZOR3FGdVdHR3RnVS1uMFZVSTB4XzQzdGZFSGVXTHdrLUxvWTgxSVhFa2tPdkdfVQ?oc=5"
+   },
+   {
+    "title": "코딩 몰라도 앱 만든다…국내 IT업계, 바이브코딩 시장 공략 잰걸음",
+    "url": "https://zdnet.co.kr/view/?no=20261122122614",
+    "source": "지디넷코리아",
+    "pub_date": "26.11.22",
+    "section": "innovation",
+    "so_what": "바이브코딩 시장 확대, 계열사 내부 개발 생산성 검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0Y1pVVjlXSUdRYUFTTGdwYnN5N3Zxbl9oNlVLVFdxOThfMTd1MHNOR01Ddjd6U2p0WUQ3ZWpyT0lMckliOXFYOUo4R2gzSFp0QmE1Mk13?oc=5"
+   },
+   {
+    "title": "韓 신약기술에 中 생산망 결합 … K바이오 글로벌 진출 도울것",
+    "url": "https://m.mk.co.kr/amp/12215584",
+    "source": "매일경제",
+    "pub_date": "26.11.22",
+    "section": "innovation",
+    "so_what": "신약기술과 해외 생산망 결합, 바이오 해외 협력 모델 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9VZ1FvTXNuMUU3cExRMkswYlV6WTZNRzc2NFB3ZjdlSUdTcm5tbUk4bzByQ0Y5Z2lUZldsWGU1SW96YjJmSWc?oc=5"
+   }
+  ]
+ },
+ {
   "date": "2026-11-20",
   "sent_at": "06:32",
   "news": [

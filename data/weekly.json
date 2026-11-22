@@ -1,5 +1,5 @@
 {
-  "week_label": "11.16~11.20",
+  "week_label": "11.23~11.27",
   "enabled": true,
   "metrics": [
     {
@@ -72,27 +72,27 @@
       "_kosis": true
     },
     {
-      "title": "직장인 온라인 혐오 표현 노출 실태 조사",
-      "org": "뉴시스",
-      "desc": "직장인 64%가 온라인에서 혐오 표현을 접했다고 답했고, 그중 48%는 여성·특정지역이 대상이었다고 응답.",
-      "url": "https://www.newsis.com/view/NISX20261113_0003867370",
-      "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hUlMxNUlFaG5JTGVOOUZ3Mmd2MGNranlCLTBSTng2MWVUOHpkdkM2eXFKa3B1c0FGV0hSdDlIVU5WUTB1dl9iUllReDlHNnFqTEZWT2JFOS1mWERNOHE5aDlOaTN0cVlnWWloZ2V3RXhOWmt1YzBfStIBeEFVX3lxTE1hUlMxNUlFaG5JTGVOOUZ3Mmd2MGNranlCLTBSTng2MWVUOHpkdkM2eXFKa3B1c0FGV0hSdDlIVU5WUTB1dl9iUllReDlHNnFqTEZWT2JFOS1mWERNOHE5aDlOaTN0cVlnWWloZ2V3RXhOWmt1YzBfSg?oc=5"
+      "title": "중소기업 청년 신입 조기 퇴사 실태 조사",
+      "org": "한국일보",
+      "desc": "중소기업 96%가 청년 신입의 조기 퇴사 경험이 있다고 답했으며, 저임금이 주요 배경으로 제시됨",
+      "url": "https://www.hankookilbo.com/news/article/amp/A2026112214010004971",
+      "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BQm5VSVNZZUFUUUtOaWlsNHJkU24wc25jR2hiakRpbWQtckJGcWlScEwtR2h3WnpmTE8tQ1JobnlmMzE4MXlxRDRuTkhwSy03X25tdE1nOVRQVjNmQlA5VFZQTVc0ME1YVTNwU0RsclE3VjDSAXNBVV95cUxPQUJuVUlTWWVBVFFLTmlpbDRyZFNuMHNuY0doYmpEaW1kLXJCRnFpUnBMLUdod1p6ZkxPLUNSaG55ZjMxODF5cUQ0bk5IcEstN19ubXRNZzlUUFYzZkJQOVRWUE1XNDBNWFUzcFNEbHJRN1Yw?oc=5"
     },
     {
-      "title": "AI 활용 직장인 근무시간 비교 분석",
-      "org": "마켓인",
-      "desc": "AI를 쓰는 직장인이 안 쓰는 직원보다 업무일이 최대 90분 길었다는 결과.",
-      "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04375526645645064",
-      "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmeEEwTk1JRkNGT0RReU93NlZrd2R5Y0VLcUlUZlVtTFRHc29maW9vc2lEYW1PSkZNS0RNVnViWG93QWU1QXFMRkJJdmthTkFuS1UzeTMwTXRaSmROU1lRdDlURFRmUEV3M3FWMUtYMEktOGc?oc=5"
+      "title": "대학생 취업난 실태 조사",
+      "org": "한경협",
+      "desc": "대학생 45.1%가 작년보다 취업이 어렵다고 응답했고, 서류 합격률은 18.6%로 나타남",
+      "url": "https://www.dailian.co.kr/news/view/1717926/%ED%95%9C%EA%B2%BD%ED%98%91-%EB%8C%80%ED%95%99%EC%83%9D-451-%EC%B7%A8%EC%97%85-%EC%9E%91%EB%85%84-%EC%96%B4%EB%A0%B5-2026",
+      "gnews": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNUmI5OTJnakJsa3VMMTZMYWxILW5kaENHVkx0NkZ0MFRoS3pNcXprNHRKZW4zSXVSc1JMenpGNmxOQlpuSmFGZVV1VHowT21QNWRFY0RORy1fcUxRdThyTnkzQnMzXzNjUmhPTzJVRG9pWlVjcGJjREVlQ2FEWEc3NFJ5N1FISTZ0MlNnQXQ0QmVra3RKc29TN0VuRkQxekRMZlhlX2dnT2tOdG9FRGJnenA3M01iV256ZXNHcDJteEotbm0wQ2xBSGNSNTZNTFE1dTBXTFZDa1RjWVJOY1BlWkVMNk92RkV2NXB4NThTSE9OTUU1QTY1dw?oc=5"
     },
     {
-      "title": "청년 임금근로자 비정규직 실태 통계",
-      "org": "매일경제TV",
-      "desc": "청년 임금근로자의 46%가 비정규직으로, 통계 작성 이후 최고 수준으로 나타남.",
-      "url": "https://mbnmoney.mbn.co.kr/news/view?news_no=MM1005962571",
-      "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iRUNEbjJuaENQQUhEMFFpa0xmd2g2QjBqMHJwQ1dyRTZ2TEtJUVl2Vm1ncGJyZ05kU2hIc0tRcEJFRU1md2E5cFc3bzdneFYwNjlPZThoeG1JUXR4dTE3SUJRRWtCemNz?oc=5"
+      "title": "벤처기업 자금조달 실태 조사",
+      "org": "경향신문",
+      "desc": "벤처 61%가 자금난으로 사업계획에 차질을 겪었으며, 재무실적보다 기술력 평가를 요구함",
+      "url": "https://www.khan.co.kr/article/202611171432001/amp",
+      "gnews": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjS0RHcHEtYW5oeGlrWmFBd1RUYVZSOG9VSWpleEhIVnVhXzhIMk9WNDFHenJOTGE2blhOdjlZOFlNLXNwR2J2YVpxT2VDMXpTVFJxYnpHWkVzZ05kMjJB0gFfQVVfeXFMUGNLREdwcS1hbmh4aWtaYUF3VFRhVlI4b1VJamV4SEhWdWFfOEgyT1Y0MUd6ck5MYTZuWE52OVk4WU0tc3BHYnZhWnFPZUMxelNUUnFiekdaRXNnTmQyMkE?oc=5"
     }
   ],
   "_guide": "매월 고용동향 발표 후 수정 → main에 push. enabled=false면 섹션 숨김. trend: up|down|neutral",
-  "reports_week": "2026-11-16"
+  "reports_week": "2026-11-23"
 }
