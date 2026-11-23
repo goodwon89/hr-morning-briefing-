@@ -1,5 +1,209 @@
 [
  {
+  "date": "2026-11-24",
+  "sent_at": "06:32",
+  "news": [
+   {
+    "title": "지난해 한국 남녀 임금 격차 28%…여전히 OECD 최대",
+    "url": "https://www.asiae.co.kr/realtime/sokbo_viewNew.htm?idxno=2026112317591653905",
+    "source": "아시아경제",
+    "pub_date": "26.11.23",
+    "section": "hr",
+    "so_what": "남녀 임금격차 OECD 최대 수준, 임금체계 점검 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSGUtMXZSZzZ4Q0JvcVJ3TTFjMV80UVNNdnB5Y3RDZjhWMVpucXpfaDNfM3ptajZFSHVzU0JoNWlHUk15N2QtcHFsWF9wY24wSk5fU1ZLX1JVRVhpT3VCZkQzMHVaZmFOV05NeG5yX2gzdUlJTXZMd0NkT2QtdEk4OEln?oc=5"
+   },
+   {
+    "title": "대기업에 부는 감원 칼바람…불황형 구조조정 넘어 상시 인력 재편",
+    "url": "https://www.investchosun.com/site/data/html_dir/2026/11/22/2026112280034.html",
+    "source": "인베스트조선",
+    "pub_date": "26.11.23",
+    "section": "hr",
+    "so_what": "상시 인력 재편 흐름, 계열사 인력계획 수립 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVkktU3NnOWU2MHZhZUhYS1NoNmdxWE5ZQklndkFRVU9hcmMtLXREbWlwcmluOFJ6ZXYxR0ZtbmYtaFg4VGdnOHE4dXlDdlI0NXNWSVlNVGJkcE5BMl93MVpoTmFGWVNQWS0wX0oybU1Ya25TT1Q3VkRPc1NyTlVrUVFZYw?oc=5"
+   },
+   {
+    "title": "서울 지하철 3년만 총파업?…내일 막판교섭, 임금인상 쟁점",
+    "url": "https://news.jtbc.co.kr/article/NB12329478",
+    "source": "JTBC",
+    "pub_date": "26.11.24",
+    "section": "hr",
+    "so_what": "지하철 임금 쟁점 파업 가능성, 노사 교섭 리스크 점검 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02RXFTdWFLRmZxU0JzNkJTV0FCRUdfcTBpVzFzRGlCcXZKOGdwVUpPUmUtNWJrUllndGRXX0U4SC1tQmI3Z0R2T1o1MTVMNS02SmhBMw?oc=5"
+   },
+   {
+    "title": "중소기업 10곳 중 9곳, 청년 조기퇴사에 '한숨'...\"기업이 먼저 소통과 처우 개선 힘 써야\"",
+    "url": "https://www.banronbodo.com/news/articleView.html?idxno=33416",
+    "source": "반론보도닷컴",
+    "pub_date": "26.11.23",
+    "section": "hr",
+    "so_what": "중소기업 청년 조기퇴사 현황, 신규 채용 후 정착 관리 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XUzEyeVl6eGhoZjAzR0VKNnRtYjFrcjJMVklUQWVhM3E4bWpWOVZhNzNDd2lNajd4SEhHa0Y2SHROSWt3Mk5NdUNHLWJkRnpiOWRrUmhEYnJkRDRGMU5xTlJaR29UajVXUzN6dNIBcEFVX3lxTE0yeHNfbFhpUFNTenowVDEybjcxY2J1SlgycHhKY0xQTGxQbUljbUtwbnhObFhkb01vSldTcnhfMGQ1Y3ljTWNuSzcxcUhEdGQtNklqX2NLQjQya3EzaW4yRVZMTUlIZkhBTnVEZ2E3Tjc?oc=5"
+   },
+   {
+    "title": "인사혁신처, 공직사회 AI 연구 성과 빛났다…우수 공무원 연구모임 30개 선정",
+    "url": "https://www.etnews.com/20261123000165",
+    "source": "전자신문",
+    "pub_date": "26.11.23",
+    "section": "hr",
+    "so_what": "공공 AI 연구 우수사례, 사내 AI 역량 교육 설계 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05SUhLSnY5YzZOMzJnNV9OVXFrM1JEMHlva29yRjV5dGZuMkg2Y09IZnFKVU44MFNhQk5lc0Npa05QaXJTcmxySFpiQkctUQ?oc=5"
+   },
+   {
+    "title": "한화솔루션, 임단협 부결…정년연장 놓고 '세대 갈등' 수면 위로",
+    "url": "https://zdnet.co.kr/view/?no=20261123111945",
+    "source": "지디넷코리아",
+    "pub_date": "26.11.23",
+    "section": "hr",
+    "so_what": "정년연장 놓고 세대 갈등, 임금·정년 정책 설계 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82TFhlSlM2NGFmSlMyNlhQdFM3UHVTeEFueDhCQUNIcmhMaTZuRXE0STVzNzNZZ3NXdkpVREs3V1RYMmljM3pmdkN6LUpTeFdZa1JEQl9B?oc=5"
+   },
+   {
+    "title": "텐센트 클라우드, 사우디에 손바닥 정맥인식 AI 결제 도입 추진…학교부터 기업까지 확대",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=42857",
+    "source": "인공지능신문",
+    "pub_date": "26.11.23",
+    "section": "ai_tech",
+    "so_what": "해외 AI 결제 확산 사례, 그룹 디지털 결제 동향 참고용",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxdG8zRzNFUzVIa1hHMGVOMlM2OVJ6ZkhqYVc2Rkt1NHlzRHhwLTRaNXZPSk9MamJhb015d0o2Tk9KSFpEYjhCYkw5V254SHlNWkE0Sk5hR1NpZ3NrYk80aWJmN3hlek0?oc=5"
+   },
+   {
+    "title": "한국노총, 「AI 도입에 따른 노동조합의 대응방안」 토론회 개최",
+    "url": "http://inochong.org/report/432806",
+    "source": "inochong.org",
+    "pub_date": "26.11.23",
+    "section": "ai_tech",
+    "so_what": "AI 도입 노사 대응 논점, 계열사 AI 도입 시 노사협의 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xa1F0eGhmZkNBWFF1WVRBNmRCT3B0RGVsdTZCX3lncms4VnlHX05sX2JELVN5OHRia3RCSXA5SVRxWEI4c1lFNQ?oc=5"
+   },
+   {
+    "title": "IT 인프라 장비 시장 2035년 전망: AI 수요와 클라우드 구축이 성장 견인",
+    "url": "https://www.indexbox.io/ko/blog/it-infrastructure-equipment-market-forecast-to-2035-ai-workloads-drive-growth-as-cloud-capacity-expands/",
+    "source": "IndexBox",
+    "pub_date": "26.11.23",
+    "section": "ai_tech",
+    "so_what": "AI 수요 기반 IT 인프라 시장 전망, IT 계열사 투자 판단 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQmJzY3NCUGkxbHNqVkVYQzV5Ni1ac2NXdC1tRzhMYnNFRlFVaVAyZGZGR2ZsSWFwS3hHUkQ3blp5Y3JvME1sM1A3Tlo2Y0JUeVJRdEhfRkY3ZXQtb1ZBbVJRRko1a21vSlJYM1dTMmVMdXFpb2tNVU9fbVhyeVB6dFROcWFOSmRVTWdOS1VOamJCMUUtdjFjUUltdnF6Y0N2Sjc0UlVmSEwxQmV5aEJpM25XVnBHZUNLQUJVaGRxRUZ0NHJ0Nnc4REQzYkMxdlM3UkE?oc=5"
+   },
+   {
+    "title": "프롬프트 하나로 클라우드 구축…AWS, 개발자 가입·배포 간소화",
+    "url": "https://zdnet.co.kr/view/?no=20261123110043",
+    "source": "지디넷코리아",
+    "pub_date": "26.11.23",
+    "section": "ai_tech",
+    "so_what": "클라우드 구축 간소화, 개발 인력 생산성 측면 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEaHZ6ZUU3TVQ5WDZZUjY1LV9KRGxNbmppc2JaN0Z1QUd1NnJENTBUeE5qUzZkd1ppQ3E0dktGUUFITVZPR0Rjb09ZTHFEdklpd2x6RlhB?oc=5"
+   },
+   {
+    "title": "산업연구원 \"내년 수출 1조3천억달러…반도체 비중 51% 전망\"",
+    "url": "https://www.yna.co.kr/amp/view/AKR20261123111400003",
+    "source": "연합뉴스",
+    "pub_date": "26.11.23",
+    "section": "macro_industry",
+    "so_what": "내년 수출·반도체 비중 전망, 그룹 사업계획 거시 가정 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJOVEyZ0J4S1dGTklmdE1qbzdUalJma05GNHo0dER6LXotdWhGRTFNTllFTnlTQmFyLUNiZmNIQi0wQnBLNjVaclktblVER3ppMHo3UE9WUzVSa05ubHJqQ9IBYEFVX3lxTFBJOVEyZ0J4S1dGTklmdE1qbzdUalJma05GNHo0dER6LXotdWhGRTFNTllFTnlTQmFyLUNiZmNIQi0wQnBLNjVaclktblVER3ppMHo3UE9WUzVSa05ubHJqQw?oc=5"
+   },
+   {
+    "title": "수출 1조달러에도 연말 환율 1380원 전망…美 긴축·역송금 변수",
+    "url": "https://www.nbnbiz.co.kr/news/articleView.html?idxno=47339",
+    "source": "nbn 시사경제",
+    "pub_date": "26.11.23",
+    "section": "macro_industry",
+    "so_what": "연말 환율 1380원 전망, 외화 자산·비용 계획 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53Y09KVVU4S25PVVljTVdXa1liSzJUbHVmNXdiUjYzUnZhNm9NRDlGcUJYT25YWk9OLTZJeXNtQ29udk8yZm9Cc1Y2MTlBVkUzTU5iakx1RG90cUFWOENXQWFSUHNuTXFQT1E?oc=5"
+   },
+   {
+    "title": "美 301조 '연말 결론'…12.5% 관세 위에 또 관세, 中企 수출 사정권",
+    "url": "https://www.m-i.kr/news/articleView.html?idxno=2022184",
+    "source": "매일일보",
+    "pub_date": "26.11.23",
+    "section": "macro_industry",
+    "so_what": "美 301조 추가 관세 가능성, 수출 관련 계열사 리스크 점검 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45NDNCSE1BOFpvcjlMVEFBcE83T29ZQW10WXZQeGpMUkdheWJlUkZRVmVjY2pnMkJkX2xXNnVZUlVsa2ZIeXU5bWlZdFRoSkY4M1dTek02cnZ6TGhteTI5WU5KNEg?oc=5"
+   },
+   {
+    "title": "젠슨 황 복귀 소식에…美 금리 선물시장서 12월 인하 전망 후퇴",
+    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4446107",
+    "source": "연합인포맥스",
+    "pub_date": "26.11.24",
+    "section": "macro_industry",
+    "so_what": "금리 인하 기대 후퇴, 금융 계열사 금리 전망 조정 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tSGVaZGFrVnpHN2hEUFdraDlEajJWS0dwTTJicjZBYTY0UlQydl9lMWdieTI4d1pVZGVOQ2lvNjI0eE5pRG1lSUFva2FMZnpCN1gtRkF4dXZFdk83ZHFqYVdBcURkMV9ZWFhHMUtzcHY?oc=5"
+   },
+   {
+    "title": "증시 급락에 IPO도 직격탄…청약 미달·상장 철회 속출",
+    "url": "https://www.etnews.com/20261123000376",
+    "source": "전자신문",
+    "pub_date": "26.11.23",
+    "section": "invest_ma",
+    "so_what": "증시 급락에 IPO 철회 속출, 투자 일정 재검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1OY1pteEEwNjAxaFpoVW12OVJJOFNWT3lyeGMyX29vTk01b2dBZm9YTGdkX19Yb0hoOTI5VWgtcjdwOFF6WDhZRWdyYWtVQQ?oc=5"
+   },
+   {
+    "title": "시장한파에 '바이오 대어' 잇단 좌절… IPO 후보들 긴장",
+    "url": "https://www.mt.co.kr/index.php/amp/thebio/2026/11/24/2026112319445124639",
+    "source": "머니투데이",
+    "pub_date": "26.11.24",
+    "section": "invest_ma",
+    "so_what": "바이오 IPO 좌절 사례, 바이오 계열사 상장 계획 점검 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBiRFd0aXR6RndqMkQwcDBoaVZpRUI0UFowYnRnRXhLcHpram00aWVJTC1QOFRXV3NoVWJnY1R4eXFERTFzUUdieHU3TjhSWmM4WXozYjh6ZlppNV8tcnpjbUdjTW8yNk1xRjVyRzJxQS1GVWlTdzFrUnlXeG_SAXxBVV95cUxQYkRXdGl0ekZ3ajJEMHAwaGlWaUVCNFBaMGJ0Z0V4S3B6a2ptNGllSUwtUDhUV1dzaFViZ2NUeHlxREUxc1FHYnh1N044UlpjOFl6M2I4emZaaTVfLXJ6Y21HY01vMjZNcUY1ckcycUEtRlVpU3cxa1J5V3hv?oc=5"
+   },
+   {
+    "title": "한국투자금융, 스타트업에 최대 5억원 투자…일본 VC와 양국 시장 진출 협력",
+    "url": "https://www.hankyung.com/article/2026112333461",
+    "source": "한국경제",
+    "pub_date": "26.11.23",
+    "section": "invest_ma",
+    "so_what": "VC 협력 최대 5억 투자, 그룹 벤처투자 협업 모델 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vOTZKVFVUUFZfbU1hSkZXWU0tYWJab3c2ZWdOalFnY0Z6Q3cyUW04MXptNmJ5WW82UnlhNGwxRmVmeWYzT1k5MUttWWh3aXFXakdQdEtuS1U4dw?oc=5"
+   },
+   {
+    "title": "① 남는 돈 3.5배 늘었는데 몸값은 4.8배?…'1조 엑시트' 통할까",
+    "url": "https://www.numbers.co.kr/news/articleView.html?idxno=23193",
+    "source": "넘버스",
+    "pub_date": "26.11.23",
+    "section": "invest_ma",
+    "so_what": "엑시트 수익 배수 분석, 투자 회수 전략 수립 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mejZXN2Y5NmoyQ1BCOHgwYUFhUnREWHZrTFM5OHdDZVFtckhiTWRXRVpvSW82WlJCUkdlVjZkMXlyd1dDNUJwdUtJVVZCQXp5YkpEZzdRczZZQXZ4VF96ZTRNcnhJclladUo4?oc=5"
+   },
+   {
+    "title": "AIDC 규제 완화에 네이버·NHN '청신호'…적용 기준은 과제",
+    "url": "https://www.newstomato.com/ReadNews.aspx?no=1321488",
+    "source": "뉴스토마토",
+    "pub_date": "26.11.23",
+    "section": "innovation",
+    "so_what": "AIDC 규제 완화, IT 계열사 데이터센터 사업 검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mLWktY25DRWRNUGI5ZmtpVm05UUtva09md3pnZjFfMHowSFQ3NnFCZm5rR0JfaFZTQUluTmJKRU9LYkJEMzk1RWp2aFp6MGJqblpxaGh4blRKdl9SMF9JcA?oc=5"
+   },
+   {
+    "title": "\"AI 모델마다 일일이 비용 계산 어렵네\"…통신사 '새 먹거리'로 뜨는 사업",
+    "url": "https://www.hankyung.com/article/202611233202g",
+    "source": "한국경제",
+    "pub_date": "26.11.23",
+    "section": "innovation",
+    "so_what": "통신사 AI 과금 신사업, 네트워크 계열사 수익모델 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjTGctdWVjM21TeTdGcjdrc1VfSEZGRDR0ZTdIUGtlZjE1anBEMzk1UTNLN1UyS3hycG5hN3lBS2c1akliQ3BwMVRZdUFYa1BmcU1VWTNnbmFKQQ?oc=5"
+   },
+   {
+    "title": "로킷헬스케어, 中서 100명분 발주 확보…하이난 상용화 첫발",
+    "url": "http://www.newspost.kr/news/articleView.html?idxno=227682",
+    "source": "뉴스포스트",
+    "pub_date": "26.11.23",
+    "section": "innovation",
+    "so_what": "헬스케어 해외 발주 사례, 바이오 계열사 해외 진출 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XQkdYUTdpNjQ5Wk52Yngtei14eFhVQzl6YjZ4NV9SbDkwM2tsOWlJcGJqeVhBYklLRzh4XzdwdFVtbnA2SzFiTHJIdnpPUkJkbFg1WW9tbTlsaEVnbTMxZkNaMHE3b3JR?oc=5"
+   },
+   {
+    "title": "한투증권, 영상통화 생략 ‘비대면 MMW CMA 간편 가입’ 개시",
+    "url": "https://www.g-enews.com/article/Securities/2026/11/202611231040589925923c501012_1",
+    "source": "글로벌이코노믹",
+    "pub_date": "26.11.23",
+    "section": "innovation",
+    "so_what": "비대면 CMA 간편 가입, 금융 계열사 디지털 고객 확보 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT3JSVkc5TTZiVkZZMFpGTm1oOUhLWkxFaTdoN2xWUDZzN3c2WWVST0JUY0xyamh4aklISUdsZjBOdzRCMS1Pam1IOGFBYUNTLTN0RWNsRFhyY19nOWhwbkdMNUxiaUNpZDVrZzFhU1lmMHRsZmZ5NEpfdG5WYUNSMWNibWhRSGlE?oc=5"
+   }
+  ]
+ },
+ {
   "date": "2026-11-23",
   "sent_at": "06:32",
   "news": [
