@@ -1,5 +1,209 @@
 [
  {
+  "date": "2026-11-25",
+  "sent_at": "06:32",
+  "news": [
+   {
+    "title": "남성 직장인 연봉 1억, 여성 7000만원…한국은 女 차별국가일까",
+    "url": "https://www.hankyung.com/article/2026112476241",
+    "source": "한국경제",
+    "pub_date": "26.11.24",
+    "section": "hr",
+    "so_what": "성별 임금격차 수치, 보상 공정성 점검 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kbml6Qnh3d0NrT2hZXzl0dEphMGVzdkpxRkhaRHNONkppSXpWUFBSTzdqVG9NX2FlXzlZRzNYa1duQUFFYkx1bUtaZmktMEZ5cHVpQXZ2enJMZw?oc=5"
+   },
+   {
+    "title": "홍범식호 LG유플러스, 8개월만에 임단협 끝내···임금총액 4.3%↑",
+    "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425283",
+    "source": "시사저널e",
+    "pub_date": "26.11.24",
+    "section": "hr",
+    "so_what": "대기업 임단협 타결 및 임금총액 인상률, 연봉 인상 기준 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4ydDNQZ2J2QkZ0M3pocWNONVFXX25naGNFWDhZX0x2Z0NVWlRxMGZZZjA0TzFBTHREbGxoTkJfbDFOZk1IYlZoNU02dTQtNk84U25rQjgwUjdzeUJqcE0zT0ZtalUxUEQyaWRDMzBEOUtSeWFnVlHSAXZBVV95cUxOMnQzUGdidkJGdDN6aHFjTjVRV19uZ2hjRVg4WV9MdmdDVVpUcTBmWWYwNE8xQUx0RGxsaE5CX2wxTmZNSGJWaDVNNnU0LTZPOFNua0I4MFI3c3lCanBNM09GbWpVMVBEMmlkQzMwRDlLUnlhZ1ZR?oc=5"
+   },
+   {
+    "title": "공무원 성과평가 달라진다…업무실적 수시 기록·재난안전 분야 가점 부여",
+    "url": "https://m.gosiweek.com/amp/1065589003760849",
+    "source": "피앤피뉴스",
+    "pub_date": "26.11.24",
+    "section": "hr",
+    "so_what": "공무원 성과평가 개편, 평가 체계 설계 참고용 사례",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XSm55Zllwc1VfOWwtUExtMkNrSzN3TUNBRTl2QndTZUhpelVNVUV1eUZITktFWE5DSDhhWmRVYThOakROQjNBdlNwSlgyY0lWajYwNDN30gFWQVVfeXFMTVdKbnlmWXBzVV85bC1QTG0yQ2tLM3dNQ0FFOXZCd1NlSGl6VU1VRXV5RkhOS0VYTkNIOGFaZFVhOE5qRE5CM0F2U3BKWDJjSVZqNjA0M3c?oc=5"
+   },
+   {
+    "title": "서울지하철 임단협 타결로 파업 철회…'출근길 대란' 피했다",
+    "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1444460",
+    "source": "연합뉴스 한민족센터",
+    "pub_date": "26.11.25",
+    "section": "hr",
+    "so_what": "지하철 임단협 타결, 노사 협상 리스크 관리 사례로 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pd3lZa28xc2FqXzVJT1VfeVYyOUo3UXBZNzU2eENnM2V5aUxWNFNJNzFwdE9JY3ZvT0w2NHZQcGI5WTBqVS1lSUdSOHdNeVdKTVNmSUdfajdZcnB4Q25PU3JxMVc4NllEWEl3ak1nTnpMWUhI?oc=5"
+   },
+   {
+    "title": "삼성SDS, 2027년 임원 인사 10명 승진…AX·AI 인프라 사업 확대 위한 세대교체",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=42865",
+    "source": "인공지능신문",
+    "pub_date": "26.11.24",
+    "section": "hr",
+    "so_what": "계열사 임원 세대교체 사례, 임원 인사 기조 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uRXBxaG9yek0zWE94T2ZZVzlweHJFcnFkQm5nbzdlS2UwZXFkQW1xc0dGT1FDcFlEVlc4ZkJiaTVuRkRMNnFrRE1CclQyd0VZMkNRN3F5Mjdtb1JGbEZxMW9jTGlQQmc?oc=5"
+   },
+   {
+    "title": "반도체 중심 삼성 초기업노조, DX부문 성과급 통합 의견 수렴",
+    "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1444327",
+    "source": "연합뉴스 한민족센터",
+    "pub_date": "26.11.24",
+    "section": "hr",
+    "so_what": "대기업 노조 성과급 통합 논의, 계열사 성과급 체계 점검 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iSzNUdmUyVG1XNFRieER0NTFqdExGOHFJNEw1S21rQ2lZOUFDZXF0UmNaR2FQVEpCZFNoWmJYNllaMm9mSzdPc0FTS29rX2wwWGZBUEZmS0NzYjRjTk5NSlZ3NFhFQm1JdlplNi1GZmVFWDhu?oc=5"
+   },
+   {
+    "title": "AWS “클라우드 사용자, 사람 아닌 에이전트”…CPU 인프라 강화 나선다",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=217735",
+    "source": "AI타임스",
+    "pub_date": "26.11.24",
+    "section": "ai_tech",
+    "so_what": "클라우드 수요가 에이전트 중심으로 바뀌는 흐름, IT 인프라 투자 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nbjByZTUwbWgyUW5iOWdKc2x1M2lPc0RUVjJWN2ZuNXdFSnFXMU85WWExZlpfaEJNMk1BeTFIalNBUi0zWXE5MWJMZU9oSjdiQk1uMGNaMUlOTEFJbHo1djE0c3RfY0R6c3c?oc=5"
+   },
+   {
+    "title": "정부, 중소 제조기업 AI 도입 지원 확대…데이터 수집에도 최대 5000만원",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=217723",
+    "source": "AI타임스",
+    "pub_date": "26.11.24",
+    "section": "ai_tech",
+    "so_what": "중소 제조 AI 도입 지원 확대, 정부 보조금 활용 검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53S2Rkclh2UWhSd0k5Mk5kM1U3QzJmeDFoN3ZXQmVJSWc4U2xqUDFBdnBzeER3SWtBbDFqc3Z6eE1OZjRkR0xYXzVIWlh6blM4OHBDR3l1MF9XQkJEQV96N3ZLMTlSdUR3UFE?oc=5"
+   },
+   {
+    "title": "HPE, 에이전틱 엔터프라이즈 시대 AI 인프라 전략 제시…네트워킹·컴퓨팅·하이브리드 클라우드 통합",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=42873",
+    "source": "인공지능신문",
+    "pub_date": "26.11.24",
+    "section": "ai_tech",
+    "so_what": "에이전틱 AI 인프라 전략, 네트워크·IT 계열사 사업 방향 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wSGtld3huT2g3S2ZSMmw5OE5FTVpVd1dRZHJqTVdjZFoycFRXdVNhRFd3RUYwM2RObVRjM2FjUHhneXRyWHVja2dKRUdsLUVUd2owTGRGc1BaVkc4M2ZfZE1pamZJVHM?oc=5"
+   },
+   {
+    "title": "인도 로봇 시장 '빅뱅'…한국기업에 135억달러 시장 열린다",
+    "url": "https://www.dongponews.net/news/articleView.html?idxno=61870",
+    "source": "재외동포신문",
+    "pub_date": "26.11.24",
+    "section": "ai_tech",
+    "so_what": "인도 로봇 시장 확대, 해외 시장 진출 검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpMFVsQTk0dFNhQk13aWtYMzg2VDhjVlRES1k3MXVLX1VlaEpJN3l3RU1DNFJPN3pxN2pRQlJwWXZJMzBUNTBIQ1RhZzdvNldpV3ZudU5yVVVCVnVqQkVaXzc0UXZiUktoc1hiVg?oc=5"
+   },
+   {
+    "title": "美, 한국 등 16개 경제권에 추가 관세 추진…수출 부담 커지나",
+    "url": "https://woorieconomy.com/View.aspx?No=4327881",
+    "source": "우리경제신문",
+    "pub_date": "26.11.25",
+    "section": "macro_industry",
+    "so_what": "미국 추가 관세 추진, 수출 및 해외 사업 리스크 점검 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wTnAxZDNrMnFpU01DSW16M3Y0bDdJZjhHaW83QzVSYmkxSUJkSGIxaFI4eldTWEkyWjk3R1R6em01bVhCU1F3U2dBLXZrdEl5M0lNNE40UTA?oc=5"
+   },
+   {
+    "title": "AI 거품 공포 속 한미 금리 인상 향방은?",
+    "url": "https://stock.mk.co.kr/news/view/1205114",
+    "source": "매일경제 마켓",
+    "pub_date": "26.11.24",
+    "section": "macro_industry",
+    "so_what": "AI 거품 우려와 금리 전망, 투자 타이밍 판단 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11ODJWdzNPdGprbklKbFA5RWpuWjJyTW5LWHNtcE1nV0gxZi1jLTJ2WmI1T3lHYmhxakx6UlNQVk1JcDAxXzFuSjZSa1RlYUtwVFE?oc=5"
+   },
+   {
+    "title": "“부동산금융 익스포저 줄였지만”…이선훈號 신한투자, 브릿지론·중후순위 비중 ‘숙제’",
+    "url": "https://www.ddaily.co.kr/page/view/2026111810220583860",
+    "source": "디지털데일리",
+    "pub_date": "26.11.24",
+    "section": "macro_industry",
+    "so_what": "부동산 PF 익스포저 관리, 금융 계열사 리스크 점검 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GX19TOG8xY292NGh2T1pKQW1aWVlBSV9rZG1yU2NEY003SjBHWmFubjd3c1ppQ2pNbmdwZUQ5dFlIMUltdnRldEJoQTJIYzJJR2N3LVl5TVhJLW44TURyS0NUX0U?oc=5"
+   },
+   {
+    "title": "“핵심기술 수출 전 보안부터”…91개 점검지표 공개",
+    "url": "https://economist.co.kr/article/view/ecn202611240156",
+    "source": "이코노미스트",
+    "pub_date": "26.11.24",
+    "section": "macro_industry",
+    "so_what": "핵심기술 수출 보안 점검지표, 바이오·IT 기술이전 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wanVCTnd3dnRhSElMc002d0d4aXgxZktJeWVNZ1ljSldvMF9NaEpLYVlWTkZGRXdvbXNTQ21Db2FDcVg1ZWs2NGdTVC01ZC1lN2themFwcWZGX0o3V20xZ1d3?oc=5"
+   },
+   {
+    "title": "사상 최대 IPO 앤스로픽,며칠새 공모가 붕괴…월가는 여전히 '매수'",
+    "url": "https://www.hankyung.com/article/202611258064i",
+    "source": "한국경제",
+    "pub_date": "26.11.25",
+    "section": "invest_ma",
+    "so_what": "대형 IPO 공모가 하회, 바이오·IT 상장 계획 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Ldk1CS3RIYVcydzMzZGJWVm1NeUxlRnlNVWEtd2oyTVh4eDdTLVBkc1BGRUZhdUhDR1NacGduVEl1bldaTWs2UmdQMHRnRkN6WTBFZ09FR3A2UQ?oc=5"
+   },
+   {
+    "title": "IPO 시장 덮친 한파... 상장 앞둔 마더스제약·이노보 '바짝 긴장'",
+    "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81056",
+    "source": "히트뉴스",
+    "pub_date": "26.11.25",
+    "section": "invest_ma",
+    "so_what": "IPO 시장 침체, 상장 일정과 밸류에이션 재검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ORUptMWk0LXJhR1JJLU12SmliU1RLYkxBd1ctUXVQYXZVM21FVXZjd01zZ1VHbWZ1WFZxdEhESWtPdGtMNTZ0MnJRX0RfNzVYa0s2LWcxWUtaNHBpOG9NZmxkUlZjTWVpQjRB?oc=5"
+   },
+   {
+    "title": "다올투자증권 M&A 매물로…이병철 회장 지분 매각 추진",
+    "url": "https://www.hankyung.com/article/202611247088r",
+    "source": "한국경제",
+    "pub_date": "26.11.24",
+    "section": "invest_ma",
+    "so_what": "증권사 지분 매각 매물화, 금융 계열사 M&A 검토 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oZUxoeFU1X1ltbWRPNHVnTUlBV0ZzanJyWXB4bXhFYlJHWnBpU2ZVS3BHMEwtQ19IdmZVNkpMbVdNc1RQekxMN3Jjd0VRX1VqUXRVS1E1YUpoUQ?oc=5"
+   },
+   {
+    "title": "자금 몰리는 벤처시장, 정작 VC는 돈 못벌어",
+    "url": "https://www.hankyung.com/article/2026112476261",
+    "source": "한국경제",
+    "pub_date": "26.11.24",
+    "section": "invest_ma",
+    "so_what": "VC 수익성 악화 현황, 벤처투자 계열사 전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42VXpjNU9mY2Y2QzYxZDlVQnN3emlIUEhtcXpROTByMTl1YWl1V1k4V0RPWW5rbE1QdVNmWWF2U09UaV9VUkoxcldRMFNKaTUzTmlJX3JRZjNKQQ?oc=5"
+   },
+   {
+    "title": "\"로봇 수익화 경쟁 시작됐다\"…삼성·LG·SK, 상용화 전략 3색",
+    "url": "https://www.newspim.com/news/view/20261124000759",
+    "source": "뉴스핌",
+    "pub_date": "26.11.24",
+    "section": "innovation",
+    "so_what": "로봇 상용화 전략 비교, IT·제조 연계 사업 방향 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50YVk3RVRuaFJRN2JpR3JPeTY3MGVOVkZlQlNBbUJDaEdVblliZjhIUmhoaGNiU0lvUHJOdS1xeGgtcFpmVFlaZHhpTWVCcDR2ZnlQUUMtbVFoSmpQ?oc=5"
+   },
+   {
+    "title": "특허절벽 앞둔 빅파마, K-제약바이오 혁신 기술 조기 선점",
+    "url": "https://www.newsmp.com/news/articleView.html?idxno=259487",
+    "source": "의약뉴스",
+    "pub_date": "26.11.24",
+    "section": "innovation",
+    "so_what": "빅파마 특허절벽 기술 수요, 바이오 기술이전 전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TSFFYOWlCM2tyUUx5SlZlOWFaSWE4N3JUMzhvYk9NalFGUjYtYU42YW5Tb1R0NURkcmxNMS1vTjdkUGtmaVF3dWFvZjRnLW5OLWVBTlk3RDdtd3VoLWxSTGotUXRBSnhH?oc=5"
+   },
+   {
+    "title": "김종현 핀산협회장 “K핀테크 해외 진출, 현지화가 관건”",
+    "url": "https://www.etnews.com/20261123000270",
+    "source": "전자신문",
+    "pub_date": "26.11.23",
+    "section": "innovation",
+    "so_what": "핀테크 해외 진출 시 현지화 중요성, 금융 계열사 해외 전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13bnU1ZnUzNlNxQWExcXExVWpQd2pybG5QT1c3SHM0S0M5azc0V2FOWG1vZHdpQUM1UktXWFRiVkVWQTdKVDR6dFFObkZaQQ?oc=5"
+   },
+   {
+    "title": "사각, 초개인화 AI로 글로벌 무대서 잇단 성과…헬스케어 사업 확장",
+    "url": "https://www.mt.co.kr/amp/industry/2026/11/24/2026112412005993900",
+    "source": "머니투데이",
+    "pub_date": "26.11.24",
+    "section": "innovation",
+    "so_what": "AI 헬스케어 해외 성과, IT·바이오 연계 사업 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE02X2ZYeDJuTlExUGVoSWd2WllpTFJLUzd4RkJob1NMcnNYMmNvREhPVGNCV08wdC0wcFJSekhnNkJ0aXByODhMcmgtZ2lsVXRJMElzMTRUdmNqNlI2Vi1fTlktY1B6Y2tGNklnOXpxZ3Z0d9IBckFVX3lxTE02X2ZYeDJuTlExUGVoSWd2WllpTFJLUzd4RkJob1NMcnNYMmNvREhPVGNCV08wdC0wcFJSekhnNkJ0aXByODhMcmgtZ2lsVXRJMElzMTRUdmNqNlI2Vi1fTlktY1B6Y2tGNklnOXpxZ3Z0dw?oc=5"
+   }
+  ]
+ },
+ {
   "date": "2026-11-24",
   "sent_at": "06:32",
   "news": [
