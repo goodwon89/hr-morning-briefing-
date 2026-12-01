@@ -1,5 +1,209 @@
 [
  {
+  "date": "2026-12-02",
+  "sent_at": "06:32",
+  "news": [
+   {
+    "title": "러시아, 2027년 최저임금 6.8% 인상… 월 46만 원 수준",
+    "url": "https://www.nvp.co.kr/news/articleView.html?idxno=319945",
+    "source": "뉴스비전e",
+    "pub_date": "26.12.01",
+    "section": "hr",
+    "so_what": "해외 최저임금 동향, 국내 임금 협상 참고 자료로만 활용",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HNzdPYTlHTXBPNTMyRjg5UUJtbUtXMDBzODRuak9YRGZ5X2FTZEZvTEtkU1EtSGhzZzBrWFlBLThBaDI2LXNkUENhVDA2emwwSFppTUt1ekJEZk9DRmNRZ080YTFvSGc?oc=5"
+   },
+   {
+    "title": "GC그룹, 계열사 정기 임원 인사…9명 승진·7명 신규 선임",
+    "url": "https://pharm.edaily.co.kr/news/read?newsId=03699846645674256",
+    "source": "팜이데일리",
+    "pub_date": "26.12.01",
+    "section": "hr",
+    "so_what": "계열사 정기 임원인사 사례, 그룹 승진 기준 비교 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DOXpCcEhJcUlSa0FKbkdEcGduNEoyRnJJcVc0bWVlSFJiUkZVY1FzRWFYaTd6dkZaYlUzZnFHVjNmaEZTZHEydmM3enNYbkhVREJaQ0lfekFNTV9Mb1FWdWNoaEM4NThfaEFkbXlB?oc=5"
+   },
+   {
+    "title": "10월 사업체 종사자 23만8000명 증가, 채용·이직 동반 확대",
+    "url": "https://www.outsourcing.co.kr/news/articleView.html?idxno=204491",
+    "source": "아웃소싱타임스",
+    "pub_date": "26.12.01",
+    "section": "hr",
+    "so_what": "사업체 종사자 증가 통계, 채용 계획 수립 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DQjdCZ1dXM3M0VVJWbDdneG5YRXFFaV9WMS1OOFQ0UHJkS3Z5SlV3RVNNRzh1SDFlMy1QWUVtYzFGQ3A3VHZVdEhWMVJaYU02MDc2U082VDJGd2d4N0hyVEluYzVPQ0ZPYk50QVdXUlUzUQ?oc=5"
+   },
+   {
+    "title": "HLB이노베이션, 제조현장 야간근무 없애고 시차출퇴근 도입…장관상 수상",
+    "url": "https://www.e-science.co.kr/news/articleView.html?idxno=141205",
+    "source": "이코노미사이언스",
+    "pub_date": "26.12.01",
+    "section": "hr",
+    "so_what": "야간근무 폐지·시차출퇴근 사례, 제조 근무제 개선 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YSmNMT19hVGx0NkVhUlpwQjVyNnV1cmxZSkF6dFhIVnM4Rm1RNXNIOU01bkk1dzZSa3YwN1BKYTFoc3RNYzZWSXlLczBiX1VIbE9GRlZOeDVVa3VrcEJiaUUzaVl6eWhac3IxQmc0bw?oc=5"
+   },
+   {
+    "title": "메디오젠, 일·생활 균형 우수기업 선정…유연근무·육아지원 성과 인정",
+    "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628421",
+    "source": "메디컬투데이",
+    "pub_date": "26.11.30",
+    "section": "hr",
+    "so_what": "유연근무·육아지원 우수기업 사례, 복지제도 점검 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53aThLOEhkb3FKWVZrWkVLbnFfdENzb0RycUlNTlVyOTZZU0RESXBsSFFnUVFxMzBSeFRjNXR4YjEwdkEyajJ0UEVfWVNyblVQeTc5ZzdxOG41RDBzeTUxclNRTTNBb3A2ajFkSQ?oc=5"
+   },
+   {
+    "title": "대한항공·아시아나, 합병과 통합 사이",
+    "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425444",
+    "source": "시사저널e",
+    "pub_date": "26.12.01",
+    "section": "hr",
+    "so_what": "대한항공·아시아나 합병 후 인사 통합 이슈, M&A HR 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LSnY4bEpVSGxLbUNmUmFhak1pT2c4SFFBajE0QWloMk5HV0NmNVdEWjZ3WXlSaktoMzd3NTdTRXBMWl9Tdk1KV25VSnoyaTZwM3pBcXNKeFNUSVlZRzJ2aFoydDRMWlRLcjFZQ2tXZ19vRTFzdkHSAXZBVV95cUxPS0p2OGxKVUhsS21DZlJhYWpNaU9nOEhRQWoxNEFpaDJOR1dDZjVXRFo2d1l5UmpLaDM3dzU3U0VwTFpfU3ZNSlduVUp6Mmk2cDN6QXFzSnhTVElZWUcydmhaMnQ0TFpUS3IxWUNrV2dfb0Uxc3ZB?oc=5"
+   },
+   {
+    "title": "AI로 일은 빨라졌는데…기업 절반 가까이 \"생산성 그대로\"",
+    "url": "https://zdnet.co.kr/view/?no=20261201220115",
+    "source": "지디넷코리아",
+    "pub_date": "26.12.01",
+    "section": "ai_tech",
+    "so_what": "AI 도입 후 생산성 정체 조사, 도입 성과 측정 기준 점검 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5OFN0UnVOUnJqRWVwVGtsbzFDUWxidThvRFI4MHpyM25kRzc0Skw3ZXlOYkhKSmdsNTRTcmwwbWs0T1VyaTlCcjNzNEZVOE5SUXZPdGtB?oc=5"
+   },
+   {
+    "title": "한국딥러닝, AI 에이전트 플랫폼 ‘DEEP Hub’ 출시… 기업 업무 자동화 지원",
+    "url": "https://www.startupn.kr/news/articleView.html?idxno=60842",
+    "source": "스타트업엔(StartupN)",
+    "pub_date": "26.12.02",
+    "section": "ai_tech",
+    "so_what": "기업 업무 자동화 AI 에이전트 플랫폼 출시, 도입 옵션 검토 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1aDNPNzdFcmlYbUtYNXBUaDhXWjFtSlE0ODVpc01YdUdyME1MNFVFUnFnblVDamdrcThiaERaUzFTZnVWdjBtRmp3NkQzUUZuZlM5eEhjX1c2cEF5TUwxTTNLYmp2MXJ2dFZPRNIBbEFVX3lxTFA1aDNPNzdFcmlYbUtYNXBUaDhXWjFtSlE0ODVpc01YdUdyME1MNFVFUnFnblVDamdrcThiaERaUzFTZnVWdjBtRmp3NkQzUUZuZlM5eEhjX1c2cEF5TUwxTTNLYmp2MXJ2dFZPRA?oc=5"
+   },
+   {
+    "title": "코난테크놀로지, 제조 AI 에이전트 도입 4단계 제시한다",
+    "url": "https://www.epnc.co.kr/news/articleView.html?idxno=410559",
+    "source": "테크월드",
+    "pub_date": "26.12.01",
+    "section": "ai_tech",
+    "so_what": "제조 AI 에이전트 도입 4단계, 단계별 도입 로드맵 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42UFhFZXpidXRKSG80dFJVcHlkVVJKbXYzRGxTbVFOUTN3UTMzN2E3dlp4YTFpeGZHeFVva0VkbVB0dWFES1lyOHktLTlyaXhlY3owb1ktenQ3anNVcmxSNUx1VmdtTjNT?oc=5"
+   },
+   {
+    "title": "AI 도입, 서두르기보단 기업·산업별 난제 해결에 초점 맞춰야",
+    "url": "https://kidd.co.kr/news/248339",
+    "source": "산업일보",
+    "pub_date": "26.12.01",
+    "section": "ai_tech",
+    "so_what": "AI 도입 속도보다 기업별 난제 해결 우선, 도입 전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9Fc3ZyejExSE1vTjRwN2d4SW44cHMxaklRcWpTaXcxNWJHR09LZlltSTd1Rl9DcVF4bGlXQXFaaXhpYnlO?oc=5"
+   },
+   {
+    "title": "한국 11월 수출 1,216억 달러 사상 최대…반도체 호황에 무역흑자 486억 달러",
+    "url": "http://www.goodmorningvietnam.co.kr/news/article.html?no=84923",
+    "source": "굿모닝베트남미디어",
+    "pub_date": "26.12.02",
+    "section": "macro_industry",
+    "so_what": "11월 수출 사상 최대·반도체 호황, 그룹 실적 전망 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzQ09VMDJxamw0RkVLbWQ5SWVtZUJtWlRfU1M3WngxMTdld3VIc2VXMGpWT3lHSmhUbGN4SUF0MGRUTGQ0Nm12V25SalNCRk5hazU0bi1DZEhpOFNMLU93X01BLTZSU29qR1F3UDRKRQ?oc=5"
+   },
+   {
+    "title": "매파적 연준·경제지표 발표 앞두고 미 10년물 국채금리 5% 근접",
+    "url": "https://kr.investing.com/news/forex-news/article-2194204",
+    "source": "Investing.com 한국어",
+    "pub_date": "26.12.01",
+    "section": "macro_industry",
+    "so_what": "미 10년물 국채금리 5% 근접, 금융계열사 금리 리스크 점검",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tRXBNQWJOZXd0aVJoUng5QVA0ODh3WDJiNnlOX2V3c1J5ZkNlUDNvMFF2TE5ISUxmNkEzeFZGa3pLZ2c4MUMzM1AwVUZFeXdlZ3c0Q0hfMW1jQzY2ZkkxSEJaMzRFME0?oc=5"
+   },
+   {
+    "title": "달러는 연준빨, 원화는 수출빨",
+    "url": "https://kbthink.com/investment/fx/daily/261201.html",
+    "source": "KB Think",
+    "pub_date": "26.12.01",
+    "section": "macro_industry",
+    "so_what": "달러·원화 환율 요인 분석, 금융계열사 환율 전망 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55NzNKTm5iMkJZZ2tqVzFlUDRLMnBGaDU5M1VMY0pPbnVrdndVMHF4NkQzU2Z2SjR1bVJlYmZVQkUzeGZhY0NHaC1rUl9PM01GV0oyQzdjemd2bElGVkhLNg?oc=5"
+   },
+   {
+    "title": "美 관세 압박에 EU는 하이브리드차 쿼터…韓 수출 27% 걸린 두 시장",
+    "url": "https://www.ajunews.com/view/20261201153704516",
+    "source": "아주경제",
+    "pub_date": "26.12.01",
+    "section": "macro_industry",
+    "so_what": "미·EU 対 수출 규제 동향, 수출 관련 리스크 시나리오 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sR3pDUzV4ZndTY3VtZGZtMnlqaW9RVjAxa0NwNFNRWHhJa0h6eGlBZjNTNmxxRHZTNkZFTG5ub2VtMjU4aGN5cl85SUdUR1FpaWJIS1V3SWV6Z9IBWEFVX3lxTFBhbTV2dFpiNkM0LXFEZ0FObnVGcU1vUHdSb05KQXUzSE5hRjNhTlFDYl9wbnpZODl5cnpLekJTSkF6Y29YMDdsWkItdnJBajFHdEtjbU50clQ?oc=5"
+   },
+   {
+    "title": "유진투자증권, 다올證 지분 52% 3000억에 인수…\"합병 추진 계획\"",
+    "url": "https://www.investchosun.com/site/data/html_dir/2026/12/01/2026120180183.html",
+    "source": "인베스트조선",
+    "pub_date": "26.12.01",
+    "section": "invest_ma",
+    "so_what": "증권사 지분 인수·합병 추진, 금융계열사 M&A 사례 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTUZTTjh6Ri02QWtPd3gwYzhQS3ozSzZwYU4zMzhNVXdYdHRHWEVQZHRfREdFNldlSHRrM2V0UXVqUEJWb1JyRGVZVzNUUFVVeUNrN1BJVWJZQ19LSlJWYUpSb1Y2cTRhdHAxRHF1NllaNGxwa3gwWlFvaDFDZmxiOEVlVQ?oc=5"
+   },
+   {
+    "title": "11월 스타트업 투자 3,827억원…1천억대 딜 無 ‘올해 최저’",
+    "url": "https://wowtale.net/2026/12/01/268885/",
+    "source": "와우테일",
+    "pub_date": "26.12.01",
+    "section": "invest_ma",
+    "so_what": "11월 스타트업 투자 올해 최저, 벤처투자 환경 점검 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5VX0RDcnJKRWRCSXIyYnBRZVh0bVAzRnJTcXlDUGJwRkJpN0I1VEhnVmNZQ3lIUGRjWFo4UW55SHNVbmlVMlF2eHAxUmw3RTg?oc=5"
+   },
+   {
+    "title": "ADC 도입 마더스제약, 수요예측 순항···신약개발기업 '피봇' 탄력",
+    "url": "https://www.greened.kr/news/articleView.html?idxno=356013",
+    "source": "녹색경제신문",
+    "pub_date": "26.12.01",
+    "section": "invest_ma",
+    "so_what": "ADC 도입 신약기업 수요예측 흥행, 바이오 투자 동향 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtQ1l1NG4yV210aGxZMzNmcE01YURUVTlTLXB1OWJoVm11NGhCdnJNMllQd1N2UFVQV1BZNFZCV0N1TVNxZ3B3dy1tYi1OZDdKVkR2TkYzTmRUVmFtSk5kN2JPb1ZxcFNj?oc=5"
+   },
+   {
+    "title": "엔키화이트햇, 공모가 상단 확정…확약률은 1.78%",
+    "url": "https://www.ibtomato.com/ExternalView.aspx?type=1&no=20319",
+    "source": "IB토마토",
+    "pub_date": "26.12.01",
+    "section": "invest_ma",
+    "so_what": "엔키화이트햇 공모가 상단 확정, IPO 시장 수요 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmSUJfNGVYTXZTbEF2SUNmM3l6NFA3OXNMak1zbGUtRUZMUlEtclNZZDh2Q3FIRm5hRmVjdUhRSWIzNG1Kdmo0aGVpQUw1eU0teXVVQlZwQkpwX2V2VUVfMDFLMkctd0lnbGc?oc=5"
+   },
+   {
+    "title": "셀트리온, 한·중·일 바이오혁신거점 구축…'바이오 주도권' 선점",
+    "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328206",
+    "source": "포인트데일리",
+    "pub_date": "26.12.01",
+    "section": "innovation",
+    "so_what": "셀트리온 한·중·일 바이오 거점 구축, 바이오 해외 전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyNllxX0s3b1MtSkdvOXRTakJCRGFlSEFISDdjbjF4OHNhRVVlTmpXel9wUFJ1TklfRjZieFYwLVVrS0R0V0ZmQXZyZWxlWkQ3cnotbVE4S0NhcmgwNkpMSEJCUUlORm45MXo4UWFoWXfSAXRBVV95cUxOTHRxenZBVmh6a1d5dVFyQTFwaGRjWl9IYzFhbXhkcFllS2k0ZGk1WWxWZWFfcmN0RnBfSGk3bFhPQnpHdnViek5vYjBWMUt0a2JpM3FlLVNTcU9BaGJHZXpaZkR5UUhEQUo2Tm5kMFZVS0NYUQ?oc=5"
+   },
+   {
+    "title": "삼성·셀트리온·SK까지…중국 바이오에 눈 돌리는 K-바이오",
+    "url": "https://www.news1.kr/bio/general/6372385",
+    "source": "뉴스1",
+    "pub_date": "26.12.02",
+    "section": "innovation",
+    "so_what": "중국 바이오 협력 확대 동향, 바이오 계열사 제휴 검토 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xNXZkRi1tWjlMTWFhU1ZPY3pQaUtrZ0JMTFRoSGdrYm5TczZ1QU91Zm9jS2lvcExMd3Q0RHpRWGp4Z0VFQktiRzdYNmtsS3N1M0E?oc=5"
+   },
+   {
+    "title": "금융위원회, AI가 이체와 결제 지시하는 시대 준비한다 : 내년 실증 착수하고 금융권 망분리 규제 완화 추진",
+    "url": "https://www.huffingtonpost.kr/article/262567",
+    "source": "허프포스트코리아",
+    "pub_date": "26.12.01",
+    "section": "innovation",
+    "so_what": "AI 이체·결제 실증과 망분리 완화, 금융권 IT 규제 변화 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE50T2RSS0RPcGc0ZnBuTnBNTENTNE1HcVNrSXNZLXZJc0hDYmh6ems1enNmcFpHZzFqeUUtS3hEUUJsS0xfYjJqUHliZlFwOWVsckdBbGZGQQ?oc=5"
+   },
+   {
+    "title": "현대차·기아, 車 넘어 로봇시장 공략…'모베드' 상용화 첫발",
+    "url": "https://www.g-enews.com/article/Industry/2026/12/2026120114265597112616b072_1",
+    "source": "글로벌이코노믹",
+    "pub_date": "26.12.01",
+    "section": "innovation",
+    "so_what": "현대차·기아 로봇 상용화 동향, 신사업 방향성 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ05pb1Q2aklNelM1WkxmdDFER1hxNUtTdWRZOXBOVVJ3NTE5andpVEdyQUZESjZ6Vl9Lbmo0VTJOMW0wckpnaTE2RC1ZamRLZUtrNjVCSVJEWlRoSVN6bFEwcWdleXVXdTJrWm1ZSmxOSDV0Z0dQVkp2ZVJ6NkRTTFBNYw?oc=5"
+   }
+  ]
+ },
+ {
   "date": "2026-12-01",
   "sent_at": "06:32",
   "news": [
