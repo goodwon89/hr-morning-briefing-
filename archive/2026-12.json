@@ -1,5 +1,209 @@
 [
  {
+  "date": "2026-12-03",
+  "sent_at": "01:28",
+  "news": [
+   {
+    "title": "하나금융그룹, 계열사 9곳 CEO 후보 추천… 은행·카드 수장 교체",
+    "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94192",
+    "source": "한국보험신문",
+    "pub_date": "26.12.02",
+    "section": "hr",
+    "so_what": "계열사 9곳 CEO 추천 사례, 그룹 수장 교체 기준 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02Rm5qME5FaXpnZnhZWFd6cDNNalpkVGNEM3NKbThkY0RubFZLQjh2WGhtYlBUZ3U0ei14VnN6N1lIRXVaU0dlMUQ2TGJwb0ktMUN6S0ZZWmljSWJjZjFpM2ZSYU1yZlV2Sko00gFvQVVfeXFMT3BkMWhTSDdCaURrVGdFNms0bm92djNmaHhCbld6NHVpMUFGQnN6R0tvMDNFQV9veDhHQ2p4b1EwOEdoYWtRZDUyU3FPMF9taUU1LUEwbFRuMExNUlgyZ3J4MHdfVExjWlljUHJSV3Rz?oc=5"
+   },
+   {
+    "title": "포스코 노사, 5개월 교섭 끝에 2026년 임단협 최종 타결",
+    "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=820796",
+    "source": "오늘경제",
+    "pub_date": "26.12.02",
+    "section": "hr",
+    "so_what": "5개월 교섭 타결, 임금 협상 일정·타결 조건 벤치마크 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XUy1kVk9ZWEVTbTNfZllsbDlOQzQ2WVQ3ZXZIVF9iZUtfQkJNLVFYNUhfU2trTEd4VS1zMlhTVUVrcGlxTzd4VlRsMTFuNmJ1ZFdVc0NWT3lvaWIxMEhWR1BJZTZxSmZnbmhhRVlyMUhjeG8?oc=5"
+   },
+   {
+    "title": "난임치료자 80%가 불안·우울 경험…\"유연근무 등 직장 내 지원 필요\"",
+    "url": "https://www.mt.co.kr/amp/thebio/2026/12/02/2026120216570988069",
+    "source": "머니투데이",
+    "pub_date": "26.12.02",
+    "section": "hr",
+    "so_what": "난임 직원 지원 제도(유연근무) 설계 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwQ1I0cGJHNnhhYzVVc0RFa1JwVWJkU3ZpU3dEeGpZMGxJbzNjbHEyQ0g0U19hVlpJN1Y2SjJrMnk0N2RBNGZINk5RbkRCQWVxeGpiUXNHU0Jhd256UmdlYmRsTlNQck8yVkhaMGNfWdIBb0FVX3lxTFAwQ1I0cGJHNnhhYzVVc0RFa1JwVWJkU3ZpU3dEeGpZMGxJbzNjbHEyQ0g0U19hVlpJN1Y2SjJrMnk0N2RBNGZINk5RbkRCQWVxeGpiUXNHU0Jhd256UmdlYmRsTlNQck8yVkhaMGNfWQ?oc=5"
+   },
+   {
+    "title": "대규모 공채 대신 ‘직무 맞춤 채용’ … 기업·구직자 사전 만남 늘어난다",
+    "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=93048",
+    "source": "워크투데이",
+    "pub_date": "26.12.02",
+    "section": "hr",
+    "so_what": "공채 대신 직무 맞춤 채용 확산, 채용 방식 전환 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FSlpJdV9NQkdsS1A3aXN0UlY1ZUxDOF9QTURwdU9leF9Sa2ppZ0VRWHRtQWdaUkhGQ1FWcW1qeHVNR0FzLWpOX3lyak1QT3g4MDFQZzVOWmplWVUwN202cXdxMmluSFllSjJvaA?oc=5"
+   },
+   {
+    "title": "6급서 5급으로 조기승진…인사처, 공직 인사혁신 확산 추진",
+    "url": "https://www.mt.co.kr/amp/policy/2026/12/02/2026120208521317002",
+    "source": "머니투데이",
+    "pub_date": "26.12.02",
+    "section": "hr",
+    "so_what": "공직 조기승진 확산, 발탁 인사제도 설계 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54THE0ZUNmOXdVQlJyR3RIaWMyVGViaW9ONUNlbEFxalBBWkE1X0ZpMTNrbHJXV3Q2RU5sT2ZqLVBGWXFIWWl4TUZFaTRSVlF6S2Y2NmZGY2lMSkJCdXhwZEwyaGV6RXdYTzQzR01ta9IBb0FVX3lxTE54THE0ZUNmOXdVQlJyR3RIaWMyVGViaW9ONUNlbEFxalBBWkE1X0ZpMTNrbHJXV3Q2RU5sT2ZqLVBGWXFIWWl4TUZFaTRSVlF6S2Y2NmZGY2lMSkJCdXhwZEwyaGV6RXdYTzQzR01taw?oc=5"
+   },
+   {
+    "title": "아마존 또 수백명 해고…워싱턴주서 1년여간 5,200명 일자리 잃었다 > 시애틀 뉴스/핫이슈",
+    "url": "https://www.seattlen.com/hot/71204",
+    "source": "SeattleN",
+    "pub_date": "26.12.02",
+    "section": "hr",
+    "so_what": "대기업 인력 감축 규모, 구조조정 리스크 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1jbHo0NTBhX2tIODlIalhLcGNxUHdtbDE4T0pvcmxWWVE4QU9RT3U2SXF1RFBpZGhFbG5XSFVxcV9GVmUxb3lpR0NR?oc=5"
+   },
+   {
+    "title": "클라우드 주역 된 ‘AI 에이전트’… AWS, 인프라·데이터·보안 판도 재편",
+    "url": "https://www.newscj.com/news/articleView.html?idxno=3454057",
+    "source": "천지일보",
+    "pub_date": "26.12.02",
+    "section": "ai_tech",
+    "so_what": "AI 에이전트의 클라우드 인프라 수요 변화, IT 계열사 전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xZno2bHAyRGxzVUpELUdWd2VSbTgxSkxRUlQwZnNtRmVXdUpDcmpid1ZCRnh1YjQzdkE0RVJXcG5vTEp0S2FvV3c3bUNMTkZKSnd4c0U5Q19vNmJ2eEkwd0JNUHdYa2dYQlE?oc=5"
+   },
+   {
+    "title": "국가 AI데이터센터, 고성능 GPU 지원으로 산업 혁신 가속…AI 모델 학습 5개월 단축부터 서비스 상용화까지",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=42998",
+    "source": "인공지능신문",
+    "pub_date": "26.12.02",
+    "section": "ai_tech",
+    "so_what": "국가 AI데이터센터 GPU 지원, 자체 AI 학습 인프라 활용 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtaTdlT0Z2cDNKbnc5d1JKVFNZVVhVSFRSLVFYNVdfUmhIbGVaZHlJLW4xalZjaE5QT05kSGxuaWdqVFp1dXBpODRDa0ZVMERDangxNkRuN1Y5X1VxMkpuZzVjMkVSbEk?oc=5"
+   },
+   {
+    "title": "“AI 도입만으로는 부족하다”… 베스핀글로벌이 내다본 2027년 AI 시장",
+    "url": "https://www.newstap.co.kr/news/articleView.html?idxno=338927",
+    "source": "뉴스탭",
+    "pub_date": "26.12.02",
+    "section": "ai_tech",
+    "so_what": "2027년 AI 시장 전망, 도입 후 활용 역량 투자 판단 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpMm5lTWNWajI0T3cwNzdHQVVCVnpJMkhlNTA2MDE0eTBYd2lhYURVU1RkQzktczdRMmpmdGxTNXRpT2xUWEZRZmxaUWlmYmoxdzJxS0p3MW14bWdHZ0RoeUpwRE5xUU9YZTJIQQ?oc=5"
+   },
+   {
+    "title": "미국 8개 주 학부모, 구글에 집단소송...\"학교 AI 도입 강제\"",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218032",
+    "source": "AI타임스",
+    "pub_date": "26.12.02",
+    "section": "ai_tech",
+    "so_what": "학교 AI 도입 집단소송, AI 도입 시 법적 리스크 점검 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXQkVUaXU0N1R6Y2VHczJVRUt4TnpJUUd6TG1hSlRrTnJxUnlxVmViN2pxOXNiSUhITWJJbTM5Sm1ldUNqTDZHNU5NZ3R0TlFjVWlKZHJ4bm80WnIwS0dzRzdBanEtR3FVbGc?oc=5"
+   },
+   {
+    "title": "iM증권 \"반도체 수출 265% 폭증…삼성전자·SK하이닉스 슈퍼사이클 지속\"",
+    "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510548",
+    "source": "핀포인트뉴스",
+    "pub_date": "26.12.02",
+    "section": "macro_industry",
+    "so_what": "반도체 수출 265% 증가, 반도체 업황 관련 투자 판단 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BZGZQUWtFd0F4Vl9NdDl4bVVaZ1hjUXpMZ0JZR2llWEZ6U2VOeWk2clZRdUlQUDhhcFhhQVR3cXBmN3pES21OM3dvd1puWEExMi03cVZrM0pzekI2dE01MXBpU3prcjk3VkRwTm15bzF4X1k?oc=5"
+   },
+   {
+    "title": "스테이트스트리트 \"물가 내년 1~2월 정점…'K-보너스', 수요측 물가압력↑\"",
+    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447703",
+    "source": "연합인포맥스",
+    "pub_date": "26.12.02",
+    "section": "macro_industry",
+    "so_what": "내년 초 물가 정점 전망, 임금·비용 계획 수립 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqUWF1d1RQOFdkMjRmMVdMdHc3ajZQblVwNTFHajdTMG16OHlzWnBOQkhEcTlHYkRPb1NUcFVzRi1kQkN0eU02MU1ZWFRab2lhOF9UTXlrY1kwTGlxd0hEWE9WaGU5c1NScUdORDhuUi13WGdv?oc=5"
+   },
+   {
+    "title": "美 철강 관세 장벽에도 대미 수출 219% 급증…AI 데이터센터가 살린 K철강",
+    "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510432",
+    "source": "핀포인트뉴스",
+    "pub_date": "26.12.02",
+    "section": "macro_industry",
+    "so_what": "철강 대미 수출 급증, AI 데이터센터 수요 확대 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0yNlVvQThpX3ZRM3d6akM4M1I5bTZzWjVRZlRlWGxHamh2MzhwWHMyeC02bHg1WUE2U1lkdHhGc1I1ems3UlpjbWdLdDgwa2FHWi00aUVXQUdDM2ZRM2lWYnowd2ctcWRMbzVXT2FXMkhYTlFCUHIw0gF3QVVfeXFMTTI2VW9BOGlfdlEzd3pqQzgzUjltNnNaNVFmVGVYbEdqaHYzOHBYczJ4LTZseDVZQTZTWWR0eEZzUjV6azdSWmNtZ0t0ODBrYUdaLTRpRVdBR0MzZlEzaVZiejB3Zy1xZExvNVdPYVcySFhOUUJQcjA?oc=5"
+   },
+   {
+    "title": "‘수출 1조달러 시대’ 코스닥은 코로나19 때보다 힘들다",
+    "url": "https://www.hani.co.kr/arti/economy/finance/1290216.html",
+    "source": "한겨레",
+    "pub_date": "26.12.02",
+    "section": "macro_industry",
+    "so_what": "코스닥 기업 어려움 지속, 바이오·IT 계열사 자금 계획 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4aVpFV3dHcWcyQ254RWJuMVMtN0JReDdGRkVIN2xuUjFNMm44NXZpcFJlbnRFSEZnNnJnbkd4WlhfUkZZMFhkODRyNXFoakRGdHR6bU92UFpjcGJxc1VaSDhSQ0tuNms?oc=5"
+   },
+   {
+    "title": "미공개 M&A 정보로 200억대 부당이득…상장사·사모펀드 임원 등 11명 적발 By 인포스탁데일리",
+    "url": "https://kr.investing.com/news/stock-market-news/article-2195912",
+    "source": "Investing.com 한국어",
+    "pub_date": "26.12.02",
+    "section": "invest_ma",
+    "so_what": "미공개 M&A 정보 악용 적발, 임직원 내부정보 관리 점검 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlbFQ2bE5Ka1dOMDEwdVRxbFFZd2UxaVVxc3p1TW5tc2RSdmxyT2N0em5IeFhpUlNjZjYtS05kOVZrcWdYUmtXN2UtQ1NQR0Q0QmFCMUJ3VEI0blN2QXUtUUpsYkJJVTRhWlhqS1g3c2g?oc=5"
+   },
+   {
+    "title": "올해 54곳 상장해 4곳만 공모가 웃돌아…내년 IPO 시장 다를까",
+    "url": "https://news.bizwatch.co.kr/article/market/2026/12/02/0004",
+    "source": "비즈워치",
+    "pub_date": "26.12.02",
+    "section": "invest_ma",
+    "so_what": "올해 공모가 상회 4곳, 내년 IPO 일정·밸류 계획 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MemlDTUxGenBJb0x3UjF1cjFWWTdaVi00c2ZLOF9jSjFzZV9LT0ZWUE9hVGo2bXduUmxDbWNGeDJ1TzRKNTBrUUdKcE1MYmUxeHdnbVRuNk1oU3dGV2xYaWltQWZzTzNYQlE?oc=5"
+   },
+   {
+    "title": "'자금 조달처'에서 '투자 격전지'로…중동에 꽂힌 글로벌 PE",
+    "url": "https://marketin.edaily.co.kr/News/Read?newsId=04152486645674584",
+    "source": "마켓인",
+    "pub_date": "26.12.02",
+    "section": "invest_ma",
+    "so_what": "중동 PE 투자 확대, 해외 투자처 검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE85dTFObkhDcTNuQ0tFdXJoTy13ZGd5ZlhQZk1aellGQVBHUVJPUnVSd1UtNk1SNjVveVdCX2RUZXJBWTE2RlpDTWYtbHJYUEh5WkxlTlVIVnRkSjd4b29zR3JPZTZfYlNmaEM5WXRVYXdlUQ?oc=5"
+   },
+   {
+    "title": "기술평가 AA 받은 라이드플럭스도 발 돌렸다···‘상장 한파’ 갇힌 K스타트업",
+    "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425475",
+    "source": "시사저널e",
+    "pub_date": "26.12.02",
+    "section": "invest_ma",
+    "so_what": "기술력 있어도 상장 어려움, 투자 회수 전략 점검 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9odDNiaGxTZXo2ZEdWc2FJRFhrRkhxN3llM2RBbFNOS3FRQmJRM01SX0RhYXdrckh1SkE3aTVTU1R2eW9ydXNvOWRvb2tWUnNuNjREUlhXX3VkYTNwZVlGYXViVGpyWG1jSWdTOWdZcjUzSENhSXfSAXZBVV95cUxPaHQzYmhsU2V6NmRHVnNhSURYa0ZIcTd5ZTNkQWxTTktxUUJiUTNNUl9EYWF3a3JIdUpBN2k1U1NUdnlvcnVzbzlkb29rVlJzbjY0RFJYV191ZGEzcGVZRmF1YlRqclhtY0lnUzlnWXI1M0hDYUl3?oc=5"
+   },
+   {
+    "title": "제약·바이오사 외부 신약 찾기 분주…연구개발 리스크 분산",
+    "url": "https://m.tf.co.kr/amp/economy/2396058.htm",
+    "source": "더팩트",
+    "pub_date": "26.12.02",
+    "section": "innovation",
+    "so_what": "제약·바이오 외부 신약 탐색 확대, 바이오 계열사 R&D 전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAwUXc2b05QUGxpMmQ2VEJrSUJPMEJFS3BOUXVDMk4ySXBleFE1OUVqbUF0YTZ5S052U183OWJrUkZ3Z1dxblo0ZUVzWXVfelNhME84dtIBVEFVX3lxTFAwUXc2b05QUGxpMmQ2VEJrSUJPMEJFS3BOUXVDMk4ySXBleFE1OUVqbUF0YTZ5S052U183OWJrUkZ3Z1dxblo0ZUVzWXVfelNhME84dg?oc=5"
+   },
+   {
+    "title": "삼성카드, 12년 만에 해외 진출 재추진…'법인 설립→지분 투자'로 선회",
+    "url": "https://www.fetv.co.kr/news/articleView.html?idxno=314559",
+    "source": "FETV",
+    "pub_date": "26.12.02",
+    "section": "innovation",
+    "so_what": "삼성카드 해외 진출 방식 선회, 금융 계열사 해외 진출 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uOS04bERMV2dTTk5fTHUtSlJCMnZpSlFxeUFJZHBGaGxZUEJsZVRrTGZBOU9MaTRkRGZvaE5CXzBsNEd3cGZPN3o2QlNnVlh4NWpDam9lMFRveEhwS0VvT054ZTBsZHNF?oc=5"
+   },
+   {
+    "title": "정부, 자율주행 데이터 활용 규제 완화…개인정보보호법 개정 검토 예정",
+    "url": "https://www.epnc.co.kr/news/articleView.html?idxno=410608",
+    "source": "테크월드",
+    "pub_date": "26.12.02",
+    "section": "innovation",
+    "so_what": "자율주행 데이터 규제 완화 검토, 데이터 활용 규제 변화 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92WWtvZ0FfdFEwLXkzbV82T2U2Y3Fta0NaZS1rUTdhejJUblRMczF3OHRHWmk0cUhMMlQtZk95RkJLUDVnN04xNGtUeEYxMDVvV1lkRGJaN3puaHYzMExLd2s2QkFqTF9P?oc=5"
+   },
+   {
+    "title": "기술이전 넘어 장기 수익 모델로…피노바이오, ADC 플랫폼 확장",
+    "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889307",
+    "source": "한스경제",
+    "pub_date": "26.12.02",
+    "section": "innovation",
+    "so_what": "ADC 플랫폼 기술이전 수익모델, 바이오 계열사 수익 구조 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lc0w1RENBQ0NucS1pLVZCRlAybk5yZmJBczc3dWQ5cHV6Wmt3c1dhVTFuanQ1a3pnQjJOTGhkcGZPQnRzU0xSTXNsRkhOb0RFeTlHbHV1Q1ppb1U0RmRIYVZ2bXM3Uy15OVc4?oc=5"
+   }
+  ]
+ },
+ {
   "date": "2026-12-02",
   "sent_at": "06:32",
   "news": [
