@@ -1,5 +1,209 @@
 [
  {
+  "date": "2026-12-04",
+  "sent_at": "06:32",
+  "news": [
+   {
+    "title": "AI 활용 시험 부정행위 막는다…인사처, 관계부처 협의체 출범",
+    "url": "https://www.viva100.com/article/20261203501226",
+    "source": "브릿지경제",
+    "pub_date": "26.12.03",
+    "section": "hr",
+    "so_what": "AI 부정행위 대응 체계 변화, 사내 시험·평가 기준 점검 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBucGxCNWJjeklBbWdyX2tYUXAzS3NLUXR1TW5lY2xMSkFPTkZiZ1o1alU5a1FEVHlybURFdzU3aHZRZ1Jkb0stWWhHZzVSYnpIdGxNVnRYYmVPQQ?oc=5"
+   },
+   {
+    "title": "美 기업 11월 감원계획 전월비 71% 증가…전년비 6% 증가",
+    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447971",
+    "source": "연합인포맥스",
+    "pub_date": "26.12.04",
+    "section": "hr",
+    "so_what": "미국 감원계획 증가, 국내 채용·인력계획 환경 참고 지표",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ua045TXhhZ2ZtMVNPN3R0dC0wSnZ2ZXVJdFNrSjBtSTFTa3k4TWhkdWIwNnlQU3o0NDRtWnMxbHFncWdhNWVtWmwxVGhqbVJONDlXamtJQnQ1REoyN3RhOFVvN3hBeHRBTnh1NW50TjNXRzFM?oc=5"
+   },
+   {
+    "title": "위험성평가 고시 전부개정",
+    "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230543",
+    "source": "법률신문",
+    "pub_date": "26.12.03",
+    "section": "hr",
+    "so_what": "위험성평가 고시 개정, 계열사 안전보건 관리체계 점검 필요",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9weHVmNFBqd0htWkdVY2hST2tHT05MbnQwazFfbGhialhtWXQwMXAyQl9kMHVWbmotRDRBY0RPTnYwWEJPMkhCYVJxOWxlaFZkRGE0QjgtTU1LMnFocTFDMkYtbm5LcklqY3B0VHJ30gFyQVVfeXFMTW9IUklfNDhGMnNOVEd5OGdsU2NxX0JLbUU1UUJDRmoxYy1Uem42ZUNJNm9PYzdVYU5heFpPUGpBQ3REd21NVDlLRHJWUmVyc1RfRlhJUUhUUzM3VU5VRVFqMUxuRnJDZjJJQXRmaXdURFRn?oc=5"
+   },
+   {
+    "title": "日 도쿄-지방 연봉격차 최대 2천100만원…청년 지방이탈 원인",
+    "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1449104",
+    "source": "연합뉴스 한민족센터",
+    "pub_date": "26.12.03",
+    "section": "hr",
+    "so_what": "지역 간 연봉 격차 수치, 지방 근무 보상 설계 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1QXFVZnlScUprOHppd3N6YlpibjFKLXBQOFBNMDZlT3BjRHJPd2JqWXctRkp4dk13SlpyUlp0N281NzFxWjBscUpObF9iR0Ntd3BjYlRFWnBjZV9MYXlvMm9EZFh1Z2Via1JGWVdsMHlBLXRi?oc=5"
+   },
+   {
+    "title": "성과급보다 센 고금리...금리인상 여파 본격화",
+    "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01197206645675240",
+    "source": "마켓인",
+    "pub_date": "26.12.04",
+    "section": "hr",
+    "so_what": "금리 인상이 임직원 재무 부담에 미치는 영향, 보상 설계 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WSnF3SXdlTlNpUHcxeWYtdmp2NUtFSnU5dU9qRjl0OXhFVmJXa0FkWWRrWEVFWF9vbjhheW5JalRtN05fTXhxc19wYVlmVXpka2hCb1luQ0g0REx1QlppNjdXVHNGQ3BZcEFfVWJwSE1jVVk?oc=5"
+   },
+   {
+    "title": "장애인 선수 고용 확대…경북도, 기업 채용·훈련 연계 추진",
+    "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=820881",
+    "source": "오늘경제",
+    "pub_date": "26.12.03",
+    "section": "hr",
+    "so_what": "장애인 고용 확대 정책, 계열사 고용 의무·채용 연계 검토 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VTDR0Z3VDLXRFRHN5YUJqYUFxUkhXNFhWeHFHLW5pZ1gydHhYdTN0WkEtdnp4OXh4a2lQRGZhV2JYV1JDVWdOLVNHTW1iWUpEeVBDUE4yckJ3NTVkVmN1MWJqWUtBbWpGMG1lZnUtaGt3b00?oc=5"
+   },
+   {
+    "title": "스스로 일하고 움직이는 AI…클라우드 공룡 AWS '인프라 재설계' 승부수",
+    "url": "https://news.mtn.co.kr/article/2026120316201674571",
+    "source": "MTN 머니투데이방송",
+    "pub_date": "26.12.03",
+    "section": "ai_tech",
+    "so_what": "클라우드 인프라의 AI 자율화 흐름, IT 계열사 인프라 투자 방향 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8za204OTN4dHVYWTBlWVdjWDZRMmdZYjhCbjkyZm5fY3Q4SUNId1BZdXpHQWI3SHZwaHAtaUw0WW1IbVFjU3BnangtZUpnUWEzV0lQN3ozdFk2N0lLNERV?oc=5"
+   },
+   {
+    "title": "한국선급, AI 에이전트로 선급업무 혁신…직원 개발 기술 상용화",
+    "url": "http://www.haesanews.com/news/articleView.html?idxno=153590",
+    "source": "해사신문",
+    "pub_date": "26.12.03",
+    "section": "ai_tech",
+    "so_what": "금융·공공 업무에 AI 에이전트 상용화 사례, 업무 자동화 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TVHg2aFFRMG5pV0xJLVdpRDFwSjlTNGtBZlZ0a1pOZWExb3J0eU1CM0oyd1lMc0pFX2JWNXFtd20wX3NJMlpiS3NJbTlZa09XUjhuZzFXbG9DYW1vUmtCeEZwZ2s1cGt6dGEw?oc=5"
+   },
+   {
+    "title": "래블업, AI 인프라 최적화 기술로 추론 클라우드 정조준",
+    "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=717807",
+    "source": "디지털투데이",
+    "pub_date": "26.12.03",
+    "section": "ai_tech",
+    "so_what": "AI 추론 인프라 최적화 경쟁, IT 계열사 사업 기회 점검 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84MWpIQ2VrZWdFTUlWMEYtU3NHZlRxNlZianctMVFtYWg0VENBMndXaUNidjZLNFBMOXV0amVZOFFud1JxeFVsWmJFbGk3NENfa0N5N1ZHNF9BVEMzb3VFX1VFMjhsOGYtTDJYS3lLbFhkOUk?oc=5"
+   },
+   {
+    "title": "신한은행장 후보에 김정남…영업·AI 혁신 앞세운 세대교체",
+    "url": "https://www.dongponews.net/news/articleView.html?idxno=62077",
+    "source": "재외동포신문",
+    "pub_date": "26.12.03",
+    "section": "ai_tech",
+    "so_what": "시중은행 CEO 후보의 AI 혁신 강조, 금융 계열사 디지털 전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1POVQ1ZWRPYXp5SGIweWVTd1dZRzdkMS10eFp4cDFxa2NnbjF4MDhWdENGeVVSV3RnNmdIdXB2V1NFbVlaYThJYW9TX1dWUkF1Mk9CT0dTM1VacG5oMHhwQlY2OXpRWFM2VnBYXw?oc=5"
+   },
+   {
+    "title": "국금센터 \"내년 장기금리·달러↓…세계경제 3%대 중반 성장\"",
+    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447898",
+    "source": "연합인포맥스",
+    "pub_date": "26.12.03",
+    "section": "macro_industry",
+    "so_what": "내년 금리·달러 전망, 금융 계열사 자산·조달 계획 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHeTJ2cVcwWGU4S1hEalNlaGJkVTloeFdnNUJ5Y0hjV3FIa3hwSjdiWGFuY0Y5c0YyUDB2M05mU0lGQXphYUg2VlhVVFotUEk2Nl9Gd2c3bGxjWE9DVGswMUFEQW5DWmc5QVdkMGJQWll4aGIy?oc=5"
+   },
+   {
+    "title": "삼전닉스 걱정은 하는 게 아니다…\"반도체 슈퍼사이클 압도적\"",
+    "url": "https://www.hankyung.com/article/2026120234626",
+    "source": "한국경제",
+    "pub_date": "26.12.02",
+    "section": "macro_industry",
+    "so_what": "반도체 슈퍼사이클 전망, 반도체 관련 투자·고객사 노출 점검 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LYmtISm1tQW1DYjBWTTh4LUUyZWtxN1JQeGc2NFRjTkJjakxqNW9xV2RtX1dEVTZjendtQmlzNVJ4QWtuY3ZnT0NwM2lfNlN0cndoYXp3ZmFvUQ?oc=5"
+   },
+   {
+    "title": "미국 무역법 제301조, 새로운 관세 전략의 중심에 서다(하)",
+    "url": "https://taxtimes.co.kr/news/article.html?no=277933",
+    "source": "한국세정신문",
+    "pub_date": "26.12.03",
+    "section": "macro_industry",
+    "so_what": "미국 통상법 301조 관세 전략, 수출 기업 리스크 점검 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KbTUyanRMTnBKYm5WYzM0WWhhLVpnQ2pGZ2tnUkFZWGNaQTkxZHdZNDZLdVFWSmZEWVVGbzNNWDNGYUpPWUVObTF0R1diTUY0OGVEX3hBbUs2eHd1aHdJ?oc=5"
+   },
+   {
+    "title": "국토연구원 \"부동산 정책 분석에 통합DB 필요\"…주택소유자 통계 이달 말 공개",
+    "url": "https://www.newstomato.com/readnews.aspx?no=1322951",
+    "source": "뉴스토마토",
+    "pub_date": "26.12.03",
+    "section": "macro_industry",
+    "so_what": "주택소유자 통계 공개, 부동산 금융 여신 심사 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pbTBjODJMMUdhWXpwM280UGFnSTFGbkR2dEhLU2h6VW5ONHRLSENRamN3QUx4dTlCU3h0WUl1bjNfN0lKRXJZa0NscGdYcmo4RWN0QldMMGlub2ZmeUEtYg?oc=5"
+   },
+   {
+    "title": "흥행에서 외면까지…반년 만에 뒤집힌 바이오 IPO",
+    "url": "https://news.bizwatch.co.kr/article/healthcare/2026/12/02/0019",
+    "source": "비즈워치",
+    "pub_date": "26.12.03",
+    "section": "invest_ma",
+    "so_what": "바이오 IPO 흥행 급락, 바이오 계열사 상장 전략 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqcmpaLTNGLUh5U0RhMGJQdGR4aFRGa0VZRnRBUklxcXEtMnBtNzd3dmRHalRmSTNpMmlpZWt6WUxhNEhDX3RFNlNJOGpEVmFTRjFjbS04YUFRb050SDJDVEJPbmZTcEJqYWcxTGROcw?oc=5"
+   },
+   {
+    "title": "VC협회 김학균 \"벤처투자 역대 최대…내년 회수시장 활성화\"",
+    "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091233",
+    "source": "신아일보",
+    "pub_date": "26.12.03",
+    "section": "invest_ma",
+    "so_what": "벤처투자 역대 최대 수치, 그룹 투자 집행 여건 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90R3RsRm5XeVJETUJOQi1aWDY3VFhTd2lnandHWEhqTEtWYU9DSkVQWjdjaHZac05UVTdxNmtUWU9mSnRYNjd3cnk4UjFpaHhrTDZERE1SUEsteE16XzVoUFBNZ3phVDVMSndYTldsTDM?oc=5"
+   },
+   {
+    "title": "M&A 정보가 돈 되는 순간…PEF 임원까지 가담한 200억대 거래",
+    "url": "https://thetracker.co.kr/View.aspx?No=4342202",
+    "source": "더트래커",
+    "pub_date": "26.12.03",
+    "section": "invest_ma",
+    "so_what": "M&A 정보 유출 적발 사례, 내부통제 점검 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Pajk1Vk5fS0dHaDhBZE96MWZNakZaNTc2Y3Y3R3c0cXhITVNEZmdsRm5VTnJZcHl6RkVwZlRMdC16bGRVMThnN19PMmtkNnhqUDktR2xudXY?oc=5"
+   },
+   {
+    "title": "11월 IPO 빈손 흥행... 연말 범한메카텍, 내년 '대어' 무신사 온다",
+    "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=820915",
+    "source": "오늘경제",
+    "pub_date": "26.12.03",
+    "section": "invest_ma",
+    "so_what": "11월 IPO 시장 수치, 연말 공모 일정 계획 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtcDNzVGQtRy1aX3pSNFNsVEpLTlhzVk44TFBHQUNNdmE1S3Q5V3hHY3lBN2M0MllDTjBjZHFEY0dSMEtadlNrRDFxWDhad1B6OXNWN0RaRzhFSkhiWDJiTVh6ODhQZDY5N2hwbEJXUENGdkU?oc=5"
+   },
+   {
+    "title": "차광렬 차바이오그룹 연구소장, 美 CIC와 오픈이노베이션 논의",
+    "url": "https://mpharm.edaily.co.kr/News/Read?newsId=03732646645674912&mediaCodeNo=257",
+    "source": "팜이데일리",
+    "pub_date": "26.12.03",
+    "section": "innovation",
+    "so_what": "차바이오그룹 미국 CIC 협력 논의, 바이오 오픈이노베이션 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZzUxTXIxV2RiblNvSEpESE9RMThUdndiUUkwa3BsblJvbmVaaTBLTXVwUDBwZTh3Y3ZWZjBoU1FJbkJEWklSOTFUTkFUaF9faUt6bnZ2d1ZmZTNZUG80UmNrYmh0T0V3YmZfczNrNmc1QlRWNmlCaXVQSXBFN1h4UGxaUWc?oc=5"
+   },
+   {
+    "title": "정부, 2026년 하반기 기획형 규제샌드박스 과제 3건 선정",
+    "url": "http://seonamtoday.com/news/view.php?idx=56734",
+    "source": "서남투데이",
+    "pub_date": "26.12.03",
+    "section": "innovation",
+    "so_what": "기획형 규제샌드박스 과제 선정, 신사업 규제 검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HaTc2eFlla1I4ZVdMWVVXYXpGUzB4emx3ZFctUExscVFQdjJqaXMxZVpJaF9ITktidnh6SUtpN3pneGpXbFFpaUlNbDlBMy02bVBrdUFrSF9sUQ?oc=5"
+   },
+   {
+    "title": "퀄컴, 韓 스타트업 5곳과 엣지 AI 기술 선보여…상용화 지원",
+    "url": "https://www.mt.co.kr/tech/2026/12/03/2026120312570237085",
+    "source": "머니투데이",
+    "pub_date": "26.12.03",
+    "section": "innovation",
+    "so_what": "퀄컴 엣지 AI 스타트업 상용화 지원, IT 협력 파트너 탐색 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vWnFZZ0lvZUt5OXhIYXNqRTRCZlBYekpsWlRScVBWLXlFaC05WVlGd2NtREx0N0UtbngyRWZFQVA3bVBLMXJuUWtvY3dZQ2pDVVRqVTcwa3B4ZVhLSmJ6TVJ1Qk51eDjSAWxBVV95cUxPSnlibTJDY0o0d1pPSWFleWFtbVdqRVRQWlFRcjB5WENTWDYyNGVnMUoyZnZFclJBcUJlLXFzQWJ1Q1F0NTV4T3VFX3RzeTNwalgwX3VXc0hQWUpoZE9qYmVURTVSUDdsV0pzbmk?oc=5"
+   },
+   {
+    "title": "알티베이스, 베트남 진출 노하우 공유…동남아 DBMS 시장 공략 가속",
+    "url": "https://www.etnews.com/20261203000119",
+    "source": "전자신문",
+    "pub_date": "26.12.03",
+    "section": "innovation",
+    "so_what": "DBMS 기업의 베트남 진출 노하우, 해외 진출 전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBaRmlwWGQyTXo2Z3V3Z1pUS09FYXdiMG1fbHFWOFNmVFY3aUtRSGhaaGc5QUI2WDc5bXl2VE9ZYU1SMkFGM09XT0h3anl2dw?oc=5"
+   }
+  ]
+ },
+ {
   "date": "2026-12-03",
   "sent_at": "01:28",
   "news": [
