@@ -1334,9 +1334,14 @@ def _smtp_send(subject: str, html_body: str, text_body: str, recipients: list) -
 
 def send_newsletter(subject: str, html_body: str, text_body: str, recipients: list) -> None:
     """웹앱 설정 시 수신자별로 개별 발송(개인별 구독 취소 링크), 아니면 BCC 묶음 발송"""
-    if not tracking_on():
-        _smtp_send(subject, html_body, text_body, recipients)
-        return
+    # BCC 묶음 발송(수신자=발신 계정, 90명씩) — 보낸편지함에 건별로 쌓이지 않도록 함.
+    # 구독 취소는 메일(mailto)로 접수. 아래 개별 발송 코드는 복구용으로 남겨 둠(도달 불가).
+    mailto_unsub = f"mailto:{ADMIN_EMAIL}?subject={UNSUBSCRIBE_SUBJ}"
+    _smtp_send(subject,
+               html_body.replace(UNSUB_TOKEN, esc(mailto_unsub)),
+               text_body.replace(UNSUB_TOKEN, f"{ADMIN_EMAIL} (제목: 구독 취소)"),
+               recipients)
+    return
     gmail_user = os.environ["GMAIL_USER"]
     gmail_pass = os.environ["GMAIL_APP_PASS"]
     failed = []
