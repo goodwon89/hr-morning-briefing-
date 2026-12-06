@@ -18,9 +18,14 @@ v2 변경 요약
   ANTHROPIC_API_KEY, ANTHROPIC_MODEL             (선택: AI 큐레이션)
   DRY_RUN=true   → 발신 계정(GMAIL_USER)에게만 [TEST] 메일, 아카이브 저장 안 함
   FORCE_SEND=true → 공휴일·중복·대기 조건 무시하고 즉시 발송
+
+중복 발송 방지 (2026-12-04 사고)
+  큐에 줄 서 있던 실행은 트리거 시점 커밋을 체크아웃하므로 오늘자 아카이브를 보지 못한다.
+  → 수집·발송 전에 원격 main의 최신 archive/data로 작업트리를 맞추고(git fetch + ff/reset,
+    실패 시 GitHub Contents API로 원격 아카이브 직접 확인), 오늘자 기록이 있으면 즉시 종료한다.
 """
 
-import os, re, sys, json, time, hmac, hashlib, smtplib, functools, html as html_lib
+import os, re, sys, json, time, hmac, hashlib, smtplib, functools, subprocess, html as html_lib
 from datetime import datetime, timedelta, timezone
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
@@ -340,6 +345,192 @@ def save_entry(entry: dict) -> None:
     with open(ARCHIVE_INDEX, "w", encoding="utf-8") as f:
         json.dump({"months": months, "updated": entry["date"]}, f, ensure_ascii=False, indent=1)
     print(f"  아카이브 저장: {_month_file(month)}")
+
+
+# ──────────────────────────────────────────────────────────────
+# 원격 최신 상태 동기화 · 중복 발송 방지
+# ──────────────────────────────────────────────────────────────
+# 2026-12-04 사고: 05:47 예약 실행이 06:30 발송·아카이브 커밋(d854450)을 마친 뒤, 06:25
+# cron-job.org 호출로 줄 서 있던 실행(run 47206418440)이 시작됐다. 이 실행은 트리거 시점
+# 커밋(8e59dee)을 체크아웃해 오늘자 아카이브를 보지 못했고, 111명에게 같은 브리핑을 한 번 더
+# 보낸 뒤 archive/2026-12.json rebase 충돌로 실패했다.
+#  → 수집·발송 전에 원격 main의 최신 archive/data로 작업트리를 맞추고, 그래도 오늘자 발송
+#    기록이 있으면 수집조차 시작하지 않고 종료한다.
+GITHUB_API_URL = "https://api.github.com"
+SYNC_BRANCH    = (os.environ.get("SYNC_BRANCH") or "main").strip()
+
+
+def _git(*args: str, timeout: int = 120) -> tuple:
+    """git 명령 실행 — 예외 없이 (성공여부, 출력) 반환"""
+    try:
+        cp = subprocess.run(["git", *args], capture_output=True, text=True, timeout=timeout)
+    except Exception as e:  # git 미설치·타임아웃
+        return False, f"{type(e).__name__}: {e}"
+    out = (cp.stdout or "").strip() or (cp.stderr or "").strip()
+    return cp.returncode == 0, out
+
+
+def _gh_api_headers() -> dict:
+    h = {"Accept": "application/vnd.github.raw+json", "Cache-Control": "no-cache",
+         "X-GitHub-Api-Version": "2022-11-28"}
+    token = (os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or "").strip()
+    if token:
+        h["Authorization"] = f"Bearer {token}"
+    return h
+
+
+def _remote_reachable(owner: str, repo: str, headers: dict):
+    """저장소 접근 가능 여부 — True/False/None(알 수 없음). 404가 파일 없음인지
+    저장소 접근 불가인지 구분하기 위해 404일 때만 호출한다."""
+    try:
+        r = SESSION.get(f"{GITHUB_API_URL}/repos/{owner}/{repo}", headers=headers, timeout=15)
+        if r.status_code == 200:
+            return True
+        if r.status_code == 404:
+            return False
+    except Exception:
+        pass
+    return None
+
+
+def remote_month_entries(month: str, owner: str, repo: str, retries: int = 3):
+    """GitHub Contents API로 원격 archive/YYYY-MM.json 읽기.
+    반환 (entries, 설명): 파일 없음 = ([], …) / 조회 실패 = (None, 사유)"""
+    if not (owner and repo):
+        return None, "GITHUB_OWNER·GITHUB_REPO 미설정"
+    url = f"{GITHUB_API_URL}/repos/{owner}/{repo}/contents/{_month_file(month)}"
+    headers, last = _gh_api_headers(), ""
+    for attempt in range(retries + 1):
+        try:
+            r = SESSION.get(url, params={"ref": SYNC_BRANCH}, headers=headers, timeout=15)
+            if r.status_code == 401 and "Authorization" in headers:
+                # 잘못된 토큰이 섞여 있으면 인증 없이(공개 저장소) 다시 시도
+                headers = {k: v for k, v in headers.items() if k != "Authorization"}
+                print("  [경고] GitHub 토큰 인증 실패(401) — 익명으로 다시 조회합니다.")
+                continue
+            if r.status_code == 404:
+                # 이번 달 발송 기록이 아직 없는 경우와 저장소 접근 불가를 구분
+                if _remote_reachable(owner, repo, headers):
+                    return [], f"원격 {_month_file(month)} 없음"
+                return None, f"저장소 {owner}/{repo} 접근 불가(404)"
+            if r.status_code in (403, 429):
+                last = f"API 한도 초과(HTTP {r.status_code})"
+            else:
+                r.raise_for_status()
+                data = r.json()
+                return (data if isinstance(data, list) else []), f"원격 {_month_file(month)}"
+        except Exception as e:  # 네트워크·HTTP·JSON 오류
+            last = f"{type(e).__name__}: {e}"
+        if attempt < retries:
+            time.sleep(2 * (attempt + 1))
+    return None, last or "조회 실패"
+
+
+def remote_sent_today(today_key: str, owner: str, repo: str):
+    """원격 아카이브에 오늘자 발송 기록이 있는지 — True / False / None(확인 불가)"""
+    entries, detail = remote_month_entries(today_key[:7], owner, repo)
+    if entries is None:
+        return None, f"원격 확인 불가 — {detail}"
+    return any(e.get("date") == today_key for e in entries), detail
+
+
+def sync_worktree(owner: str, repo: str, retries: int = 3):
+    """발송 전 작업트리를 원격 최신 커밋으로 맞춘다. 반환 (성공여부, 설명)
+    — 큐 대기 뒤 시작한 실행도 최신 archive/data를 보므로 중복 판정이 맞고,
+      이후 워크플로의 'git pull --rebase' 충돌도 생기지 않는다."""
+    in_actions = os.environ.get("GITHUB_ACTIONS", "").strip().lower() == "true"
+    ok, out = _git("rev-parse", "--is-inside-work-tree")
+    if not ok:
+        return False, f"git 저장소 아님(로컬 실행) — {out[:120]}"
+
+    fetched, last = False, ""
+    for attempt in range(retries):
+        ok, last = _git("fetch", "--no-tags", "origin",
+                        f"+refs/heads/{SYNC_BRANCH}:refs/remotes/origin/{SYNC_BRANCH}")
+        if ok:
+            fetched = True
+            break
+        print(f"  [경고] 원격 커밋 가져오기 재시도 ({attempt + 1}/{retries}): {last[:200]}")
+        time.sleep(3 * (attempt + 1))
+    if not fetched:
+        return False, f"git fetch 실패 — {last[:300]}"
+    target = f"origin/{SYNC_BRANCH}"
+    _, head = _git("rev-parse", "--short", "HEAD")
+
+    # ① 원격이 앞서 있으면 fast-forward (HEAD까지 최신 → 이후 아카이브 커밋이 충돌하지 않음)
+    ok_ff, ff_out = _git("merge", "--ff-only", target)
+    if ok_ff:
+        return True, f"fast-forward → {target} ({head} → 최신)"
+
+    # ② shallow 체크아웃(GitHub Actions)·로컬 커밋 때문에 ff가 안 되면 HEAD까지 맞춘다.
+    #    단, 작업트리에 미커밋 수정이 있거나 내 커밋이 앞서 있으면 건드리지 않는다.
+    st_ok, porcelain = _git("status", "--porcelain")
+    anc_ok, _ = _git("merge-base", "--is-ancestor", "HEAD", target)
+    if st_ok and not porcelain.strip() and (in_actions or anc_ok):
+        ok_r, r_out = _git("reset", "--hard", target)
+        if ok_r:
+            return True, f"reset --hard → {target} ({head} → 최신)"
+        print(f"  [경고] reset --hard 실패: {r_out[:200]}")
+
+    # ③ 그래도 안 되면 archive·data 파일만이라도 원격 최신으로 교체
+    ok_co, co_out = _git("checkout", target, "--", ARCHIVE_DIR, "data")
+    if ok_co:
+        return True, (f"archive·data만 {target}로 교체 "
+                      f"(HEAD 유지 — fast-forward 불가: {ff_out[:120]})")
+    return False, f"동기화 실패 — ff: {ff_out[:150]} / checkout: {co_out[:150]}"
+
+
+def prepare_send_guard(today_key: str, owner: str, repo: str, dry_run: bool, force: bool) -> str:
+    """발송 전 원격 최신 상태 동기화 + 오늘자 발송 여부 확인.
+    반환 'sent' = 이미 발송됨(수집·발송 없이 종료) / 'proceed' = 발송 진행"""
+    if force:
+        print("  FORCE_SEND — 원격 동기화·중복 확인을 건너뜁니다.")
+        return "proceed"
+
+    in_actions = os.environ.get("GITHUB_ACTIONS", "").strip().lower() == "true"
+    sync_ok, sync_msg = False, "건너뜀(DRY RUN)"
+    if not dry_run:
+        sync_ok, sync_msg = sync_worktree(owner, repo)
+        print(f"  원격 최신 상태 동기화: {'완료' if sync_ok else '실패'} — {sync_msg}")
+        if sync_ok and any(e.get("date") == today_key for e in load_month(today_key[:7])):
+            print(f"  최신 {_month_file(today_key[:7])}에 {today_key} 발송 기록이 있습니다.")
+            return "sent"
+
+    sent, detail = remote_sent_today(today_key, owner, repo)
+    if sent:
+        print(f"  {detail}에 {today_key} 발송 기록이 있습니다.")
+        return "sent"
+    if sent is False:
+        print(f"  {detail}: {today_key} 발송 기록 없음 — 발송을 진행합니다.")
+    else:
+        print(f"  [경고] {detail}")
+    if dry_run:
+        return "proceed"
+
+    # 발송은 GitHub Actions에서만 위험하다. 원격 상태를 전혀 확인하지 못했다면 중복을
+    # 감수하지 않고 중단한다(같은 날 두 번째 예약 실행·수동 재실행으로 복구 가능).
+    if sent is None and not sync_ok and in_actions:
+        raise RuntimeError(
+            "원격 최신 아카이브를 확인하지 못해 중복 발송 위험이 있습니다 — 실행을 중단합니다.\n"
+            f"동기화: {sync_msg}\n원격 조회: {detail}"
+        )
+    return "proceed"
+
+
+def recheck_sent(today_key: str, owner: str, repo: str) -> bool:
+    """06:30 대기 후 발송 직전 마지막 확인 — 그 사이 다른 실행이 발송했는지"""
+    try:
+        if any(e.get("date") == today_key for e in load_month(today_key[:7])):
+            return True
+    except RuntimeError as e:
+        print(f"  [경고] 로컬 아카이브 확인 실패: {e}")
+    sent, detail = remote_sent_today(today_key, owner, repo)
+    if sent:
+        print(f"  발송 직전 확인: {detail}에 {today_key} 발송 기록 발견")
+        return True
+    if sent is None:
+        print(f"  [경고] 발송 직전 원격 확인 불가({detail}) — 동기화된 아카이브 기준으로 진행합니다.")
+    return False
 
 
 # ──────────────────────────────────────────────────────────────
@@ -1258,6 +1449,15 @@ def run() -> None:
         write_step_summary([f"⏭️ {today_key}: {reason}로 발송 생략"])
         return
 
+    # 0-1. 원격 최신 상태로 동기화 + 오늘자 발송 여부 확인 (2026-12-04 중복 발송 사고 수정)
+    #      큐 대기 뒤 시작한 실행은 트리거 시점 커밋을 체크아웃해 오늘자 아카이브를 보지 못한다.
+    owner = os.environ.get("GITHUB_OWNER", "")
+    repo  = os.environ.get("GITHUB_REPO", "")
+    if prepare_send_guard(today_key, owner, repo, dry_run, force) == "sent":
+        print(f"  {today_key} 브리핑은 이미 발송됐습니다 — 뉴스 수집·메일 발송 없이 종료합니다.")
+        write_step_summary([f"⏭️ {today_key}: 이미 발송됨(원격 최신 아카이브 기준, 중복 방지)"])
+        return
+
     recent = load_recent_entries(now)
     if not force and not dry_run and any(e.get("date") == today_key for e in recent):
         print("  오늘자 브리핑은 이미 발송되었습니다 — 중복 발송 방지로 종료.")
@@ -1267,13 +1467,16 @@ def run() -> None:
     if not force and not dry_run:
         wait_until_send_time(now)
         now = datetime.now(KST)
+        # 대기 중 다른 실행이 발송했을 수 있으니 발송 직전에 한 번 더 확인
+        if recheck_sent(today_key, owner, repo):
+            print("  오늘자 브리핑은 이미 발송되었습니다 — 발송 직전 확인으로 종료.")
+            write_step_summary([f"⏭️ {today_key}: 이미 발송됨(발송 직전 확인, 중복 방지)"])
+            return
 
     day_map = {"Mon": "(Mon)", "Tue": "(Tue)", "Wed": "(Wed)", "Thu": "(Thu)",
                "Fri": "(Fri)", "Sat": "(Sat)", "Sun": "(Sun)"}
     today_str = now.strftime("%y.%m.%d") + " " + day_map.get(now.strftime("%a"), "")
 
-    owner = os.environ.get("GITHUB_OWNER", "")
-    repo  = os.environ.get("GITHUB_REPO", "")
     logo_url  = f"https://raw.githubusercontent.com/{owner}/{repo}/main/logo.png" if owner and repo else ""
     pages_url = f"https://{owner}.github.io/{repo}" if owner and repo else "#"
 
