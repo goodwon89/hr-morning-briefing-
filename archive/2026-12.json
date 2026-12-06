@@ -1,5 +1,205 @@
 [
  {
+  "date": "2026-12-07",
+  "sent_at": "07:32",
+  "news": [
+   {
+    "title": "연봉 1000만원 올라도 주담대·소득세가 ‘꿀꺽’…승진한 김 씨, 더 쪼들려",
+    "url": "https://stock.mk.co.kr/news/view/1212168",
+    "source": "매일경제 마켓",
+    "pub_date": "26.12.07",
+    "section": "hr",
+    "so_what": "임금 인상분이 세부담에 잠식, 보상 설계 시 실수령 영향 점검 필요",
+    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TdU50TU92dDhrcWVZckZnUWFWLXlsMTh5ekdNZ1NZX0hKZFo5VDRGRll6UXFaNndfbzN3REp3NVR4T0M3Y2FKWUhiRk1ZUjRkV2c?oc=5"
+   },
+   {
+    "title": "한국 직장 조직문화 57.5점, 25개 평가 지표 중 18개 낙제점",
+    "url": "https://www.abcn.kr/news/articleView.html?idxno=95439",
+    "source": "ABC뉴스",
+    "pub_date": "26.12.06",
+    "section": "hr",
+    "so_what": "조직문화 진단 취약 지표 확인, 그룹 문화 개선 과제 설정 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BZ1pvOHV3QXVMbE45SjFId0ZWZ2x2RTR1LVdIUDV6MG1yVE9adWw1VXRVRkJwWVFTVlY1UU9xZ1hqS0o0T01YRVBDTjZPSklKaV9mSTBVUjJndW96d2szRWN3WdIBZ0FVX3lxTE5vVEpLbTJqaUJkOF9PaDNiLTVRMU9QbV9UUWowS0Izdkl0VnU0SUV6eXVuVHhDa0EtbkpNMjlGTjV1bi16alF6blVKMzExOUhXWHZTRmRRTTg4WUZZYWNmLUYyNG1xWXM?oc=5"
+   },
+   {
+    "title": "AI 생산성 높아져도 조직관리 비상...관리자 43% ‘보여주기식 AI’ 압박",
+    "url": "https://www.gttkorea.com/news/articleView.html?idxno=27908",
+    "source": "지티티코리아",
+    "pub_date": "26.12.06",
+    "section": "hr",
+    "so_what": "AI 도입 성과 압박이 관리자 부담으로, 평가 지표 설계 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiTjNJS3pTSkNTWGFmRVFnSTZzR3dTM3R5OVNHT2h6X2FxRTI1d3d5RS1OYzB5NW1LUDZ0RnF6VzFVYndQOXF2d0E5OFB0UWdmTDBHNFdmMFRaSHV2TGlzREJYV2ptSHpQWFE?oc=5"
+   },
+   {
+    "title": "2027년 새해부터 달라지는 제도…최저임금 1만700원 연금·복지·교육지원 확대 등",
+    "url": "http://breaknews.com/1257185",
+    "source": "브레이크뉴스",
+    "pub_date": "26.12.06",
+    "section": "hr",
+    "so_what": "2027년 최저임금·복지 제도 변화, 연간 인건비·복지 계획 반영 필요",
+    "gnews": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9jQ01XWVNmMmt3R0o2aU9zLUlTclJUMC1Sa2tKN0VIaFJhVzdyYmJ3OFBJLUluTk9ySG44UlVTWkJlUQ?oc=5"
+   },
+   {
+    "title": "AI 확산에 좁아지는 청년 취업문···기업 44% “신입 채용 축소 전망”",
+    "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425587",
+    "source": "시사저널e",
+    "pub_date": "26.12.06",
+    "section": "hr",
+    "so_what": "기업 44% 신입 채용 축소 전망, 그룹 채용 계획 재점검 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OWmRsMU5JQ21OYkRaWEpBSG1ZWk1WNEJDN0JUNFE5TlViWUQycTBoVWt5eXAwU1E3RktNdGVQR1Y0TDZLZWFReWc2WjJhVV9GTjJkN0Job0NDcTl4cHctUUpoVmNXMG53Vjc0WlBZajN4SjlMWmfSAXZBVV95cUxNTlpkbDFOSUNtTmJEWlhKQUhtWVpNVjRCQzdCVDRROU5VYllEMnEwaFVreXlwMFNRN0ZLTXRlUEdWNEw2S2VhUXlnNloyYVVfRk4yZDdCaG9DQ3E5eHB3LVFKaFZjVzBud1Y3NFpQWWozeEo5TFpn?oc=5"
+   },
+   {
+    "title": "반도체 성과급은 세계 최고인데... 최고기술책임자 대우는 달랐다",
+    "url": "https://www.hankookilbo.com/news/article/amp/A2026112814340000485",
+    "source": "한국일보",
+    "pub_date": "26.12.07",
+    "section": "hr",
+    "so_what": "반도체 성과급과 CTO 대우 격차, 핵심 기술인재 보상 설계 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UdjNaU20tVEd4SWk1clduRVRfaTZMOTBzajlqeVphTU1TTEFzOXBzbjlYS1BPSi1SQUkyZXlXRXRHWU9UWlczb1ZrQ2lmNmNpN0FtRUN4X3dJLXpHa3VKQmhhR0cwUWQwcnBMY2Jkb0xrZzDSAXNBVV95cUxPVHYzWlNtLVRHeElpNXJXbkVUX2k2TDkwc2o5anlaYU1NU0xBczlwc245WEtQT0otUkFJMmV5V0V0R1lPVFpXM29Wa0NpZjZjaTdBbUVDeF93SS16R2t1SkJoYUdHMFFkMHJwTGNiZG9Ma2cw?oc=5"
+   },
+   {
+    "title": "스스로 판단하고 움직이는 ‘피지컬 AI’...산업 자동화 혁신에 연평균 27.5% 급성장",
+    "url": "https://www.gttkorea.com/news/articleView.html?idxno=27911",
+    "source": "지티티코리아",
+    "pub_date": "26.12.07",
+    "section": "ai_tech",
+    "so_what": "피지컬 AI 시장 연평균 27.5% 성장, 자동화 투자 우선순위 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxNW4zbWsyVy05cUloWGhzRmtxLW9HbnFrWGdkd0tlZ1V2c2U2M21Cb2hqOHFRUDB1SE1RRlRjOTFWUnJGeXd0UHdpVGFwc3dHN3g0ZzJOa1lobEl0aEpmcmVxcHR4dEtqalE?oc=5"
+   },
+   {
+    "title": "금융권 AI 투자 전략 변화… 자체구축 늘리고 외부 위탁 축소",
+    "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94204",
+    "source": "한국보험신문",
+    "pub_date": "26.12.07",
+    "section": "ai_tech",
+    "so_what": "금융권 AI 자체구축 확대, 계열 금융사 내재화 전략 검토 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03cldLU3VSWmk0VlhnTUVtRzFjZGU5U3gxazExaWp4Y3Z3WTQtNjEyMEhiN2VVU0c0dDUzTEI3eUE0UktrUDEwQkNYU2xHWTJNa21Jbjc5X2dPSzVybExQSkdlczRNcDlZZWVR0gFvQVVfeXFMTmwxTHJQUmhqRDNLYmM2dF90MHB1b2hSVHpIWF9sZGNsMjNQejUtYkljd2M1Q3JkX1FLS0tIYmI0ak15TVVQV25rbkNPT2VmYzYyS2VESzRIM2JGaVRuZ3IyRHFTekZxNlRjRVJQNUpn?oc=5"
+   },
+   {
+    "title": "KISA, 중소기업 AI 보안 지원 확대…AI SECaaS 내년 도입",
+    "url": "https://www.datanet.co.kr/news/articleView.html?idxno=300925",
+    "source": "데이터넷",
+    "pub_date": "26.12.07",
+    "section": "ai_tech",
+    "so_what": "중소기업 AI 보안 서비스 확대, 그룹 IT 보안 협업 모델 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRRFZ5UU5tSk4zOGdHNGdnT3BnLUtMbWJkY2dYcnlPTWdrUzIyNFZDUXo3Qk9pTDBXTWF2M2ZtVFI3RXNpR0Qxcjk2NW5pNFdaTVVjZTlxNHlhb0Q0eW5RTlh4VzZ4QzNOX1hQQg?oc=5"
+   },
+   {
+    "title": "‘프린팅 매각·하만 인수’ 10년…삼성 DX, B2B 체질 전환 가속",
+    "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002677",
+    "source": "IT조선",
+    "pub_date": "26.12.07",
+    "section": "ai_tech",
+    "so_what": "삼성 DX의 B2B 전환 사례, 사업 포트폴리오 재편 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0dThUSlB1UGVhbDk0TkRaUzZmT0pnVUw1RExDU0Z2dVJ3T2x2X19hWlkxUFV1dHd3cHpkMWMwQTBPMXdRRU81eHJHamlWQWl1ZHpOOWpJTkR3aGFERnhCNm5kSk0zbHN2X1FrSXlWalrSAXRBVV95cUxPNTVWWHRLS3E4MEdlTllLZHQwVVdlcEpMYlpvajdDUXY1U3FIc3g1cXZob3RwUmw1aUdYckF4bFhvc19faF80OHU5MlZHYWotbzdISE5rVEZiZ2RTeWxVUWtjd2RVV01XRmMtOGRKejRuTDNnbg?oc=5"
+   },
+   {
+    "title": "흔들림 없는 '반도체 슈퍼 수출사이클'…내년 상반기까지",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGOGh5cnRpNncyNmR5SG1YUzJ3YkM4NTRhb1kyRHRCT3ZpaFFPR3g5MUZmblBhZ3NaeEdSTk5URDh5STN2d3pNTlp4MVBwc2xUczl0SHU5Q1FDN2NhS3RDUw?oc=5",
+    "source": "아시아경제",
+    "pub_date": "26.12.06",
+    "section": "macro_industry",
+    "so_what": "반도체 수출 사이클 상반기 지속, 바이오·IT 투자 여력 판단 참고"
+   },
+   {
+    "title": "트럼프 \"금리 대폭 내려야\"…인상 전망 속 연준 압박",
+    "url": "https://www.hankyung.com/article/2026120727687",
+    "source": "한국경제",
+    "pub_date": "26.12.07",
+    "section": "macro_industry",
+    "so_what": "금리 인하 압박과 연준 전망 불확실, 금융 계열사 금리 민감도 점검",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SS3pqZnh3X3d6LWMxUjhKSW9oMWxJSF94SmtILXpSZ2ZQcGl6Z092aWpEVDBGR1E0YXRaSEM1VHFzeklNd3ZDYnN1UXk5eDNwT1ByMjZqN19yZw?oc=5"
+   },
+   {
+    "title": "미국 관세, 베트남 35%·태국 18% 예고…삼성 휴대폰·LG 가전 수출 거점 영향권",
+    "url": "https://www.g-enews.com/article/World/2026/12/202612061147334346fbbec65dfb_1",
+    "source": "글로벌이코노믹",
+    "pub_date": "26.12.06",
+    "section": "macro_industry",
+    "so_what": "미국 관세 확대 전망, 수출 거점 국가 리스크 점검 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ05BaDFqcTRlT2xZQkhTUF9NVl9vWm8xM0p3eS1IaVM5aWR3NC1qRUpST3BCNUg0a3M5MlRYUDFaYjJrcEZibEFsWnpfeU15MUYwVHBuaWpZcVV0Sk5ReVgyRC1xa1haQW5seFZaYzJwYkRMaWRHMmctSEpjQW04MFpn?oc=5"
+   },
+   {
+    "title": "˝부동산 PF 부당 연대보증 피해구제 및 제도개선˝:동아경제신문 & daenews.co.kr",
+    "url": "http://www.daenews.co.kr/sub_read_amp.html?uid=27265",
+    "source": "동아경제",
+    "pub_date": "26.12.07",
+    "section": "macro_industry",
+    "so_what": "부동산 PF 연대보증 제도 개선, 저축은행 여신 관리 기준 점검 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iTDhVTmg2dXJzT3o5QXU4TWdoTjc3V0FmUzZCeU1Uck5zMlQzTmZnU3phYzZrcm1mQ1IzM0otY2V3bG1RVFE0MmlOTDBFd0FIWVZHbDRKVjJVWmhRSV80X0dR0gFiQVVfeXFMTWJMOFVOaDZ1cnNPejlBdThNZ2hONzdXQWZTNkJ5TVRyTnMyVDNOZmdTemFjNmtybWZDUjMzSi1jZXdsbVFUUTQyaU5MMEV3QUhZVkdsNEpWMlVaaFFJXzRfR1E?oc=5"
+   },
+   {
+    "title": "루트로닉 이익 586억…PEF가 해외 영업망까지 깔았다",
+    "url": "https://www.jabon.co.kr/news/articleView.html?idxno=9745",
+    "source": "자본시장뉴스",
+    "pub_date": "26.12.06",
+    "section": "invest_ma",
+    "so_what": "PEF의 해외 영업망 투자 성과, 투자 회수 전략 사례로 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5naGVnaE5VY2VEQ2lLNVAzS3VmZ1p6UmJLUlJOWFRWcmRWLVNjYmlJS09RUjhWU0lZcUM1UFJoV05qS09zcklkV1VlVlgtenhUcUo3ZGswVzc1LWNrdDdHZjliSkROVFE?oc=5"
+   },
+   {
+    "title": "이노보, '수요예측 부진' 코스닥 상장철회 \"결정\"",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Vek5BU1dOdnhBaW52eFl5THBTVXluOG5OVUszbWwxOGNrUHp5N19aenE3V2h6NlNqVjU3SzQyRUFNVXNZY0pkQmZQWXFkX0piLXpUbmM1QQ?oc=5",
+    "source": "바이오스펙테이터",
+    "pub_date": "26.12.06",
+    "section": "invest_ma",
+    "so_what": "수요예측 부진으로 상장 철회, 바이오 계열 IPO 타이밍 검토 참고"
+   },
+   {
+    "title": "초콜릿 왕국 허쉬, 3.6조 원 규모 베팅해 단백질 바 기업 '빌트' 품었다",
+    "url": "https://www.choicestock.co.kr/stock/news_view/217672?bu=",
+    "source": "초이스스탁US",
+    "pub_date": "26.12.05",
+    "section": "invest_ma",
+    "so_what": "허쉬의 대형 인수 사례, 바이오 헬스 M&A 기준 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ITGZWNThqUkFieFRPdks2VHRWekxYQ1BHemRmMWxiSEJxYWtOb1ViMUZSS2taWk5UMTY1SEh0YTFQZ1RzZ0YzQnI4VkJuN0ljWGZQRlFiRS1Wc2NFSXhtbzVwSTFGa1k?oc=5"
+   },
+   {
+    "title": "두산밥캣·CJ제일제당 사례로 배우는 국경 넘은 M&A성공 전략",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XZDl6WENIdlJVVmYtdnVuaTlGcXBldG55aVZxSi1MVkJYX3pNQXoyZFNVVzl6d0ZmbTV3bVhmYURzR2FjU1JFV2F1ZXR0azVhN0ZEWlk5dG9TRVlfZ2RFUEwzcUNibHY3MFRLV1pfU2lPZw?oc=5",
+    "source": "한겨레",
+    "pub_date": "26.12.06",
+    "section": "invest_ma",
+    "so_what": "국경 넘은 M&A 성공 요인, 해외 인수 검토 시 참고"
+   },
+   {
+    "title": "혁신형 인증에 걸린 '연 885억 약가 방패'…제약사들 총력전",
+    "url": "https://www.dailypharm.com/user/news/345326",
+    "source": "데일리팜",
+    "pub_date": "26.12.07",
+    "section": "innovation",
+    "so_what": "혁신형 제약 인증 약가 혜택 규모, 바이오 계열 전략 검토 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yNXB4M3dKRmdRUjdiaWhxZkM3andoamhtTkJ2UDQ3TFJCdWR0S2Nqb2VBdnplREV6eXpLNTZNZ0s2OUszNFNjQ1U0aXQ4cE1FQmU1LW13?oc=5"
+   },
+   {
+    "title": "통신 고객을 AI 고객으로…통신3사 조직개편에 담긴 전략",
+    "url": "https://www.ddaily.co.kr/page/view/2026120617582377428",
+    "source": "디지털데일리",
+    "pub_date": "26.12.07",
+    "section": "innovation",
+    "so_what": "통신3사 AI 고객 전환 조직개편, 그룹 IT 조직 설계 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA1bE9ieUlrdlRwMzFZZjNhSEw1UHBnTlQyUjNHWjZBTTd0djJEY29RbURJbGFmZ2tad21sYVRCUlFyRGUyUzFBeFQ0eGpXYTkzbVNtWU5WNWEyU0RzeTFlb3ZpNm8?oc=5"
+   },
+   {
+    "title": "전기차 배터리 구독 시대 열린다…초기 구매 부담 낮추고 시장 확대",
+    "url": "https://www.sankyungtoday.com/news/articleView.html?idxno=64624",
+    "source": "산경투데이",
+    "pub_date": "26.12.06",
+    "section": "innovation",
+    "so_what": "배터리 구독 모델 확산, 신사업 수익구조 설계 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56Y3dWSlIzMHFTWG9Jd3oxMzFldUdpZENOenp0WTFFM01tWklTODBPWnE4WTZmWkVsY1lyM0VDOVVldnZCZEswZnR0eE5NcGx6R1pGeFVhVDJteTFhbGxLMEZkNjlYSHBGUmhCOXlnU3nSAXRBVV95cUxOenBBN0dGSmVWeVFSVmxWWjFhbURlRG01SDF0dE9wYk02enNTcHowWWhvQkkwQTdmcUtucXNSVFpGcHdVZXlib1Y0WXNuQTE0X2hJbVdhRm04OE9XQW5QdGdhOTFOTTMxMEZnWC1IVWZHUHBSWQ?oc=5"
+   },
+   {
+    "title": "\"폐차 중개플랫폼 확산에 자원순환산업 위기\"",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCbU9GdDI4ejlZdDhaem9XQ283bVRWUXB6cm9ZbTFpWTZ3TkNuYmVjX0MxMmVKcmRnQm1mZHh5LWtfRGZHMUttZ0hzQXJLTS1rcXNYZE1xLUp5ZkM0QkY3aNIBeEFVX3lxTE5GRVFaRVB2N0RCaklhM1dFVFU2T0Y0VEVnRElVTG5zRjR5d0VjRVN1M2pjVEhKZ2VGU3EyMjRFeG00d1VSSDFtb3AxbmtfbUdxMmhNendJempGTDRXYW9iZk9YWFV0V2NxS0hLX0xIMnJGTkh2NkVRNQ?oc=5",
+    "source": "뉴시스",
+    "pub_date": "26.12.06",
+    "section": "innovation",
+    "so_what": "폐차 중개 플랫폼 확산 영향, 플랫폼 사업 리스크 점검 참고"
+   }
+  ]
+ },
+ {
   "date": "2026-12-04",
   "sent_at": "06:32",
   "news": [

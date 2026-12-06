@@ -72,27 +72,27 @@
       "_kosis": true
     },
     {
-      "title": "공공부문 비정규직 80만명 추산 논의",
-      "org": "매일경제 마켓",
-      "desc": "공공부문 비정규직 약 80만명 추산, 차별해소·처우개선 논의가 본격화됐다는 내용.",
-      "url": "https://stock.mk.co.kr/news/view/1207291",
-      "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SSnlXMFJqd1liRkFuYXJ1Ny1MX243dWhuSno4a1NycFhPaGd3a3ZTSWRxQTBramllSC1DQk1TUlctSm1BMFU4emhxb29kRy10QlE?oc=5"
+      "title": "경총 AI 활용 실태 조사",
+      "org": "경총",
+      "desc": "기업 99.5%가 업무에 AI 활용, 44%는 AI로 신입 채용 축소 영향 전망",
+      "url": "https://www.khan.co.kr/article/202612061453001",
+      "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyaF9oM0poQmVMYlJ6Sk5GV0lYMXRBdW1rMFRMYjVwTHVsNWNRWDNld0taelBFRFpUWEUyVjB0cXZ3NmRybmRDS1VnQ2pfNVlwUGk4T2doYlhNZ9IBX0FVX3lxTFBVS0F1S253d19vYXg2UW5jeWgtOE1XbGQwaUtZSGJwN09kUDBhLW5KMzIyQXJJUG92TTgyMDVYb1JSX192LUp0cEFyNGE1RmpfaXB5Z2dMQzNpRllYck5B?oc=5"
     },
     {
-      "title": "중소기업 정년 후 재고용 선호 조사",
-      "org": "연합뉴스 한민족센터",
-      "desc": "중소기업 83%가 정년 연장보다 퇴직 후 재고용을 선호한다고 응답했다는 내용.",
-      "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1444616",
-      "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJWEZ5bVdpdHE5cVVOTkZYLXRjX2djUjB4X1EtMFpSa2ZGTk1SN01IQ0lMdGtLbkE5SWJ4Vno0ZWVPRExsdEMwVmtaZWpGeW9MckJXa2ZXYlRhcVE3XzJidDJ0TkNTWEV6NWt5djgxRXNhdUE2?oc=5"
+      "title": "이주노동자 고용 중소기업 실태 조사",
+      "org": "매일노동뉴스",
+      "desc": "이주노동자 고용 중소기업 10곳 중 9곳이 내년 도입 규모 유지·확대 응답",
+      "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238095",
+      "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sQzhaMTNCNFZ0NjdsNDhJSmZpVjMwTEc1Q3F0VmpmOEhSakNpMVJPelVGM0I5SEVPbFZVZXlnZkpIRmJyWkFCOVQzaV9RLWVIUkxud3lVQXM5aklfVmtBcmNGbWl5cm9Paklla1MyQjI?oc=5"
     },
     {
-      "title": "직장인 온라인 혐오 경험 조사",
-      "org": "더스쿠프",
-      "desc": "직장인 64.3%가 성별·출신·성 소수자 관련 온라인 혐오를 접했다는 내용.",
-      "url": "https://www.thescoop.co.kr/news/articleView.html?idxno=312411",
-      "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxdml3ZzQtSVJuNnliV0x4S1JYaWhkT2JTZ0ZnV3Q5bE1kbkc0b1Zib1BCQnNQT3ZnZmVyZ05BYUw4RHBtNXhZQXRWaWFNYTU1UWRFY1pnYnlGUFU4LVpzLVY3OGNCcFk1d3lnZld3?oc=5"
+      "title": "미국 가족 돌봄 직장인 퇴직 실태",
+      "org": "이투데이",
+      "desc": "미국 가족 돌봄 직장인 15%가 퇴직, 노후 준비는 뒷전으로 밀려",
+      "url": "https://bravo.etoday.co.kr/view/atc_view/20642",
+      "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fWEpOYkNkQUlBZVRBbEtTbGM5UWZ6Y1hDRFdVLU9TMHl6czVPS3RfckVidXBJQTRYVXI3dHo0VGpiYXRBZHZnS1RGeHhzMnl4NmNjRkk2cjJRZw?oc=5"
     }
   ],
   "_guide": "매월 고용동향 발표 후 수정 → main에 push. enabled=false면 섹션 숨김. trend: up|down|neutral",
-  "reports_week": "2026-11-30"
+  "reports_week": "2026-12-07"
 }
