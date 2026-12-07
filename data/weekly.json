@@ -44,22 +44,22 @@
     },
     {
       "label": "빈 일자리 수",
-      "value": "16.0만개",
-      "change": "+1.3만개",
+      "value": "15.8만개",
+      "change": "+1.7만개",
       "judge": "",
       "trend": "up",
       "good": "up",
-      "source": "고용노동부 · 26.9월",
+      "source": "고용노동부 · 26.10월",
       "_kosis": true
     },
     {
       "label": "이직률",
-      "value": "5.3%",
-      "change": "+0.8%p",
+      "value": "5.2%",
+      "change": "+0.9%p",
       "judge": "",
       "trend": "up",
       "good": "down",
-      "source": "고용노동부 · 26.9월",
+      "source": "고용노동부 · 26.10월",
       "_kosis": true
     }
   ],
