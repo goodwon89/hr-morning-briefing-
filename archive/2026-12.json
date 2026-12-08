@@ -1,5 +1,209 @@
 [
  {
+  "date": "2026-12-09",
+  "sent_at": "06:30",
+  "news": [
+   {
+    "title": "기업구조조정촉진법 4년 연장…\"이 4년 안에 구조조정 틀 다시 짜야\"",
+    "url": "https://news.ifm.kr/news/articleView.html?idxno=486607",
+    "source": "경인방송 뉴스",
+    "pub_date": "26.12.08",
+    "section": "hr",
+    "so_what": "구조조정 제도 연장 기간 내 인사 제도 점검 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84MV9jenBsYVZhcm9SVWNveFpEQlNmN1dKMktxeXRScmtwTHFBUEUxOFNzSDRRenRpY2tjUlF0amlhdWtqYUVhejAyeDRraGg4MGdNM1o3aTJNN1loaDI4S2hzY25fcWRw?oc=5"
+   },
+   {
+    "title": "2027년 최저임금 1만700원… 겨울방학 아르바이트생이 알아야 할 변화는",
+    "url": "https://www.toptvkorea.com/news/579013",
+    "source": "CCBS뉴스",
+    "pub_date": "26.12.08",
+    "section": "hr",
+    "so_what": "2027 최저임금 1만700원 인건비 산정에 반영 필요",
+    "gnews": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1NVTM3b3VPVFBqZE83OXBmQkdlck1mRWNpSGV0a2kxZ1pqazFlaGNlUFdsdGZTLTNPVllZTGM5QUZndVZ4ZDRDd1ZuSEZMbEE?oc=5"
+   },
+   {
+    "title": "주 4일제 도입에 생산성 30%↑…AI·업무혁신으로 노동시간 줄인다",
+    "url": "https://www.the-tech.co.kr/news/article.html?no=42242",
+    "source": "더테크",
+    "pub_date": "26.12.08",
+    "section": "hr",
+    "so_what": "주 4일제 생산성 효과 사례, 근무제 검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45dmN0X2lPNU9jNkJDTnZMeDJMMlVWOTNzd25EYVUyaC0xbUV0QmZia0RyOVBVbW1EQzJRX0I1ZXVGZDZEdk1jTGRnZjB5MHpDX0FwMGphNlo1eHFKcU5Ca2lYQQ?oc=5"
+   },
+   {
+    "title": "콜마그룹, 2027년 정기 임원인사 단행… R&D·기술 인재 등 총 22명 전진 배치",
+    "url": "https://www.cncnews.co.kr/news/article.html?no=11487",
+    "source": "CNC NEWS",
+    "pub_date": "26.12.08",
+    "section": "hr",
+    "so_what": "계열사 임원 인사 기준으로 R&D·기술 인재 배치 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JTFVlc2pac0JERUh0RTFfdkR4ZVpUaXMxWFV6TmVzSTR2Uy0wWWRVckw4MmRmYmNXWWZ1Yjl5cG9wRnNaSXRoeklBZnpqekY0RUZueFZwa0Z3MVZqbllCdFV3?oc=5"
+   },
+   {
+    "title": "히든스카우트, 올해 채용공고 2000건 분석…2026 채용시장 키워드 ‘HIRE’ 발표",
+    "url": "https://besuccess.com/?p=188661",
+    "source": "beSUCCESS",
+    "pub_date": "26.12.08",
+    "section": "hr",
+    "so_what": "2026 채용시장 키워드 분석, 채용 전략 수립 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9fTjFXLXlPdDZBQnBYUlg1QU5WMEZBT1ZFMERRR0NWelFVYTVlY3NKVWVteko2dG5HR243TkFvSEt5R21acEE?oc=5"
+   },
+   {
+    "title": "금요일 밤 10시 집단 소집은 직장 내 괴롭힘?…입법 보완 시급",
+    "url": "http://www.bubb.co.kr/news/articleView.html?idxno=6563",
+    "source": "법치뉴스",
+    "pub_date": "26.12.08",
+    "section": "hr",
+    "so_what": "직장 내 괴롭힘 판단 기준 공백, 근무 지시 관행 점검 필요",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnMWVQSlZ3MHh1dktPU3dSNmcwODU5M2FFRk5UYXFiWl8tVGpWRnktRkk2TE1xU3lVUlFhRVl5MmZ4cWM5Z0lfUHIxX1h5elNQdFJ6VGhsSl9kZVRKVC1HWXpyQWhRQUU50gFoQVVfeXFMUGcxZVBKVncweHV2S09Td1I2ZzA4NTkzYUVGTlRhcWJaXy1UalZGeS1GSTZMTXFTeVVSUWFFWXkyZnhxYzlnSV9QcjFfWHl6U1B0UnpUaGxKX2RlVEpULUdZenJBaFFBRTk?oc=5"
+   },
+   {
+    "title": "NHN페이코, 고객정보 606만명분 유출 '충격'...클라우드 인프라 취약에 해킹당해",
+    "url": "http://www.seouleconews.com/news/articleView.html?idxno=95521",
+    "source": "서울이코노미뉴스",
+    "pub_date": "26.12.08",
+    "section": "ai_tech",
+    "so_what": "클라우드 인프라 보안 점검, 계열사 IT 보안 우선 점검 필요",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4SFhnMmNVeUtRVS1SeWpWc0czYTE2bmZKaTlzYWNsdEFHOWpKZzZjNDdRMXdGZVRGaXFlN1VPZE9oWjV0SjR4UXVjVHFVeXhobFhLQjYzUWdicktvcGs3Z05ZTVdjQy1HdldSRWF3?oc=5"
+   },
+   {
+    "title": "공장 멈춘 LG엔솔... “멀티클라우드 등 ‘집중화’ 위험 재고해야\"",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147858",
+    "source": "보안뉴스",
+    "pub_date": "26.12.08",
+    "section": "ai_tech",
+    "so_what": "클라우드 집중화 리스크, 멀티클라우드 전략 검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsZVFqaklYaFFLM2ZUdFNnMmNsa1k5U0dIaERwSnZLeHJ3V2FybDkzLVg3OVBTTnhBN0p1MGpOaC13Sjl0U0lHbWJTeDI0S2hzRFAxeDAtVVVsV1RscEpvLWJuRG94ZC1qdjVv?oc=5"
+   },
+   {
+    "title": "中은 제조 자동화 속도전인데…韓뿌리기업 전 공정 자동화 2% 불과",
+    "url": "https://www.news1.kr/industry/sb-founded/6380097",
+    "source": "뉴스1",
+    "pub_date": "26.12.09",
+    "section": "ai_tech",
+    "so_what": "국내 제조 자동화 격차 수치, AI 도입 우선순위 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JT3ZoUEsxMk4xRGVCVVdVUHR3ZjUzZFpub2k3QWVKdjhXUFpMZkVmWVo4SFk1UEN2bG9oWWpQeW84eUE0SFVFa3NDUGstUmdQdGpTNktaUUhIRE01?oc=5"
+   },
+   {
+    "title": "EU, AI 인프라까지 빅테크 규제 확대…AWS·MS 애저 첫 게이트키퍼 지정",
+    "url": "https://www.edaily.co.kr/News/Read?newsId=01285766645676880&mediaCodeNo=257",
+    "source": "이데일리",
+    "pub_date": "26.12.09",
+    "section": "ai_tech",
+    "so_what": "EU 빅테크 규제 확대, 클라우드 계약 리스크 점검 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZUdNWmpkWExpSlgzaDhFdjZqNWtmbHJMSmhwbkZKX2R3QlBVN0NxOWxEc1hhZktzVG40MWZKOGE3VngzNDdFLW00bjFvQVpUVGdpdk9QYzNMdXhTMnc4Y1Z6Vlgxc1E4ZTdJYzdGLTQ0bHBIV1didUlFNGwzTkQySA?oc=5"
+   },
+   {
+    "title": "美 기준금리 인상 수순…AI 반도체 실적에 주목",
+    "url": "https://www.yonhapnewstv.co.kr/news/MYH2026120820103070Z",
+    "source": "연합뉴스TV",
+    "pub_date": "26.12.08",
+    "section": "macro_industry",
+    "so_what": "미 금리 인상 전망, 금융 계열사 자금 계획 점검 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzc2tBamVRUmstQ25uQ3lVdk5sX0JTc3llaF9sSXdUN2xpS1lmSFNoZVFxTHVmd3BDRGo0UEYtS0dmdkdqZlBfS0hOc0JicXB1Ym9PZlFhYWwtZUpBX2lMOTBhNEhLS1k?oc=5"
+   },
+   {
+    "title": "PF 연대보증 기업 구제 못하는 금융당국",
+    "url": "https://www.khan.co.kr/article/202612082025005/amp",
+    "source": "경향신문",
+    "pub_date": "26.12.08",
+    "section": "macro_industry",
+    "so_what": "PF 보증 관련 금융당국 방침, 저축은행 익스포저 점검 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41ei1RU3h6Q05mdV9VVWZQMDZ5N1o2Q0JTSWpEZUREeGZMYUV0RWl1dDlwM1puZExHZXozVDBQUHBldjBfR1NZaWVac0xPUGlPQkRtVVdxVGl6R2Z4STJJ?oc=5"
+   },
+   {
+    "title": "‘15% 관세’보다 무서운 미국의 새 잣대",
+    "url": "https://www.donga.com/news/Opinion/article/all/20261208/135165521/2",
+    "source": "동아일보",
+    "pub_date": "26.12.08",
+    "section": "macro_industry",
+    "so_what": "미국 통상 기준 변화, 수출·바이오 공급망 점검 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ReTVsZjFxWDZvNnZ6SmV2OFhtVmhBX1lTdjFZWWR2NW5WQXItWFRnS2dGdXdrSjVUVGNWcHlQbU1qNXA4X284NnJsOEtqWUptNl83cnE1cDUtX0tkWDF3MkNNbFpGTjVqdUlyNXdzMy04MFZJcFHSAWZBVV95cUxQUmpxQkJIdXZtVzZYbXlvc1oxRy1QOHltYmY4eXNpTGpMQXRKanlSWHF4NHUwNWFFVFlLUnVEaklESGxtV3c3S0x5THUxUE1PZkxXeE5ud3lLLUtoNmNIaGZkRUN5NGc?oc=5"
+   },
+   {
+    "title": "주미대사관 \"한미 경제안보, 관세·수출통제만으론 안 돼\"…AI 협력 제안",
+    "url": "https://www.news1.kr/world/usa-canada/6380422",
+    "source": "뉴스1",
+    "pub_date": "26.12.09",
+    "section": "macro_industry",
+    "so_what": "한미 경제안보 협력 방향, 대미 사업 전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13Yml4cE1RdUJBdVEtVWU0OWFYN1FnQ25CcHNkdFk4NzVaRGY2YnFOVFEtaU43NGdQUTlvVi1hb0F1WDVQSHVqU0ZHRUFJV3hGM3dCRmVDbUg?oc=5"
+   },
+   {
+    "title": "인터엑스, 공모가 하단보다 20% 낮춰…확약도 0.08%",
+    "url": "https://www.ibtomato.com/ExternalView.aspx?type=1&no=20394",
+    "source": "IB토마토",
+    "pub_date": "26.12.08",
+    "section": "invest_ma",
+    "so_what": "공모가 하단 대비 할인 발행, 상장 수요 판단 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aSHZ4SmJYWm5uV2RTUzZKWUR0MXRjUVl2d2hZSVNWQWdzSVV5SUl2NXhFMUVsejRfUWN3WldIMTFrd0ViNWczQWc4ZFRNSU5JSzJhUmtxTFcwSUlqcDRJLU1sQkhGMzlDTXc?oc=5"
+   },
+   {
+    "title": "M&A, 이제 선택 아닌 필수…제도를 챙길 때",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=680667",
+    "source": "블로터",
+    "pub_date": "26.12.08",
+    "section": "invest_ma",
+    "so_what": "M&A 제도 정비 필요성, 그룹 M&A 절차 점검 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QS3h5cVUxdUZSczcycTlOTnh6TWFJcGZoX1djSGQzOWJHdmNwLWUycDdMUko5NE9tLWNib3JVY25Ddnd4ams4eVZEbHF3SFNGLUN5NVNwWU9fMGNvYXhULVl5bEVUQ3NheERxOdIBbEFVX3lxTE9QS3h5cVUxdUZSczcycTlOTnh6TWFJcGZoX1djSGQzOWJHdmNwLWUycDdMUko5NE9tLWNib3JVY25Ddnd4ams4eVZEbHF3SFNGLUN5NVNwWU9fMGNvYXhULVl5bEVUQ3NheERxOQ?oc=5"
+   },
+   {
+    "title": "18개국 VC 서울로…한국벤처투자, 글로벌 펀드 14곳 체결",
+    "url": "https://www.sentv.co.kr/article/view/sentv202612080231",
+    "source": "서울경제TV",
+    "pub_date": "26.12.08",
+    "section": "invest_ma",
+    "so_what": "글로벌 펀드 연계 확대, 바이오 투자 유치 채널로 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpY28zdGh6NW9ZU21RNWlFTnpMdXlxRzVsVW1TWVBiS05FNUk0WkxFbWlTZG9pWnZ4ZkRJZ1dEWW1wUVR6ZlljZFA5d2hoNEd6amhYNUZMVkNERWV5MUZWSFpoR3A?oc=5"
+   },
+   {
+    "title": "바이오벤처, 신약 하나 실패하면 끝장?… \"VC도 위험부담 함께 짊어져야\"",
+    "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81458",
+    "source": "히트뉴스",
+    "pub_date": "26.12.08",
+    "section": "invest_ma",
+    "so_what": "바이오 투자 위험 분담 구조, 투자 파이프라인 설계 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93ZDhUd3A1RzZLT2xmbmpFcmxHOHR4OHppOFk5bjB2X0VmeXJlaEx2aXBJMms0cHpiNlFCLU1rTW92a01STllDRUduYmVPLVNwRHpjSHlTMWUyVlZwQ3BEYl9WQlUwNkRMYnFZ?oc=5"
+   },
+   {
+    "title": "한컴 에이전틱 OS, 해경 업무 ‘30일→60분’ 단축… 기업 AI 플랫폼 상용화 본격화",
+    "url": "https://www.techdaily.co.kr/news/articleView.html?idxno=30578",
+    "source": "테크데일리",
+    "pub_date": "26.12.08",
+    "section": "innovation",
+    "so_what": "기업 AI 플랫폼 상용화 사례, 업무 자동화 도입 검토 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6OW1VbmhOMVkzRi1OYWk1Q1lmVDNzYVpMbDdkRkJBdm9lWlVJNnFZcXZlaXpPYUFrTllMTUdybFpzS3ZOcWd1eVpGMlZGeVNqRTdUczVtd0tXS0FPbVpoMGliZU9aM05tWUhLVEhB0gFyQVVfeXFMUHBRc0ZJcjIzdTBwdFJxM2MxdWh0UEhFbVA5aVZGTGEwTHNOUXdKdjBxZXpxdDZ5eTA5cXNPaXp5R0o5ZUd6SUZjSWgyVWFVSmp5cTFERFQzLTlCZ1I0MVpFaVZzN3J5OUpkUlZQVEZTZWh3?oc=5"
+   },
+   {
+    "title": "콘진원, 러시아·베트남 등 4개국 게임 규제 분석…글로벌 진출 전략 제시",
+    "url": "https://zdnet.co.kr/view/?no=20261208182729",
+    "source": "지디넷코리아",
+    "pub_date": "26.12.08",
+    "section": "innovation",
+    "so_what": "해외 게임 규제 비교, 게임 계열사 진출 검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIaHdNaVFIUUhWOHdGZzluREduYVc3bHZYR2lVRWM1NmRkZEljcjJOTU5wY1UwbHg2MENXN21jUUdQaWIzLWtVUXFQcHlheHhnWGtzdGRR?oc=5"
+   },
+   {
+    "title": "로빈후드, 고액자산가 대상 자산관리 서비스 출시에도 주가 2%↓",
+    "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01151286645676880",
+    "source": "마켓인",
+    "pub_date": "26.12.09",
+    "section": "innovation",
+    "so_what": "고액자산가 자산관리 시장 진입 사례, 금융 계열사 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNWmhFN3E1b041Vi1nUEF4MWRUY0dUdTdqSDlWUWlCR2R5MHZhbEYtWmZUMXZLM25DRWVOLWxpdWxZZ3F1UUtRQjRRUkdLSGNVLWZNYUdVbjJ3M2xCR0ZQRnlGc0RKYXctOHgzQVhNS3JDazQ?oc=5"
+   },
+   {
+    "title": "식약처에 던진 원희목의 쓴소리 \"규제는 권력 아닌 서비스\"",
+    "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81505",
+    "source": "히트뉴스",
+    "pub_date": "26.12.09",
+    "section": "innovation",
+    "so_what": "식약처 규제 운영 방향, 바이오 인허가 전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82c0pqTzRDQU4yd2ZYd3FWbjlJVDY1SmxOQlV5WjMwc3ZGbW1zbGlyUWdPNzVaWkxqblZsNmZRcjZ1djlZZDZyY0xBUkRleHluRGpRajNJYThhamRNRFlDbm92LV84YXluM0N3?oc=5"
+   }
+  ]
+ },
+ {
   "date": "2026-12-08",
   "sent_at": "06:30",
   "news": [
