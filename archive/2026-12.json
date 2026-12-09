@@ -1,5 +1,209 @@
 [
  {
+  "date": "2026-12-10",
+  "sent_at": "06:30",
+  "news": [
+   {
+    "title": "4시간 근무시 바로 퇴근 가능...근로기준법 시행",
+    "url": "https://stock.mk.co.kr/news/view/1214434",
+    "source": "매일경제 마켓",
+    "pub_date": "26.12.09",
+    "section": "hr",
+    "so_what": "근로시간 단축 제도 변경 시 취업규칙·근태 시스템 점검 필요",
+    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pVnN5aml4ZWstUDZuM0FLRzhDZDAzdUh3bTRteGZ3OHlGX3luNXJPbkZsLVVyeVk3VzByMVZ4dUQ0YTlkM0xrb1RlWVhnckhPOXc?oc=5"
+   },
+   {
+    "title": "제로음료마저 성장 둔화…롯데칠성·코카콜라 잇단 희망퇴직",
+    "url": "https://m.kpinews.kr/amp/1065594184282828",
+    "source": "KPI뉴스",
+    "pub_date": "26.12.09",
+    "section": "hr",
+    "so_what": "음료 업계 희망퇴직 확산, 계열사 인력구조 점검 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GenZhSGx5NHVxQ0s1aVpDeDE2QnBmSmNMeC1JSGtSc2I1QVk5ZlhkcHFGbzRJeUNkaTRnT3c0a0ExU1BfQW9oMnotVjB3ZndJLXdr0gFTQVVfeXFMTUZ6dmFIbHk0dXFDSzVpWkN4MTZCcGZKY0x4LUlIa1JzYjVBWTlmWGRwcUZvNEl5Q2RpNGdPdzRrQTFTUF9Bb2gyei1WMHdmd0ktd2s?oc=5"
+   },
+   {
+    "title": "주4일제 도입했더니 생산성 30%↑…정부, 노동시간 단축 지원",
+    "url": "https://www.newsis.com/view/NISX20261208_0003899817",
+    "source": "뉴시스",
+    "pub_date": "26.12.08",
+    "section": "hr",
+    "so_what": "주4일제 생산성 효과와 정부 지원 조건 검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5MaGVudUcxX0JRMUFSODkyYTdaT3MxNVkzYUlESFJYQWtQY0EtUkZFOHJDUktnRHZGOUhHUnBTaEJuUDAwZDJnYlBPQlRZSDVzUDZvVE0wNFhJZldZUm4tTWZCdDdyZDhFMjNFaFUzc2VpTkRWclNIQ9IBeEFVX3lxTE5MaGVudUcxX0JRMUFSODkyYTdaT3MxNVkzYUlESFJYQWtQY0EtUkZFOHJDUktnRHZGOUhHUnBTaEJuUDAwZDJnYlBPQlRZSDVzUDZvVE0wNFhJZldZUm4tTWZCdDdyZDhFMjNFaFUzc2VpTkRWclNIQw?oc=5"
+   },
+   {
+    "title": "석화 구조조정, 공장 줄이고 제품 바꾼다…여수 4사 통합 본격화",
+    "url": "https://thetracker.co.kr/View.aspx?No=4350687",
+    "source": "더트래커",
+    "pub_date": "26.12.09",
+    "section": "hr",
+    "so_what": "업계 구조조정 흐름, 인력 재배치 계획 수립 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JVmdaUWl5VWVibVRjMFVpUzVwZjdTSS1KUG9nakVmQkVGMXpFbUVZSlNXbThGWUc4MC1Fc0FLaDdNeUp2dXZhbGRCZ01nSkRCVWR5N09tN1M?oc=5"
+   },
+   {
+    "title": "수능 다음은 채용시험…AI 부정행위, 기업은 무엇을 준비해야 하나",
+    "url": "https://www.mt.co.kr/industry/2026/12/09/2026120915561832574",
+    "source": "머니투데이",
+    "pub_date": "26.12.09",
+    "section": "hr",
+    "so_what": "AI 부정행위 대응, 채용 시험 설계 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Hc3NKUGhRd2Q1UzNSWmZGUnhKRWxETWE0a0VBMVprdEJrY2JCTEdJYjZGYjFEWUlmcVV5aXFoWFVyakNVZkthbWZOXzlOODVLZVlWWjZBQnVISEZ3NnNJb2NlZXZva2docVp2ddIBckFVX3lxTE9HZWlKZlRLck5VOGhFWVhfMjZKUWl1b2lSdXhlbkw3eU95THFwa0V5bmVOaWFrWGI3Q1hDQm45akFTM3F2T09QWVZRNmg4ZXlsYmg5QWlkOVFCOS1FS05HRU5wNFRHQ0ltWFduS204ZTA1dw?oc=5"
+   },
+   {
+    "title": "주 4일 근무에 육아휴직 대체인력 채용…제약업계 가족친화경영 '온 힘'",
+    "url": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81211",
+    "source": "매경헬스",
+    "pub_date": "26.12.09",
+    "section": "hr",
+    "so_what": "제약사 대체인력 채용 사례, 육아휴직 운영 설계 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vLXFyNzExMWZZRHpwOUNVZ3Q2WmxWRnZEcjQ0S05ia2lmaTUtdU0xUnIycXJuTUdOX1BkaTRMWlA0UWtQcHpINUVPejhNbDZqOXZ3NDNETjFXajRfZnR0YW8yd3kyNVBGQ19jRQ?oc=5"
+   },
+   {
+    "title": "네이버클라우드, 내년 국방 AI 인프라에 힘 싣는다…“국방 AIDC 기획부터 참여”",
+    "url": "https://www.etnews.com/20261209000322",
+    "source": "전자신문",
+    "pub_date": "26.12.09",
+    "section": "ai_tech",
+    "so_what": "국방 AI 인프라 참여 기회, 그룹 IT 계열사 사업 검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9PdzN2TXJ1dzF5aVZnT1FNWWU1T3REWEtVRlNKMkNqR3J4SWtUWEVzWTNyY0QyakM0cWtGd2hfRlRjd1FXVHgyN3VBZURPUQ?oc=5"
+   },
+   {
+    "title": "투자금 절반이 빅테크 클라우드·GPU 비용…연산 인프라 빈부격차에 우는 AI 스타트업",
+    "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196059",
+    "source": "위키리크스한국",
+    "pub_date": "26.12.09",
+    "section": "ai_tech",
+    "so_what": "AI 인프라 비용 부담, 클라우드·GPU 투자 계획 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56RGEycHZfM1A2X0ZSZ0RveXJYUkJtTGdrTVRzUXJKdDFjWnVvdVdGWEh4WDZYUHBqclRZbTZJS0psRGVhdVNmcVJaTUMxMFdsVXJYZk52cDRRT0E5aTk0VlhPdU1oMEZ3VW1aYnE3Zkw?oc=5"
+   },
+   {
+    "title": "에스넷그룹, AI 관련 수주 1600억원…기업 AI 도입 지원 확대",
+    "url": "https://www.itdaily.kr/news/articleView.html?idxno=243570",
+    "source": "아이티데일리",
+    "pub_date": "26.12.09",
+    "section": "ai_tech",
+    "so_what": "SI 기업 AI 수주 1600억 규모, 시장 수요 가늠 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90WEdzSFVYb0wtc0VYZWxQbURjTHBsWmZrUUxjeVR6a1ZIRTJGRTktdGplVWEzdnJtTGtjSThVVWFHZ1NDMG1ELXFpUktqSmZxcHZSNmFRUm1wTTVTakF2VnNpdDR2R0tv?oc=5"
+   },
+   {
+    "title": "獨기업 인수해 핵심부품 90% 국산화…로봇으로 로봇 만드는 시대 연 中",
+    "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01243126645677208",
+    "source": "마켓인",
+    "pub_date": "26.12.10",
+    "section": "ai_tech",
+    "so_what": "제조 로봇 국산화 사례, 자동화 투자 전략 검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LNS1kNjFmdGlZTFhnM2lyRjdWN2xRYnJEMUg5ZTZ4d1EySGN5M1d3MlNXay1DSGZfNDMyNERCdlNSUHRHMkFlckZ3d3RaeTdwYWlLcjh6LWJZQk5waF9CbXg0TDR4UXF5LXdfenN0Uk03bG8?oc=5"
+   },
+   {
+    "title": "\"금융권, 고금리 진입에 건전성 저하·유동성 위험 확대 가능성\"",
+    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448761",
+    "source": "연합인포맥스",
+    "pub_date": "26.12.09",
+    "section": "macro_industry",
+    "so_what": "고금리 따른 금융권 건전성 위험, 저축은행 계열사 리스크 점검 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfbkJkQkhVaDd4NTZLZ0VCNUtybjBibVdtZTRfWmhqSS11d0ZGazFGdGcwT1BaS1QtTloxX2dtRlV3cFF0d2wxdVBjczNoV0VYSm9pd0laWVZxS1lPYVNLUU50OWNUOFVHNWNBUmxOMWJCUzJp0gF0QVVfeXFMUF9uQmRCSFVoN3g1NktnRUI1S3JuMGJtV21lNF9aaGpJLXV3RkZrMUZ0ZzBPUFpLVC1OWjFfZ21GVXdwUXR3bDF1UGNzM2hXRVhKb2l3SVpZVnFLWU9hU0tRTnQ5Y1Q4VUc1Y0FSbE4xYkJTMmk?oc=5"
+   },
+   {
+    "title": "美연준, 만장일치 0.25%p 인상…내년 두 차례 더 올린다",
+    "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01180806645677208",
+    "source": "마켓인",
+    "pub_date": "26.12.10",
+    "section": "macro_industry",
+    "so_what": "미 연준 금리 인상 결정, 조달비용과 투자 타이밍 점검 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMNm1uQTVYTm80UDA1LXZWZFVMX3lpVFRzLWVmd0tKTm9ORXBubHJNby1IQ05GTXZoNFFFWEp0cjdISEtfMWk5WkRoNlp4ZGwtTkVkQi1idVp4b09UWTR1bzV5dkREblFJQm9ReEZkV0xOcTQ?oc=5"
+   },
+   {
+    "title": "AI가 쏘아 올린 슈퍼사이클…삼성·SK 역대급 실적 속 미래 투자 가속",
+    "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329315",
+    "source": "포인트데일리",
+    "pub_date": "26.12.09",
+    "section": "macro_industry",
+    "so_what": "삼성·SK 역대급 실적, AI 반도체 수요 흐름 점검 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BTkMxOGRfRV92bTBwMkMyd2QxcWxjZDlsYk5JU2FKRWplS3J6bzRKX011TTZOTVBkaGxvTlZlZ01PYzIwTWdlTTZpcVd0QThvSk9KNGgtdk1PN0c2VEI0S3RvdldvWEx0RGJDckRSUU_SAXRBVV95cUxNTFJlcmNvX0E2cUp3MTFleGExckF5NTR1TV9FZDUtcnZ1WDFsMmtrZFNvaWtqdnZtVFl4bjY5bVpFTDhoSGI4SEF2T1BqaktzRnc2akNrc0p2aUJpci1tSDJXOVVFZnVFXzgzdkFnTEkzejdTWg?oc=5"
+   },
+   {
+    "title": "브로드컴, AI 반도체 매출 217억 달러 도전…4분기 실적에 쏠린 눈",
+    "url": "http://www.jemin.com/news/articleView.html?idxno=851022",
+    "source": "제민일보",
+    "pub_date": "26.12.09",
+    "section": "macro_industry",
+    "so_what": "브로드컴 AI 반도체 실적, 반도체 업황 판단 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XRXI3eVMyT2ZITTAzbWoxRmMycjU5ckxLTW5HWXBCaUh6cngwR2gxSEwwZ28tMHlRSmZ6a3RZZm9MUmZzWXlNOWl3YkRQRW1ndTgtcnJoS2VYbTlwbUJxcDI2cUhnUQ?oc=5"
+   },
+   {
+    "title": "수요예측 마치고도 한 달 새 8곳 공모 철회…리벨리온 등 IPO 대어도 내년으로",
+    "url": "https://www.investchosun.com/m/article.html?contid=2026120980142",
+    "source": "인베스트조선",
+    "pub_date": "26.12.09",
+    "section": "invest_ma",
+    "so_what": "IPO 철회 확산, 계열사 상장·투자 일정 재검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WRzFsazFsY3pNUWNQaUs1RlJncGtoSU4tRTNUeFd4SGNRcmtlR3loN0RYanI3bVhQa2dGNUhNRHZSVjhXcjAwd2J3QnI3RVk4TDhRUS1ZckYzcTFLREhkOFdhMGptN1NwZXdvVEtmd3VyZw?oc=5"
+   },
+   {
+    "title": "삼성전자, 19조 M&A로 AI 인프라 투자…DX 자원배분 속도전",
+    "url": "https://www.investchosun.com/site/data/html_dir/2026/12/09/2026120980053.html",
+    "source": "인베스트조선",
+    "pub_date": "26.12.09",
+    "section": "invest_ma",
+    "so_what": "대기업 AI 인프라 M&A 사례, 그룹 투자 우선순위 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaUxDV1N3UXY4UnA2ZU9jWWRYeTA2eENIcVp6b0NIOGpBUlZCc1BNMHQxaXVLaFp6MEpTaUxCaVI5SW9Ua1pfczF2NGJhOVNHUk94OE9EdTE2LU1xa2VVTURRREJ3LTNtUDdITkhxeDRicmdLTHFvSk1WNlJNSDluUTdfNA?oc=5"
+   },
+   {
+    "title": "F&F, 3조 8,000억 원 테일러메이드 인수 기로∙∙∙경영권 확보냐 투자금 회수냐",
+    "url": "https://www.kmnanews.com/news/articleView.html?idxno=20052",
+    "source": "한국M&A경제신문",
+    "pub_date": "26.12.09",
+    "section": "invest_ma",
+    "so_what": "대형 해외 M&A 경영권 판단 사례, 인수 검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fT0paM05JZjBndy1laUh3RjFXTWh4QVA2TUlqRXFKNkJIYW1sbnc5NDNjOE0wVk5qeG4tbXRCM1loUkp5QlVGbUU2X2QwWTBvX1NndWVSUm9uOG9lSW5SRkFpdExkS3U2THc?oc=5"
+   },
+   {
+    "title": "(IPO클립)다비오, 공모가 하단 밑돌아…위성영상 투자 65% 삭감",
+    "url": "https://www.newstomato.com/ReadNews.aspx?no=1323545",
+    "source": "뉴스토마토",
+    "pub_date": "26.12.09",
+    "section": "invest_ma",
+    "so_what": "공모가 하단 이탈 사례, 바이오·IT 상장 밸류 점검 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90dWZoYU0zaWt5aWlSM0RvclRHMVdja05VNUJIU3lYbzNyNWx4QV9LQ3JKVHljSHE4NDRaMkxDeGFJLTlvdkdSQjZlQmhwbWZZSDJvenExd1dOUy1SM0luQQ?oc=5"
+   },
+   {
+    "title": "제약산업 혁신 민관협의체 마무리 수순···'상시 협의체' 전환 요구",
+    "url": "https://www.monews.co.kr/news/articleView.html?idxno=416302",
+    "source": "메디칼업저버",
+    "pub_date": "26.12.10",
+    "section": "innovation",
+    "so_what": "제약 상시 협의체 전환 요구, 바이오 계열사 규제 대응 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40TFNIVWpMMUowMnFybFBHWWN5YWJhbUh1UWNBaDU4RDNRVkR5Q1h0RXM1T1Iwd3BQLXNvSDJTeXhHZGt5d2UxOXFSRTdiOWswc05aRXlrRUJVbDk5QkprVWszYVZtdTZPZ21r?oc=5"
+   },
+   {
+    "title": "이화의료원, 바이오헬스 ‘개방형 혁신’ 생태계 주도",
+    "url": "https://www.khanews.com/news/articleView.html?idxno=253930",
+    "source": "병원신문",
+    "pub_date": "26.12.09",
+    "section": "innovation",
+    "so_what": "바이오헬스 개방형 혁신 사례, 바이오 계열사 협업 모델 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xWC1nMjlZRWFHRUNqZjFjX3J2U0Q0Ry1iaWVxa3VhNml1eEIxV0h2U1VRcV83THdUai01UTRSdmtEM2lXXzlYQmxvbXVtcUNFeXRqQk1YTnZndnhaRWJTeWxaREYxV2plYWc?oc=5"
+   },
+   {
+    "title": "국토부, 드론 특별비행승인 규제완화 검토…신청 부담↓",
+    "url": "https://www.yna.co.kr/view/AKR20261209067400003",
+    "source": "연합뉴스",
+    "pub_date": "26.12.09",
+    "section": "innovation",
+    "so_what": "드론 특별비행승인 완화 검토, 관련 사업 규제 변화 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16NXJwX0Y5eGE5cDVRMkhXQjVZN0U2VXpVLVhMTF84eHFJeEZia2d4VDltVEo1bjQ4LVZqcmo4XzJvV0pKLUxCZW8zLXFFd2xjckxHVGUyd0tLbmvSAWBBVV95cUxQd1lITUE5UGVPMlVVV1dYVWd4RzFmR0tvc1Bqek9hZkVfY0NsY3J0cGJFQU80VWdhRmpFdnk1eUdCUF84VU5ZUy1LbWxoTFlWV0oyMEhHblMwbXVlSVVvRjI?oc=5"
+   },
+   {
+    "title": "K콘텐츠, 해외에 팔기만?…이젠 현지업체와 같이 만든다",
+    "url": "https://www.edaily.co.kr/News/Read?newsId=01216886645677208&mediaCodeNo=257",
+    "source": "이데일리",
+    "pub_date": "26.12.10",
+    "section": "innovation",
+    "so_what": "K콘텐츠 현지 공동제작 모델, 해외 사업 협업 구조 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ2JtaGZUazNwNjJmOHlxZndKbVg0cmF4alJBN0cycHdDamJnVmN5MUF2bndwYUNHaTdZRFYxTEFGQkJyWE9WMEo5S3Joa0V3aFpKcG91aFlWN2I5ZnlGZlBoNGktSHJmbXVCY2dnR3BobHFWTUVtendESU9NTDJncA?oc=5"
+   }
+  ]
+ },
+ {
   "date": "2026-12-09",
   "sent_at": "06:30",
   "news": [
