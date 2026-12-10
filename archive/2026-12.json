@@ -1,5 +1,209 @@
 [
  {
+  "date": "2026-12-11",
+  "sent_at": "06:31",
+  "news": [
+   {
+    "title": "“부장님, 반차라 1시에 퇴근할게요”…개정 근로기준법 10일부터 시행",
+    "url": "https://www.nongmin.com/article/20261209500597",
+    "source": "농민신문",
+    "pub_date": "26.12.10",
+    "section": "hr",
+    "so_what": "근로기준법 개정 시행 시 연차·반차 운영 규정 점검 필요",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Za0ZVWW9BTWhEcUthTG9xS3RqTU9MeU91TkJUbjN4ZmdRVVd5WTN0WGhuU0p3YU1BYVNtU2UwWDhJczJJc1lZZFJ1YW1ybmZwUUN1VHJZOFBEQQ?oc=5"
+   },
+   {
+    "title": "퇴근 후 상사 카톡도 규제…日 '연결되지 않을 권리' 법제화 추진",
+    "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=03466966645677208",
+    "source": "마켓인",
+    "pub_date": "26.12.10",
+    "section": "hr",
+    "so_what": "퇴근 후 업무연락 규제 동향, 계열사 근무 규정 검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1YVZndUdEakh4TXpXczJKTFF0RGF2cFk2aXlVZHd4RU9HaEtHZENYYk1rNk1kSGo3ZnF6c0ZLRGtQOFlneUszN1ZtVzV1UmhqTFFXVnBjNlZBTDV2UmhzMjJxUGZRYnpBelpTa3Zzcy1DdEU?oc=5"
+   },
+   {
+    "title": "엔비디아, 젠슨황 퇴임 후 임금·스톡옵션 인상",
+    "url": "https://kr.beincrypto.com/nvidia-pay-raises-jensen-huang-exit/",
+    "source": "BeInCrypto",
+    "pub_date": "26.12.11",
+    "section": "hr",
+    "so_what": "핵심 인재 보상 체계 설계 시 경쟁사 임금 동향 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pOElWTzZiaV9CLWhVd3NyV1dXVEZIal9GNUxTb0ZrQ3lZcFVnaHVDeFpKSE5ZZnRCMDlUbUZ4ZkR6MGdTdVA0X04ta2lWVmhBelh3al9HRndwTGlrTmVnaThOTWFzMUIzOXMwQ01xMA?oc=5"
+   },
+   {
+    "title": "NH투자증권, AI 중심 조직개편…기업금융·운용 경쟁력 강화",
+    "url": "https://www.newspim.com/news/view/20261210000319",
+    "source": "뉴스핌",
+    "pub_date": "26.12.10",
+    "section": "hr",
+    "so_what": "AI 중심 조직개편 사례, 계열사 조직 재편 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8wMmtndG5NSjdVWmMzSFdfY1BoMk52UlJVZmVZaFU5LThfMlJ2dHREa3FKRlZTNlVrSTkyVWVGc1hCQk5KNEk3NUR0S0ZDLXlJckNhamtLTTVXVDV3?oc=5"
+   },
+   {
+    "title": "수십억 들여 AI 도입해도 성과가 제자리인 이유와 해법",
+    "url": "https://zdnet.co.kr/view/?no=20261210182524",
+    "source": "지디넷코리아",
+    "pub_date": "26.12.10",
+    "section": "hr",
+    "so_what": "AI 도입 성과 부진 원인, 인재 전환 교육 설계 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zeFhtNDdEWndmU0FSTlM5MWZraU9kdk1iTFZpdW9VZVZQWHhyemotVTJ4SWljQ0dnS204RGE5SV9oREo1LUdMWjVHck1EeTcyTGhSQm5R?oc=5"
+   },
+   {
+    "title": "동부건설, 자녀 양육·유연근무 확대…가족친화인증기업 선정",
+    "url": "https://www.handmk.com/news/articleView.html?idxno=45914",
+    "source": "핸드메이커",
+    "pub_date": "26.12.10",
+    "section": "hr",
+    "so_what": "가족친화인증 취득 사례, 그룹 일·가정 양립 제도 벤치마크",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vU3YzdnpfeFVxMnFqNnh1ZzhDSEFEaEtHdThQejlNS3VmSTNOVHdKcDNrTW1VS09GRUN4cVdnTUxxTjZEUngwZ2M3QVlReXE3dVVyZW1fMGNOOWUtRFJXUURJaFQ3ZUXSAWtBVV95cUxPVnpqNFA5U2pmMElBWWNORk9VNDYwOHJGemt1TmFFa2I2RnBCTEhZelpRM1lOWE1fSG9mM0ZLR1NRTHBvbUhMWVNMY1I1SU5jLUVXc2t2U01CMmNCNDF1LUMtNEZPMWt4UXJNZw?oc=5"
+   },
+   {
+    "title": "“퍼블릭 클라우드만으론 한계”…기업 42%, ‘하이브리드’로 전환 나선다",
+    "url": "https://www.itdaily.kr/news/articleView.html?idxno=243603",
+    "source": "아이티데일리",
+    "pub_date": "26.12.10",
+    "section": "ai_tech",
+    "so_what": "기업 42% 하이브리드 전환, 그룹 IT 인프라 전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yM095NUpBTTBlWkJscG5xaHJTNXlfQmxOZ0RzcTBHdWR1VVdLODJ6Rm5lZDdMN1hlU20xSEZiTlVFQjhpeGc4cG54NEl1ckM3NEFEN0wzX0xXMXhUeW1sQlNCdWJwMm82?oc=5"
+   },
+   {
+    "title": "2027년 AI 인프라 전략 ‘비용 최적화와 보안 통합’… 클라우드·보안 시장 재편 전망",
+    "url": "https://www.techdaily.co.kr/news/articleView.html?idxno=30610",
+    "source": "테크데일리",
+    "pub_date": "26.12.10",
+    "section": "ai_tech",
+    "so_what": "2027년 AI 인프라 비용·보안 전략, IT 예산 계획 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uZ2liWC1EaUZCTnpuQTZNa05iR3FSZ09IeEdLNzFHeEY3LU03RmNXRXV3QUd5NGs4Q1hrbXJTNjdVNkRVMTBCU1F2X2RqUF9PajltOXRSVGVOYVo0S3JoeWg4MjRrSWl1RHRDRXpsNkNiZ9IBckFVX3lxTE9uZ2liWC1EaUZCTnpuQTZNa05iR3FSZ09IeEdLNzFHeEY3LU03RmNXRXV3QUd5NGs4Q1hrbXJTNjdVNkRVMTBCU1F2X2RqUF9PajltOXRSVGVOYVo0S3JoeWg4MjRrSWl1RHRDRXpsNkNiZw?oc=5"
+   },
+   {
+    "title": "로펌∙회계법인, 실사에 AI 도입∙∙∙숨긴 부실은 거래 뒤 배상 부담으로",
+    "url": "https://www.kmnanews.com/news/articleView.html?idxno=20060",
+    "source": "한국M&A경제신문",
+    "pub_date": "26.12.10",
+    "section": "ai_tech",
+    "so_what": "M&A 실사 AI 도입 확대, 거래 전 실사 리스크 관리 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Tcmg2NmdJSDAxeTV1ZWp3dU96RDc3RnhuOXlKOVBia1dmcDFjQi1pTnlGREF6QU11RGdkZERpMkU4aDlTT1RSU3VRYWRpX2t2ZVI4VWtpSG55VHhZX3hER2ZMRWQ2SGN0OUE?oc=5"
+   },
+   {
+    "title": "아이에이클라우드, GPU·NPU 통합 운영 기술 실증",
+    "url": "https://www.etnews.com/20261210000451",
+    "source": "전자신문",
+    "pub_date": "26.12.10",
+    "section": "ai_tech",
+    "so_what": "GPU·NPU 통합 운영 실증, 자체 AI 인프라 검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jc0JQSHNBVmMwQlVDT3NMZWZOMEJjZmE1WGxwVWFUUUtRRkRPLUV3Q3V1T01EN0dRakFJU24xSERwU2ZUZWNjQmFCaWZvdw?oc=5"
+   },
+   {
+    "title": "美·韓 나란히 금리전망 상향…내년 韓 기준금리 3.75% 찍나",
+    "url": "https://www.mt.co.kr/economy/2026/12/10/2026121014424736468",
+    "source": "머니투데이",
+    "pub_date": "26.12.10",
+    "section": "macro_industry",
+    "so_what": "국내외 금리 상향 전망, 내년 자금조달 비용 계획 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZWFNFOHA2RjNEYlpHMHhNbzR1UmdOMlR6WU1tM0JLUWphVGlqNzNHaEdwZFRrczVsbFhWRHlkV29zRWd5ZTVFTVlJT2tHWDJhckNlMlBKUFhvUjlrNUoxLWJTTERqbmJKU3Q40gFwQVVfeXFMTzdnM2FpbWJueVZ3eHV3b21Pc1pzSE5uU2JlSXFhRDAtM3ZnaGMxdGwxbFRfOTkzalpnRy1HejZ4aTNXUlA1V3NaMTB5TFNRSlgtZzZDUUl3Y3NzVlJUS0pDcThSQThEWExPTDgyN1BGcg?oc=5"
+   },
+   {
+    "title": "'반도체 고점론' 반영하는 증권가...삼전닉스 내후년 실적 전망치 낮췄다",
+    "url": "https://www.hankyung.com/article/202612102183i",
+    "source": "한국경제",
+    "pub_date": "26.12.10",
+    "section": "macro_industry",
+    "so_what": "반도체 실적 전망 하향, 반도체 관련 투자 판단 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11MnU3N3V5RHZhOWVZVzl6a2lKWFVncndRaDJyNEJaLUFZSmtxeVZjWHMtMWxtMHdaaloyMDlhbFBxdjMwbmgxR2NVYnFja21QcFVHUjBHSG9fdw?oc=5"
+   },
+   {
+    "title": "금리 상승에 잔금 마련 부담…수도권 아파트 입주전망 급락",
+    "url": "https://www.karnews.or.kr/news/articleView.html?idxno=26855",
+    "source": "한국부동산뉴스",
+    "pub_date": "26.12.10",
+    "section": "macro_industry",
+    "so_what": "금리 상승에 수도권 입주전망 급락, 부동산 익스포저 점검 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jV1pEQmoyNktsNDhuVzRMRXh1X29FR2poQ25mSFYxcFMtVkhISHA3cTRrcDlzcVdxSzZFZ19QLWI2SGZ2T21SRlBzOHo2WGoyaktHWko5eTJlcXJfWXlVN3pzTmNidko0ZlQw?oc=5"
+   },
+   {
+    "title": "대구 수출 3년 만에 100억 달러 복귀···경북은 4년 만에 최대 실적",
+    "url": "https://dgmbc.com/NewsArticle/877698",
+    "source": "대구MBC",
+    "pub_date": "26.12.10",
+    "section": "macro_industry",
+    "so_what": "대구 수출 100억 달러 복귀, 지역 수출 환경 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1UalRiWXVrMkRYVC15Y0lHYnRmaG93R1dBaEZUallMdE9NN041V1dhcjRqSllNbWtxRHpFNllybEZnX1JLT1NucDlxLTI?oc=5"
+   },
+   {
+    "title": "'대주주·일반주주' 동일가 공개매수 올해 4건 … 모두 상장폐지",
+    "url": "https://stock.mk.co.kr/news/view/1215241",
+    "source": "매일경제 마켓",
+    "pub_date": "26.12.10",
+    "section": "invest_ma",
+    "so_what": "동일가 공개매수 후 상장폐지 추세, 대주주 지분 전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81Vnk5RG5Za0VoeEkxLTY3bFdvV29DeFd3TkRoU05FS0FXMXFJZzJodmdQS0RRTTZuM2poRjRYaEtYTjdFLU1IU3hDOTBBSFYxYmc?oc=5"
+   },
+   {
+    "title": "IMM PE, 반도체 소부장 투자 속도…코오롱인더 소재 사업 인수",
+    "url": "https://marketin.edaily.co.kr/News/Read?newsId=04323046645677208",
+    "source": "마켓인",
+    "pub_date": "26.12.10",
+    "section": "invest_ma",
+    "so_what": "PE의 반도체 소부장 투자 확대, 소재 M&A 동향 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE9OMjRXOWE2REMwNjNmX29NUkNYano3ZVhYNmpZN3VfbzZnXzdVamsyd0RoakVyVzBNLTF2a3FJdzBXNGVGUWV2MHFzU3Bpb01JUGhGbUxhb3JBQ2c0VGN0ejRMMnRsNkMyMzRRSFYtZHhhdw?oc=5"
+   },
+   {
+    "title": "해외 先투자 유치 K-스타트업, 5건 중 1건…대형 딜 쏠림에 건수 줄고 금액 증가",
+    "url": "https://wowtale.net/2026/12/10/269391/",
+    "source": "와우테일",
+    "pub_date": "26.12.10",
+    "section": "invest_ma",
+    "so_what": "해외 선투자 유치 건수 감소, 스타트업 투자 전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAzejBQUkFnRi1HSGk1VXNvQ2tla1pNWmpfSkZkNzJTbG5YMG9JbVMyN1ROLWg1b3NSY29qZTJZWHd5MmJJTDhPSUFYVHROd0U?oc=5"
+   },
+   {
+    "title": "케이티이, 수요예측 마치고 코스닥 상장 철회…'기업가치' 발목",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=680960",
+    "source": "블로터",
+    "pub_date": "26.12.10",
+    "section": "invest_ma",
+    "so_what": "수요예측 후 상장 철회 사례, IPO 기업가치 산정 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oOUdFenRzVk9tLUlWY3JkYmZ5WHBfemFJaGVJV1U2QTY2aVdqM2JzNFdkZmIwZVpkdGV0ZjhoelJpNHlDSXNNUkY0Q1BRQ3l5WTU5cjhEZzJxUmxCRFhwYk9PT2NWT3ZIV0ZfV9IBbEFVX3lxTE5oOUdFenRzVk9tLUlWY3JkYmZ5WHBfemFJaGVJV1U2QTY2aVdqM2JzNFdkZmIwZVpkdGV0ZjhoelJpNHlDSXNNUkY0Q1BRQ3l5WTU5cjhEZzJxUmxCRFhwYk9PT2NWT3ZIV0ZfVw?oc=5"
+   },
+   {
+    "title": "제약·바이오업계, 혁신형 제약 개편 요구…“벤처 투자도 연구개발 인정해야”",
+    "url": "https://www.etnews.com/20261210000335",
+    "source": "전자신문",
+    "pub_date": "26.12.10",
+    "section": "innovation",
+    "so_what": "혁신형 제약 평가에 벤처투자 반영 요구, 바이오 R&D 평가 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ycVBnTUc1c1UwbjJPN19fSXNqeDRhV2ZHd1RVamtaclRGbUcyUllwUnY0Mk4yN3RONzA5SUxaTUtSQ0FseWhRZnJUNy1VQQ?oc=5"
+   },
+   {
+    "title": "NH투자증권 \"이지스, SI에서 플랫폼 기업으로 재평가 기대\"",
+    "url": "https://www.newspim.com/news/view/20261210000060",
+    "source": "뉴스핌",
+    "pub_date": "26.12.10",
+    "section": "innovation",
+    "so_what": "이지스 플랫폼 재평가 전망, 증권 투자 밸류에이션 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zWmtZVWpldnFiNmJod2hDOXo3SzUtbW82c2lDckdJcDF5RDRsNFlYdnd3N1NnMnlfOG9VZUNpQUh3SnQ5OXlnVWtXX2VhMVNmM3FtR3llTFAyR1lF?oc=5"
+   },
+   {
+    "title": "자이스, 차바이오텍과 ‘ZEISS 이미징 센터’ 구축…K-바이오 혁신 생태계 지원",
+    "url": "https://www.e4ds.com/sub_view.asp?idx=24363",
+    "source": "e4ds news",
+    "pub_date": "26.12.10",
+    "section": "innovation",
+    "so_what": "바이오 장비 인프라 협력 사례, 바이오 계열사 협업 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wQ0JkVGc5N1pGOTdvejRxT2t5TEpFY3hRc2VMOGdpX2NRdVVhb1VmNHd0QmVoVzItWWo4eml1cW40R1FBcThoNGs4c1F5TnN0WHl4cVp3?oc=5"
+   },
+   {
+    "title": "허태정, 이재명 대통령에게 \"대덕특구 규제 완화 ·지방재정 확충\" 건의",
+    "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=457551",
+    "source": "굿모닝충청",
+    "pub_date": "26.12.10",
+    "section": "innovation",
+    "so_what": "대덕특구 규제 완화 건의, 바이오·R&D 정책 동향 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SdEV1TUVTbzRIeC1uUEZnbndRX0Y5RUlKNWxSQVFNOXh5ZTVWanlzeC1pNVhYRVl4Y2RhWTcyVHRqN0k2Z3MyOG4wV3FkSWV4OGc4N0xiVmcxSUpoSkFZbnA1RkpYdGRLdGgwVVA4U3dEQQ?oc=5"
+   }
+  ]
+ },
+ {
   "date": "2026-12-10",
   "sent_at": "06:30",
   "news": [
