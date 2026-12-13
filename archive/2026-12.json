@@ -1,5 +1,209 @@
 [
  {
+  "date": "2026-12-14",
+  "sent_at": "06:30",
+  "news": [
+   {
+    "title": "36세 AI임원 등판…10대 그룹 7곳, AI 못쓰면 승진 못한다",
+    "url": "https://www.joongang.co.kr/article/25487208",
+    "source": "중앙일보",
+    "pub_date": "26.12.14",
+    "section": "hr",
+    "so_what": "10대 그룹 AI 역량 승진 기준 도입 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OTkxzUjV3dnBoVUdvaGhTeUxzcW5yMUZHQXZ5eElfLWowZ3Z2ZllGeFJXMWp0RDkzdG5DMFpGTVJaSUo2OHl3b2hKcFhkT2FmZ05uMjZB?oc=5"
+   },
+   {
+    "title": "'네카라쿠배' 지고 '삼전닉스' 떴다…이직 언급 35→68%",
+    "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01908966645678192",
+    "source": "마켓인",
+    "pub_date": "26.12.13",
+    "section": "hr",
+    "so_what": "IT·반도체 인재 이직 선호 변화, 보상 전략 점검 필요",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fQjdoc2pvU2t4OWJOcFYtcGc1bnAycXNWdVh3NTkxZVdZT2FWR1VYQ05WcGxxOEpJSG9mc2ZWWGNES2JNRzN0VC1ieDVrNHVNOFNQZDVGZWNxRzhPWlI2U0JVU3RzTi1fOGhIQUZ2NU9sc1E?oc=5"
+   },
+   {
+    "title": "직장인 3명 중 1명 \"1년 내 나도 구조조정 대상 될 수 있어\"",
+    "url": "https://www.newsis.com/view/NISX20261211_0003905472",
+    "source": "뉴시스",
+    "pub_date": "26.12.13",
+    "section": "hr",
+    "so_what": "직장인 구조조정 불안 확산, 조직 몰입 관리 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqNzVQRW40akxOWkE2OUh1cTh0akFOa2Uyb1FqYUxqVTNmcDJOS1VmLUs2VEJJcGp0VDBWS1ZUM2hMYlVVbk41eDlxOFdHMHE0OXlfQmpaYkxydm1wWUZIQ3FBM1BMdEpPcmZWejdsWE5PdTludF9xQdIBeEFVX3lxTFBqNzVQRW40akxOWkE2OUh1cTh0akFOa2Uyb1FqYUxqVTNmcDJOS1VmLUs2VEJJcGp0VDBWS1ZUM2hMYlVVbk41eDlxOFdHMHE0OXlfQmpaYkxydm1wWUZIQ3FBM1BMdEpPcmZWejdsWE5PdTludF9xQQ?oc=5"
+   },
+   {
+    "title": "중소기업 재직 청년 65%, 입사 1년 내 퇴사 고민",
+    "url": "https://www.newsnnet.com/news/articleView.html?idxno=31344",
+    "source": "뉴스앤넷",
+    "pub_date": "26.12.13",
+    "section": "hr",
+    "so_what": "중소기업 청년 조기 퇴사 고민, 온보딩 설계 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZbE1HREl2T3l6UWhXMFNxX0lnNVBmZ01mMkRLeUhiWElmM0xwNUpPT1BHc2NnakJBVVE4Z0ZNZlJsaldxa25FV0RqSEZZRDlWR195NXdBNFhlVGZkRU50NDNoVWMyYTlrYUE?oc=5"
+   },
+   {
+    "title": "BNK금융그룹, 자회사 5곳 차기 대표이사 후보 확정",
+    "url": "https://www.knnews.co.kr/news/articleView.php?idxno=1557296",
+    "source": "경남신문",
+    "pub_date": "26.12.13",
+    "section": "hr",
+    "so_what": "BNK 자회사 차기 대표 후보 확정, 금융 계열 승계 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rbFczSjdFUWduSUlCdUhPN3ViaTJiZFJIT3RMSEg1MzN3ZTRfVHFscXVYMmsxUWpySlljV0dIUU5jQTJaVlAzNEFIOE5UUDczOUdUdGdyR3luQ3BGVTdMemExZmpfWTN1YVVR?oc=5"
+   },
+   {
+    "title": "평가유예·혁신의료기술 등 디지털치료기기 시장 진입 빨라졌지만…임상적 근거 창출은 과제",
+    "url": "https://www.medigatenews.com/news/2878421344",
+    "source": "MEDI:GATE NEWS",
+    "pub_date": "26.12.14",
+    "section": "hr",
+    "so_what": "디지털치료기기 시장 진입 확대, 바이오 계열 인력 수요 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBYdm8zOFl1SzBxN09rY0FqalJKYjV4dDRSZjZweW43eUJ3NW1JbWVYcmZDSjFDN19hVXFTeTZPRmd4YjE0VHpQekJBRTk2U3ZIQUlacGd3cw?oc=5"
+   },
+   {
+    "title": "서울아산병원, 전 직원 업무지원 ‘AI 도입’",
+    "url": "https://dailymedi.com/news/news_view.php?wr_id=943599",
+    "source": "데일리메디",
+    "pub_date": "26.12.14",
+    "section": "ai_tech",
+    "so_what": "대형 병원 전 직원 AI 도입 사례, 전사 AI 확산 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuY2dIdXVOSDdGeW5uUlJMUkpYV1hVZHo2LXc0WXMwNDZaS3c1OHJ2c1BUNjJqSUJibUdwN2dGbHBWMldnTHNJdkxxbG4wODNXRVVSVWl4Q1l5Z25FNHZsN24tOA?oc=5"
+   },
+   {
+    "title": "손글씨 검사기록 AI로 분석…현대엘리베이터, AI 혁신 성과공유회 개최",
+    "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01669526645678192",
+    "source": "마켓인",
+    "pub_date": "26.12.13",
+    "section": "ai_tech",
+    "so_what": "제조 현장 AI 성과 공유 사례, 계열사 현장 적용 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13bU82TTg3YktlV2Q5QW9rTzAtZ3prT0s2SkVkUTJLQVFFYWZ6NlcxVlItT1JHMG94bmw4V2E0MWV3ajNhYlQtWnc5SXc3dmdPaDI5S1A4RTZDeEpmRDVVMkhWZHNpME5OSXhQelVOSU85TWc?oc=5"
+   },
+   {
+    "title": "“휴머노이드 쇼는 끝났다”… 2027년 스마트팩토리 바꿀 ‘피지컬 AI’ 5대 실전 경로",
+    "url": "https://www.hellot.net/news/article.html?no=117122",
+    "source": "헬로티",
+    "pub_date": "26.12.13",
+    "section": "ai_tech",
+    "so_what": "피지컬 AI 실전 경로 정리, 스마트팩토리 투자 검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSajNZREx2VTc3MFVxdHREekYwM3plTTdCUnpIMnd4d0JPRzVBYmlmLXVIa2xvR1hsM3cwbm04RS03U2MzMDlYaklBNWZKVm93MDkzaFFxWldBaDAydl9N?oc=5"
+   },
+   {
+    "title": "테이텀,‘2026 정보보호산업인의 밤’서 과기정통부 장관 표창과 장관상 2관왕",
+    "url": "https://zdnet.co.kr/view/?no=20261213195329",
+    "source": "지디넷코리아",
+    "pub_date": "26.12.13",
+    "section": "ai_tech",
+    "so_what": "정보보호 인재 정책 포상, 보안 인력 확보 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VZTNsUWNZQ0JNQXlfR29DTUtWMlQ2cTdwQWs3MTFKNXgwVDJSd052OXQyUGpnWjBaQW5RbGd4WThCSFFzbnl5MHdGX181VlRoaE9ZTE13?oc=5"
+   },
+   {
+    "title": "\"1500원 넘던 게 엊그제인데\"…환율 전망 '대반전'",
+    "url": "https://www.hankyung.com/article/2026121144836",
+    "source": "한국경제",
+    "pub_date": "26.12.13",
+    "section": "macro_industry",
+    "so_what": "환율 전망 급변, 해외 수익·외화 자산 리스크 점검 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWQ09hZUR3RjJYYk5Xb0xBNEJUdHZFdHFnUUtaY29abU5QX0Qydk83TVJlUUNyRXNFTGNweWNJRVVOUXlJc3d1MzNPRDV1Vkx3elozdjdBYmxrZw?oc=5"
+   },
+   {
+    "title": "주요국 금리 결정·AI 실적 '변수'···1320대 등락",
+    "url": "https://www.seoulfn.com/news/articleView.html?idxno=645646",
+    "source": "서울파이낸스",
+    "pub_date": "26.12.13",
+    "section": "macro_industry",
+    "so_what": "주요국 금리·AI 실적 변수, 금융 계열 시장 대응 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kMUlCb0pUb250bEQtQXhxQ09UYk1QYXp1REpvR2tMQmJVSWNTc3BLY2pRaDJvZU0xemdrZy1ZT3ItU2ZIeTFtQk5iU1FMRGZBbXVyU01GYVFoZ01mUWtDNTU1VUVXV2QwSFE?oc=5"
+   },
+   {
+    "title": "미국, 중국산 부품 활용한 한국차 수출 구조 겨냥… 울산 자동차산업 새 통상 변수",
+    "url": "https://www.ynenews.kr/news/articleView.html?idxno=86631",
+    "source": "영남경제",
+    "pub_date": "26.12.13",
+    "section": "macro_industry",
+    "so_what": "미 중국산 부품 통상 변수, 완성차 공급망 계열 영향 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BejhBRTNrM0czVVMxZG5lZmVTMUNmV19uVnhHZ3BIcHViN0lVY1FncTQ3bFc4dE5sTVJmZGNVU2ZrbnBuZHpadG5GSHpVSVZfdHo5M3Q2SzJLNkNyNVRjTW5Wb25zc3c?oc=5"
+   },
+   {
+    "title": "산업계 랜섬웨어 10건 중 7건이 '제조업' 집중…공급망 피해 확산",
+    "url": "https://www.2news.co.kr/news/articleView.html?idxno=35578",
+    "source": "2news.co.kr",
+    "pub_date": "26.12.13",
+    "section": "macro_industry",
+    "so_what": "제조업 랜섬웨어 집중, 그룹 IT 보안 점검 필요",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKUUk0RGcxRG9Pa096SlNfMGFSTkkwZVZDWkRjZGM1YUJ5Vjlsam1fZS1HWWl6YlJCVkNNZk1XOXg3SXlOTVZuN00wTU5TNHRHUGZLQ0pKNTJkTlNBM25KcS1naFU4ckZq?oc=5"
+   },
+   {
+    "title": "2026년 바이오테크 M&A·IPO 시장, 7년 만의 최고치 기록 : 경영",
+    "url": "https://www.medicaldaily.co.kr/post/127071",
+    "source": "의약일보",
+    "pub_date": "26.12.13",
+    "section": "invest_ma",
+    "so_what": "바이오 M&A·IPO 7년 만의 최고치, 바이오 계열 딜 검토 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kYm1RclgtcGtXaXEtSXZQNW5HLUhEQVBQVlczZS1VaVladGlwWURFZ2ZFQmFpOUZ2QlBvalhJZm4taWF3YzNodDFCTnlmaUtQSl9pWA?oc=5"
+   },
+   {
+    "title": "벤처투자 34.6% 급증…대형 VC 쏠림·회수 리스크 부상",
+    "url": "https://www.dhilbo.co.kr/news/articleView.html?idxno=2716",
+    "source": "동행일보",
+    "pub_date": "26.12.13",
+    "section": "invest_ma",
+    "so_what": "벤처투자 34.6% 증가, 대형 VC 쏠림 리스크 점검 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xbUFDT1dKU1ZKME9QeUg1Q2RXSDlHQUpSQ1NjTTNqbkZvdVdxWUNwTWZ3ejV6dEgzVjVSUi1kNVFvUk1raDNzSktOZXNoR3dMNlA1VHdYUC1RQmtCdVVfVWRsQVpJTldF?oc=5"
+   },
+   {
+    "title": "공모철회에 얼어붙은 IPO 시장…이번주 상장·수요예측 없이 4곳 청약만",
+    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449334",
+    "source": "연합인포맥스",
+    "pub_date": "26.12.13",
+    "section": "invest_ma",
+    "so_what": "IPO 시장 위축, 상장 일정·엑시트 계획 재점검 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBodkNsQm9Rd3dZejNDRVk3RHFjZExCYThYbzFERkZvTUFhdUZaRXVpZlVkeVJ2WjZaSF9VUUFpSTE1b3BrZDY0aV9sd0xwZzJkZzhyMExEcUp3YXVIMFE2ci1fMlRQMXpnY1JOcTZBakk?oc=5"
+   },
+   {
+    "title": "(기회의 K벤처)①벤처투자 규제 풀자 대형 VC 지갑 활짝",
+    "url": "https://www.newstomato.com/ReadNews.aspx?no=1323858",
+    "source": "뉴스토마토",
+    "pub_date": "26.12.13",
+    "section": "invest_ma",
+    "so_what": "벤처투자 규제 완화, 그룹 CVC 투자 여력 검토 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRZTZCT2l4MWxwT19CR2NiNjBsaEdJX1ItSlhyYzgySEdVamtjYjlQOE9iUkloWVhCZjVDRTJfX2dXLUlFYWhCTFRGNkxQbHlPT2JWNUNaVHhQT1pHV1hULQ?oc=5"
+   },
+   {
+    "title": "보육 넘어 직접투자까지…씨엔티테크, 청창사 운영평가 '전국 1위'",
+    "url": "https://www.mt.co.kr/future/2026/12/13/2026121118020974355",
+    "source": "머니투데이",
+    "pub_date": "26.12.14",
+    "section": "innovation",
+    "so_what": "청년창업사관학교 운영평가 1위 사례, 육성 프로그램 벤치마크 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yQU01TE1hOHZkTDZON1h2dFNkcnlmTFNVMm42NUNpaTlPV3RmWExWY2dhYTZ5czRKeTJzVWw5cV9KUWIySWVTb2lpY0c0U3NwQl93UEY0N09ZYUQ0T2tUOFlCZlFtaG5Vb1HSAW9BVV95cUxNZ2hhcHNhZ1dzbl9TMWlRd2I0c0xxMlNicVA0WDc4dkRIVlNRZGhfTEpPZGN6YkY0dVpUQWhmcnNfXzdKWXNGU1hiSWhybzd2Ri10VUNYZmdqdjVXZEVRVkM3cHlVaWc0eW5NUE5uVDQ?oc=5"
+   },
+   {
+    "title": "스타트업 창업자 75% \"내년 비관\"…규제 완화, 자금 지원 제쳐",
+    "url": "https://www.dhilbo.co.kr/news/articleView.html?idxno=2710",
+    "source": "동행일보",
+    "pub_date": "26.12.12",
+    "section": "innovation",
+    "so_what": "스타트업 75% 내년 비관, 투자 포트폴리오 리스크 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52anN0czBSN00tdTNVMDdvMFdGLTNxRjQ4UmZYRm1NYVRtaldCcFNVRWNrX2Q0OHQ3cTdDT3VZaGJ2Q3hIVmpMQVl2MFJJREtXSEVpU3ZzLXVQV0trZkY0dzdUZ1M3WU9j?oc=5"
+   },
+   {
+    "title": "CES 2027 - AI 신약개발·디지털 바이오마커 전면에… ‘가전쇼’ 넘어 ‘바이오·제약 혁신 각축장’으로",
+    "url": "https://www.kmpnews.co.kr/news/articleView.html?idxno=74622",
+    "source": "한국의약통신",
+    "pub_date": "26.12.14",
+    "section": "innovation",
+    "so_what": "CES 바이오·제약 혁신 부상, 바이오 계열 기술 트렌드 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyX09QTTR1RmZxbmJOaWZRbXU0N0xsUXoyMjJxMUwxdGZPTVUtMWJTa0duYnpjcENTOFYxb2NrUWhBWmpTVDJjNHVKUmZVY0M4ajNnaEc0cDRITmMyaUFVdlBmYURKYWlLdlJ3?oc=5"
+   },
+   {
+    "title": "신약조합 산하 혁신정책연구센터, 바이오헬스 정책포럼 성료",
+    "url": "http://m.yakup.com/news/index.html/mode=view&cat=14&nid=173738?mode=view&pmode=&cat=all&cat2=2&cat3=&nid=331606&num_start=656",
+    "source": "약업신문",
+    "pub_date": "26.12.13",
+    "section": "innovation",
+    "so_what": "바이오헬스 정책 포럼 동향, 바이오 계열 규제 대응 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRjNLbVA5dDZZbWxjdE8xRXBteWpCOEhQSnY5MWVLSHF0MUREa0h4cHNoNG80SU1IdGZ2UTdlOFpJb2NwUFREcDJEajlrcVNOVkVpdjRlMEtfb25rWk92SGk4MldCbWYzYzk3MHlVSUNYY3FSWDFGTEc1cDVUeXBQWkxZTWt5NjBxYkpqcVBhRFh6cVZjLUFVRmVDcjFMbkpMU01CX2E3SmlnZUtsSUNzTV9DN2JfRkpLZkxZZm01MWV2Ync?oc=5"
+   }
+  ]
+ },
+ {
   "date": "2026-12-11",
   "sent_at": "06:31",
   "news": [

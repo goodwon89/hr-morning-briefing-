@@ -1,5 +1,5 @@
 {
-  "week_label": "12.07~12.11",
+  "week_label": "12.14~12.18",
   "enabled": true,
   "metrics": [
     {
@@ -72,27 +72,27 @@
       "_kosis": true
     },
     {
-      "title": "경총 AI 활용 실태 조사",
-      "org": "경총",
-      "desc": "기업 99.5%가 업무에 AI 활용, 44%는 AI로 신입 채용 축소 영향 전망",
-      "url": "https://www.khan.co.kr/article/202612061453001",
-      "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyaF9oM0poQmVMYlJ6Sk5GV0lYMXRBdW1rMFRMYjVwTHVsNWNRWDNld0taelBFRFpUWEUyVjB0cXZ3NmRybmRDS1VnQ2pfNVlwUGk4T2doYlhNZ9IBX0FVX3lxTFBVS0F1S253d19vYXg2UW5jeWgtOE1XbGQwaUtZSGJwN09kUDBhLW5KMzIyQXJJUG92TTgyMDVYb1JSX192LUp0cEFyNGE1RmpfaXB5Z2dMQzNpRllYck5B?oc=5"
+      "title": "2027 채용시장 전망",
+      "org": "인지어스",
+      "desc": "현장 리더 63.2%가 AI·자동화를 일자리 재편의 최대 변수로 꼽음",
+      "url": "https://www.hankyung.com/article/202612101078O",
+      "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YeG9LTEdYRUlDdUdsdFhUNThpZ280VkZETk5SZUR5cFl6S2x6SlE3c3k5MEVZeFRXMTBnX3ZuV3AxcHNEQUNULThzTHAxbnl3aVFWdW9NRDgxQQ?oc=5"
     },
     {
-      "title": "이주노동자 고용 중소기업 실태 조사",
-      "org": "매일노동뉴스",
-      "desc": "이주노동자 고용 중소기업 10곳 중 9곳이 내년 도입 규모 유지·확대 응답",
-      "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238095",
-      "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sQzhaMTNCNFZ0NjdsNDhJSmZpVjMwTEc1Q3F0VmpmOEhSakNpMVJPelVGM0I5SEVPbFZVZXlnZkpIRmJyWkFCOVQzaV9RLWVIUkxud3lVQXM5aklfVmtBcmNGbWl5cm9Paklla1MyQjI?oc=5"
+      "title": "2026년 엔지니어링업체 임금실태조사",
+      "org": "국토교통부",
+      "desc": "엔지니어링업체 전체 평균임금 31만 7,823원으로 공표",
+      "url": "http://www.pmnews.co.kr/125018",
+      "gnews": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5CQmpydGxudnJpVlNYemxBZmhNX2hMU2VFSU1rMmFkczIzUW03ZFFnWXRhVFA5cEk4VmdfeGhVWTFkWDRn?oc=5"
     },
     {
-      "title": "미국 가족 돌봄 직장인 퇴직 실태",
-      "org": "이투데이",
-      "desc": "미국 가족 돌봄 직장인 15%가 퇴직, 노후 준비는 뒷전으로 밀려",
-      "url": "https://bravo.etoday.co.kr/view/atc_view/20642",
-      "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fWEpOYkNkQUlBZVRBbEtTbGM5UWZ6Y1hDRFdVLU9TMHl6czVPS3RfckVidXBJQTRYVXI3dHo0VGpiYXRBZHZnS1RGeHhzMnl4NmNjRkk2cjJRZw?oc=5"
+      "title": "직장인 1년 내 구조조정 대상 인식 조사",
+      "org": "언론사명: 뉴시스",
+      "desc": "직장인 3명 중 1명이 1년 내 자신도 구조조정 대상이 될 수 있다고 답함",
+      "url": "https://www.newsis.com/view/NISX20261211_0003905472",
+      "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqNzVQRW40akxOWkE2OUh1cTh0akFOa2Uyb1FqYUxqVTNmcDJOS1VmLUs2VEJJcGp0VDBWS1ZUM2hMYlVVbk41eDlxOFdHMHE0OXlfQmpaYkxydm1wWUZIQ3FBM1BMdEpPcmZWejdsWE5PdTludF9xQdIBeEFVX3lxTFBqNzVQRW40akxOWkE2OUh1cTh0akFOa2Uyb1FqYUxqVTNmcDJOS1VmLUs2VEJJcGp0VDBWS1ZUM2hMYlVVbk41eDlxOFdHMHE0OXlfQmpaYkxydm1wWUZIQ3FBM1BMdEpPcmZWejdsWE5PdTludF9xQQ?oc=5"
     }
   ],
   "_guide": "매월 고용동향 발표 후 수정 → main에 push. enabled=false면 섹션 숨김. trend: up|down|neutral",
-  "reports_week": "2026-12-07"
+  "reports_week": "2026-12-14"
 }
