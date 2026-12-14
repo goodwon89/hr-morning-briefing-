@@ -1,5 +1,209 @@
 [
  {
+  "date": "2026-12-15",
+  "sent_at": "06:30",
+  "news": [
+   {
+    "title": "2027년 선원 최저임금, 3.7% 인상",
+    "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334447",
+    "source": "한국해운신문",
+    "pub_date": "26.12.14",
+    "section": "hr",
+    "so_what": "2027년 선원 최저임금 인상, 해운 계열사 인건비 산정 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YeDRHaWxaRDFkc1M0NWJzTHRwbG42Rl9wc0I3V0Rwd055UVpCOUJXelpaNHQ1RzNaOU5SNDR1aVhDSUZTckoybVczcXhCdFgzazFZWWdmcFpqNkZReklCVnZtOHRPMlFJZ3laS3FfeFN3d00?oc=5"
+   },
+   {
+    "title": "최저임금·사회보험료율 동반 인상…근로자 보험료 부담↑",
+    "url": "https://www.fins.co.kr/news/articleView.html?idxno=110952",
+    "source": "보험매일",
+    "pub_date": "26.12.14",
+    "section": "hr",
+    "so_what": "최저임금·보험료 동반 인상, 사회보험 부담 추정 시 반영 필요",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aQkNDYlQxYW9ucjMzS1ZEOEZVLW8wR1RQZUQyVm15MUdfdkNkQ1BLT19tT1RwcDRxVW52UEkzRVA4ay00dDUyYS03T001Ty10NUotVXREMmZNVUU1dWNsZUk5bjd4TXQt?oc=5"
+   },
+   {
+    "title": "\"주주보호 미흡\"…금감원, 기업 조직개편 공시 21건에 '퇴짜'",
+    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449451",
+    "source": "연합인포맥스",
+    "pub_date": "26.12.14",
+    "section": "hr",
+    "so_what": "조직개편 공시 기준 강화, 지배구조 공시 준비 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1LVmZRWWJEVWVVUHZRTHQ1MnV1X1JURzF4MGpya3YzWXBnRU52NTRoNGZ4Zi1tLUFWRDhBaFhnbTZJTDFLMG9XeExPa0J4alhMa3BEZjNrODRhUG1FNFIzVDctc3J4bGxKQVFqYXRpT3J1UmNO?oc=5"
+   },
+   {
+    "title": "녹취 유출 당일, 대표 직무정지…GC녹십자 조직문화·내부관리 '시험대'",
+    "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=306782",
+    "source": "파이낸셜포스트",
+    "pub_date": "26.12.15",
+    "section": "hr",
+    "so_what": "대표 직무정지 사례, 내부통제·위기관리 점검 계기로 활용",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hZHdSV3FoVC1kTGhFT2Vydkp1VUxNZGR0ZnVMa2pqNW9mZ0F0dWh3SXRIZE9ld1h5b18wamtuS2hhWmJ3ei04SndOMi1YcVF1YWxESTJEMk9BNlFITFVBQmJSWUNLbnIwVEJhWjhzT3c3cXRK?oc=5"
+   },
+   {
+    "title": "OECD “AI 도입 기업, 감원보다 증원 3배 많아”… 다만 신입·저숙련 채용 문턱은 높아져",
+    "url": "https://www.enewko.com/archives/39185/",
+    "source": "이뉴스코리아",
+    "pub_date": "26.12.15",
+    "section": "hr",
+    "so_what": "AI 도입 기업 고용 효과 수치, 채용 계획 수립 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NUXYzdHdLYnJqQUFNVmxRZVpqZkRaZHZsMVU5OUxwZUY5MFJNZ0dqbEtuNHFMUWtLQk0zMGR0Q0EycUtjdFNaTEREQUttd3c?oc=5"
+   },
+   {
+    "title": "빅파마 구매부서 채용에 ‘생물보안법·中 소싱’ 첫 등장…공급망 관리 강화",
+    "url": "https://www.thebionews.net/news/articleView.html?idxno=31378",
+    "source": "더바이오",
+    "pub_date": "26.12.14",
+    "section": "hr",
+    "so_what": "구매 인력 역량 요건 변화, 공급망 채용 기준 재설계 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCOHJRMnhyM0xLaHlMaF9wbGM4YXpwMVNMbFlwdEFRb3ZocWlZMDN5S05hMXFUcW1kYzE0ZjdfYW5CelY0SndQblFnNC1laHVSeGtFX3dBQUtPSlNaSXJZSklEOHRreG4yY0Jnb9IBcEFVX3lxTE9QMUZPQWs4ek1qcHJzUHVwQUQxWkhjRlRJWDNsenhTTXJtYTYxUjA1blpKbmNjZ0dtZ3BaeFctbkk2TkxPZTdpaG9NTVNCOS1fcnJjN1JtR1ZqWTkyV0xOdElXR1ZKZU4tdTFUaU01eU4?oc=5"
+   },
+   {
+    "title": "오라클, AI 인프라 매출 146% 급증…현금 유출도 4.5배로",
+    "url": "https://www.hankyung.com/article/202612159701i",
+    "source": "한국경제",
+    "pub_date": "26.12.15",
+    "section": "ai_tech",
+    "so_what": "AI 인프라 투자 대비 현금 유출 급증, 대규모 AI 투자 재무 부담 점검",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpNGtPTEZIRHI1WElfRTJDRDRzcmNxYVR4MU01VmxvTVg4cGhsSGhRdlQ1Sm9wVnd3TmhDNDcycnhURkJ6N0ZVT0Yyc0pqRHhPc0tFNzVZcG5Sdw?oc=5"
+   },
+   {
+    "title": "MBC, 구글 제미나이 엔터프라이즈 도입…전사 에이전틱 AI 업무 환경 구축",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43221",
+    "source": "인공지능신문",
+    "pub_date": "26.12.14",
+    "section": "ai_tech",
+    "so_what": "대기업 전사 에이전틱 AI 도입 사례, 업무 자동화 전략 벤치마크",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WZU5KUnpHQ2UxeFN0ejJjZVRFNkprTlRpb1dFczVLRS02cDF0TUQzU25ONzdCYzlFazFpRDFSZUpMaEVmbm1ITlkwQjc0YkhjMDFCZTFuVno5Tjl0bEwzQlotSElMME0?oc=5"
+   },
+   {
+    "title": "원상호 NIPA 본부장 \"클라우드, AI 서비스 구현하는 핵심 플랫폼으로 진화\"",
+    "url": "https://zdnet.co.kr/view/?no=20261214133317",
+    "source": "지디넷코리아",
+    "pub_date": "26.12.14",
+    "section": "ai_tech",
+    "so_what": "클라우드 AI 플랫폼 전환 흐름, IT 계열사 인프라 로드맵 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kbHVkNnlyOHdRZWNUQ0otemFtVTdNWW1aR0dGMEFpT1dPV2phbUFlbnhEb2FXSlN1TU81S1hQb2tJUG5sOHJ4em1TTGg4T21NLU5hTXJ3?oc=5"
+   },
+   {
+    "title": "삼성전자 DX, 공조·로봇·메드텍에 승부수…B2B 영토 공격적 확장",
+    "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=770455",
+    "source": "소비자가 만드는 신문",
+    "pub_date": "26.12.15",
+    "section": "ai_tech",
+    "so_what": "삼성 B2B 확장 동향, 로봇·의료기기 사업 진출 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoc0M2enhnNjc3SG51cFUxRG9DczR2eTByZlVwRVFEOGJhVlU0WWlYaFNUTmpVNjV4R21QNEdTdEZ0aGlFVjNHSEx0Mmd1TGdWSlg1WktOT210ZmZKVEFaNmQxb3UxNlNtbXpfcXROUmFlcmM?oc=5"
+   },
+   {
+    "title": "반도체 수출 265% 폭증했는데…삼성전자 내년 실적 놓고 증권가 ‘엇갈린 전망’",
+    "url": "https://www.daily25news.com/news/articleView.html?idxno=10225",
+    "source": "데일리25",
+    "pub_date": "26.12.15",
+    "section": "macro_industry",
+    "so_what": "반도체 수출 급증과 실적 전망 엇갈림, 금융 계열사 투자 판단 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mLWV6Umh5QWNtUDFwOGdQUUJHbDRERndjSm4ycXlFVWpra1Y4bl9iVlhSdDFOV1V4dnE0NjBiYzlUWHBCNzdITE42SHJpMU9jcWx5TG5YXzhCd0J6cjVDQmFyNW83UF94NzJNbWhB?oc=5"
+   },
+   {
+    "title": "\"내년 성장률 높은데 금리 내리겠나… 환율은 박스권서 변동성 클 것\"",
+    "url": "https://www.chosun.com/economy/money/2026/12/15/ZFUFKK5VGVGS7HT23J5LDXUW24/",
+    "source": "조선일보",
+    "pub_date": "26.12.15",
+    "section": "macro_industry",
+    "so_what": "내년 성장률·금리·환율 전망, 자금 조달 계획 수립 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaU5CWkhOMWJuVTZ0RG9hSi1uRkZfNlpoVWNvSDlRZnZ6UkJuaEhzb0VzUDBMQU1Da0U4elRRdE1Pb2NILV9DMG1oYVhRemVHWkxkUXJwTS1uc3BxZ3ltZlNqZkpLWWNVeDg1aEhhRGs4TmZZUXRHOExqLU9sOFhTQg?oc=5"
+   },
+   {
+    "title": "① 목포 장좌도 멈춰 선 개발과 거액 대출… 제2금융권 여신관리 논란",
+    "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086850",
+    "source": "뉴스클레임",
+    "pub_date": "26.12.14",
+    "section": "macro_industry",
+    "so_what": "제2금융권 여신관리 논란, 저축은행 여신심사 점검 계기",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RMEhTdzZIbHFfcTUxZVlwUWQ3cm10MDVtWi1mUGMxdlgzWS14N2EwUGcxZjk5VkNDSE1xeUl2VTVUcWlCbE1WbkwtR3o5N1JucXQ3Zmo5ZjVPTHVMMVhDZlNHb3Bkd2tmcVdmck03QlfSAXRBVV95cUxOanM4YnBpeE5sZmlUNWFUOGo4M0NfeFV0MTNUYmhNOXhlaVdNaHdfQk95QzczWmNOMHJ6UXJWWUJ6WmZadklIb2V4OC1udU92cXR5RG1oNll3SVU5WVQ1dm5nMGJGcTBsTFFZM1o0ZWN4ZkdHMg?oc=5"
+   },
+   {
+    "title": "BNK증권, PF 전문가 김기형 영입···부동산금융 재건 성공할까",
+    "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=724267",
+    "source": "뉴스프리존",
+    "pub_date": "26.12.14",
+    "section": "macro_industry",
+    "so_what": "증권사 PF 전문가 영입, 부동산금융 인력 전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE83TlRlVjgySzV3RVJQRmh2aG1DMkluMENpRWtvMXZoZS10eWRaS19rX1BOaGo0S3RzbFI0MTZkMS0wZGFiUl9xWUZQQlRaWjZBVW5rckJTNHZXTHJQd2NybFhQNTNrVW1Rd2U3RUNTMkkyVHPSAXdBVV95cUxQMUt1VDVwanpNZWxhX3g0ZDYwTzdKX0RnWkhfQjJEVmQ4OGNpckM0b21ibTU5VDJnSG1JUWNlMlhtUW9SeG5tb3huQjBGSE1yUFJ2ekFlTmtKcGFlWjVjeWJhVmMzejhSTU0xQm1QQ3Nlc01fR1NiZw?oc=5"
+   },
+   {
+    "title": "35% 웃돈 줘도 “더 달라”…공개매수 콧대 높아진 일반주주",
+    "url": "https://signal.sedaily.com/article/20126417?ref=sedailyEng",
+    "source": "서울경제",
+    "pub_date": "26.12.14",
+    "section": "invest_ma",
+    "so_what": "공개매수 프리미엄 상승, 상장사 지분 인수 가격 산정 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlMUEyMmlLVDBHUFNQTk1nZ196cGk2eHV6U3VjWTRVcWVaYWJmYXkySnBMMEpZQ1lzWFdtU1NxUVhVWVBVUlpiS2RQa2o4dEllZnh5d2hVUkp3T1phRUdFQjc4WkE2UlhEc1E?oc=5"
+   },
+   {
+    "title": "M&A 시장이 바뀌었다...'경영권 웃돈' 개미도 받는 시대",
+    "url": "https://tv.edaily.co.kr/News/NewsRead?NewsId=04014726645678520&Kind=257",
+    "source": "이데일리TV",
+    "pub_date": "26.12.14",
+    "section": "invest_ma",
+    "so_what": "경영권 프리미엄 변화, M&A 밸류에이션 기준 재검토 필요",
+    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pZzJrRXNRXzluU2ZfN2wwd2R3SFl4bFlmSFhJbkdtdkpSZTY0TFlNMEhJZlVjcmJ6WWZraHhzXzhtdWtLbTFXNXdsbUdTS3VVSDVGbENJaG9QZWROUjR5bXg4OXVOREZ0RWlOWElid3lxZER1WnZCY0E1OA?oc=5"
+   },
+   {
+    "title": "글로벌 큰손, K딥테크에 뭉칫돈",
+    "url": "https://es.tradingview.com/news/hankyung:7ce77db0365a7:0/",
+    "source": "TradingView",
+    "pub_date": "26.12.14",
+    "section": "invest_ma",
+    "so_what": "K딥테크 해외 자본 유입, 바이오·IT 투자 유치 전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56UnlWU1ZCNVRza3piNTlFRHR6eUxMQXZndU5LTnVjejF5Qk83eTFDdzBiVE40Vjk0UWhNYXduaXcyUEpLa2FmUEU5REljcFF4UkpRNTBrcXcwRXp0bjI5cERCWVFaR25M?oc=5"
+   },
+   {
+    "title": "버거킹 418억 상품마진 뒤 점주 줄소송…M&A 뇌관 되나",
+    "url": "https://www.dhilbo.co.kr/news/articleView.html?idxno=2721",
+    "source": "동행일보",
+    "pub_date": "26.12.14",
+    "section": "invest_ma",
+    "so_what": "가맹 M&A 분쟁 리스크, 인수 후 점주 관계 실사 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tSDgwQ2xUb0R1ckgxTGZ2OXJpNkQ3Z0ZjVkliX2RPSElYcnlna3pTaWFXdWVvNm5FVERXRkswZVVpenMzbUM0NFZlRzRuQUZYekdGdVdfMmhleFVOMGdhZHlXV3gwakNY?oc=5"
+   },
+   {
+    "title": "적자보다 R&D 보는 美·홍콩⋯K-바이오 기술특례, 판 다시 짜라",
+    "url": "https://www.viva100.com/article/20261214500582",
+    "source": "브릿지경제",
+    "pub_date": "26.12.15",
+    "section": "innovation",
+    "so_what": "바이오 기술특례 제도 개편 논의, 바이오 계열사 상장 전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ncmJ3YW4yWnZYNE80YkFldkZfZVFCSDEwa0Y2eVU1RE94VTVUWE96QVpjb1VIMlFsQ0JhZWRzbGN3TGl4a1VqT2xUOG5jb25EQkxsNmNrOUgxQQ?oc=5"
+   },
+   {
+    "title": "바이오시밀러 허가만 받으면 '상호교환 가능'…美 상원 규제완화법 만장일치 통과",
+    "url": "https://www.medigatenews.com/news/4211235799",
+    "source": "MEDI:GATE NEWS",
+    "pub_date": "26.12.14",
+    "section": "innovation",
+    "so_what": "미국 바이오시밀러 규제 완화, 해외 허가 전략 검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TRUdzUVBfeVkyRXlqYU5mWFRCQ3o5bVhRSTUtZ2ZidXh5alhrQjFHQ1Azck9XUS1Eck4yTXY5SXk4NjJSWlQtU2xPTUJSNGxMTEZDSENrdw?oc=5"
+   },
+   {
+    "title": "동의 없이 AI 신약 개발에 내 의료정보 활용?… '거부권' 빠진 바이오데이터법 논란",
+    "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003284",
+    "source": "IT조선",
+    "pub_date": "26.12.14",
+    "section": "innovation",
+    "so_what": "AI 신약개발 의료데이터 동의 논란, 데이터 거버넌스 점검 필요",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQcHFSQnRHOWJWUEhYbkpudVM2aUQ4ejUya0pib1pZYVFMX2NvTS1BQ3BweDhKTV9RYnVtUzlBVS1FdFRyYTlOZGh1bEx6cW1TZmJsTURhc2ZYdFRyalFrbEJTTl9wYnV0SmZZcmhyTDZqU3d30gF0QVVfeXFMUFBwcVJCdEc5YlZQSFhuSm51UzZpRDh6NTJrSmJvWllhUUxfY29NLUFDcHB4OEpNX1FidW1TOUFVLUV0VHJhOU5kaHVsTHpxbVNmYmxNRGFzZlh0VHJqUWtsQlNOX3BidXRKZllyaHJMNmpTd3c?oc=5"
+   },
+   {
+    "title": "삼성증권, 해외 진출 30년의 초라한 성적표···순익 비중 '0.5%'",
+    "url": "https://www.newsway.co.kr/news/view?ud=2026121411123523744",
+    "source": "뉴스웨이",
+    "pub_date": "26.12.14",
+    "section": "innovation",
+    "so_what": "증권사 해외 진출 성과 저조, 해외 사업 확장 시 타산 점검",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzSFl1ZHFGc0FMcHI4SXlhejd1REU2TGdhY0lwejZIX2VPbkFxaF9RX3pKM1JyVXlhc0JtTEdaVGlzSjY3SFJfV0FyYWVsXzcwYzB1cEVZOTgzUEhBNHZlTUdpcE1qN1VRblE?oc=5"
+   }
+  ]
+ },
+ {
   "date": "2026-12-14",
   "sent_at": "06:30",
   "news": [
