@@ -1,5 +1,209 @@
 [
  {
+  "date": "2026-12-16",
+  "sent_at": "00:08",
+  "news": [
+   {
+    "title": "주한외국기업, 올해 임금 평균 3.9% 인상…내년은 3.6% 전망",
+    "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1454269",
+    "source": "연합뉴스 한민족센터",
+    "pub_date": "26.12.15",
+    "section": "hr",
+    "so_what": "주한외국기업 임금 인상률 참고해 내년 임금 인상 폭 가늠 시 활용",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pdGpWRnpYZVpsc3hvRHFtZDhuYVpkLUVmWXdFTVBxRmJOeGtrb2h4Vk9xR2QyYzZETnpLVE5aekxoWWFmZjZJUUY2NzRpVU9rZW92eUJJb3FXdnlneGs5MXVEQWRMckhjb1ZMOVlLVkx3cElC?oc=5"
+   },
+   {
+    "title": "팩트체크 ❙ 2027년 최저임금 1만700원, 구직급여도 오른다",
+    "url": "https://www.newsnnet.com/news/articleView.html?idxno=31361",
+    "source": "뉴스앤넷",
+    "pub_date": "26.12.15",
+    "section": "hr",
+    "so_what": "2027년 최저임금·구직급여 인상 반영해 급여 체계 점검 필요",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXUURJeXFNdGZsUEVrWHNjeVVMOThsemlGUVBtVXBYa1JZQnVhS2tTS20zSTdjcWdhNWYzUC1Ddm1ONXlWMHR5RGd5UVpMdzZpRXNWNVRsTWtrQ0FyVDJQUVJhQldwUElZWVE?oc=5"
+   },
+   {
+    "title": "코웨이, 서비스매니저 기본급 인상·현장 업무 지원…임단협 최종 타결",
+    "url": "https://www.100ssd.co.kr/news/articleView.html?idxno=215384",
+    "source": "백세시대",
+    "pub_date": "26.12.15",
+    "section": "hr",
+    "so_what": "서비스 현장 직군 기본급 인상 사례, 현장직 처우 개선 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxUUd4M1MtSWdWdXBoRlJYWU4zdEJjREViY24zcTBtSnVwbHRUWDlsZjUtOVBYaHdKZ002M29Za1poSVBKenI0UlpHdHVZaU1VaGdrbE1uUUEyM1htYVJtNzJZZXhYVnBuLUNv?oc=5"
+   },
+   {
+    "title": "야간 전화 면접부터 급여 데이터 검증까지…DHL의 인사 AI 실험",
+    "url": "https://www.cio.com/article/4260144/%EC%95%BC%EA%B0%84-%EC%A0%84%ED%99%94-%EB%A9%B4%EC%A0%91%EB%B6%80%ED%84%B0-%EA%B8%89%EC%97%AC-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EA%B2%80%EC%A6%9D%EA%B9%8C%EC%A7%80-dhl%EC%9D%98-%EC%9D%B8%EC%82%AC-ai.html",
+    "source": "www.cio.com",
+    "pub_date": "26.12.14",
+    "section": "hr",
+    "so_what": "AI 채용·급여 검증 도입 사례, 인사 자동화 검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNUWhTUlliRHdlUkhXWDJJX05WeE1hazl6Zi1nUmVPZXdGRzRlbGF3UFgtX2ZPQ2tURDNXVU9OMm1WSzFneFFYSkN5MWRXZU50WWp3V2stSmtCenVrazFRNW1OQWNpbm5BLWZDWUFWekUwSTZ0TkNwSmhjN19OeG9WVTZDWi1lNFQyV1AtWnBVZHlxWFpLRE9QZWtlU3NOT2V1RGxqRjhyRFF3MDY0MG8weG9YZlpqaUNpX0tRdDNfZnl0dTJxMFNsMnpOWkhEOGZ5NUNza1NIb25NTy1NeWpDQlFkbnpYdU52LTh3U0JQYlRJLUx3VGlvbEdYc3B1VjJZWm4xWXlGNDFKUVhKTmp2T1BBejlrNUNJYnJBejVPdFJaMUQzTkJWOHFJekZ5c2hPV21ib1JWZWxLMXludnRacXBwNUE0NzFRRmZvcjJxOVRTMTFN?oc=5"
+   },
+   {
+    "title": "SK하이닉스, 2027년 조직개편 및 임원인사 단행",
+    "url": "https://www.2000news.com/news/articleView.html?idxno=34880",
+    "source": "이천설봉신문",
+    "pub_date": "26.12.15",
+    "section": "hr",
+    "so_what": "대기업 연말 조직개편·임원인사 흐름, 그룹 인사 일정 비교 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xUjlYWEMwRnVBWlZOTzdwaTF5cmJrX2NUcktPWlFwcHd0NmxKYzRfMzVrTzhLQzFaMHAxaWw3Q0duZEFpMzVybE5rbkxtSTVyRjNyR05sTjFReTZUdllNRmNzQU9LV0VwQ2c?oc=5"
+   },
+   {
+    "title": "\"사모대출 받은 기업, 돈줄 마른다…'구조조정 금융' 찾는 곳 늘 것\"",
+    "url": "https://www.hankyung.com/article/2026121478621",
+    "source": "한국경제",
+    "pub_date": "26.12.14",
+    "section": "hr",
+    "so_what": "사모대출 기업 구조조정 수요 증가, 계열 금융사 여신 전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KNXZlb1dfSl9yaFhsUExkREVBWlZ2a19iR0I1SGpaNXdfSGF4WHZIeXg0TWpneDJScE14c2pKYjhpMmFsUlJGVXZKaGRneC1wWkIwZHI2SDhCdw?oc=5"
+   },
+   {
+    "title": "클라우드플레어, 11.5조 AI 컴퓨팅 계약...인터넷 인프라 기업까지 공급 확대",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218477",
+    "source": "AI타임스",
+    "pub_date": "26.12.15",
+    "section": "ai_tech",
+    "so_what": "AI 컴퓨팅 대형 계약 확대, 클라우드 인프라 수요 흐름 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EUDhMWlZjS0FlU1FSZzZ1RzdFUEcyUFpITlBsa0J3Y1NWeExaNk9RTzZMZTZMRDEyQTJsQkk0UDJwczVMd19PUWZpcXJSeEFfdENnY1ctNHJmZW9ib3VlS3UwQ0Vzby1DYVE?oc=5"
+   },
+   {
+    "title": "AI 인프라 수요 폭발에 오라클 클라우드 인프라 매출 146% 급증…구글·메타 등과 420억달러 신규 계약",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43228",
+    "source": "인공지능신문",
+    "pub_date": "26.12.15",
+    "section": "ai_tech",
+    "so_what": "AI 인프라 수요로 클라우드 매출 급증, IT 계열사 투자 판단 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lS2s0N3J1TTllZWpkcTdsZUxidjN2aXhPUVdzWlFjOS05WGNmQmYxZVB3eFA5NDAxRGFva2tQTVRRUWFnRVBQTU1fU1h3ZGQxeHVZUEs3NnkwWF8wUU9Rd0xJOHdObDQ?oc=5"
+   },
+   {
+    "title": "\"공장 자체가 거대한 로봇\"…韓, 피지컬 AI로 제조 강국 도약",
+    "url": "https://news.mtn.co.kr/article/2026121515594916362",
+    "source": "MTN 머니투데이방송",
+    "pub_date": "26.12.15",
+    "section": "ai_tech",
+    "so_what": "피지컬 AI 제조 전환 흐름, 네트워크/IT 사업 기회 검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xeE1wbnA3OTcyMGhKTHB1MHZzWUN0LXBuTG9KbW1Zd0xraWZSWk5kVVRmSTd5eTNpLWl1YWh0N3NHbVRVNjZlbWc5U0p4WVJueXctYUVTdDJ2UmlDZHcw?oc=5"
+   },
+   {
+    "title": "클라우드 보안 경각심 확산…이노테나 “데이터 중심 보안'으로 인프라 침해 대응”",
+    "url": "https://www.etnews.com/20261215000040",
+    "source": "전자신문",
+    "pub_date": "26.12.15",
+    "section": "ai_tech",
+    "so_what": "클라우드 보안 위협 확산, 그룹 IT 인프라 보안 점검 필요",
+    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9jWXpiVnpUWnFCUG1wdlFOQnlhSTJ0NVF6TlpHX25qZ3lFUnN6T181aHotNWYweWtvMUtQVF8yQ1U4LWRfOHBjZlc3OEJZUQ?oc=5"
+   },
+   {
+    "title": "11월 ICT 수출·무역수지, 동반 역대 '최대 실적'!",
+    "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148977997",
+    "source": "대한민국 정책브리핑",
+    "pub_date": "26.12.15",
+    "section": "macro_industry",
+    "so_what": "11월 ICT 수출 역대 최대, 네트워크/IT 계열사 업황 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiYjVhMW11RjRFUFJveU1WNkRLQ055Z2NhR2h2RUF4RjFROE1ZbjZUSENUdG9lZFVSdXJBSTcyclNScFVFeW0tWHRvRXU1ZU1CZjg0T3RuM3pwRF9CTjhBSzlnZ2hoazZQa1Y3bDhR?oc=5"
+   },
+   {
+    "title": "\"미국 관세·EU 역내산 우대…내년 보호무역주의 확대 대비해야\"",
+    "url": "https://stock.mk.co.kr/news/view/1217591",
+    "source": "매일경제 마켓",
+    "pub_date": "26.12.15",
+    "section": "macro_industry",
+    "so_what": "보호무역 확대 대비 필요, 그룹 해외 투자·거래 리스크 점검 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PcHdoRTBHM0tsc1ZISV9kSzJiOWRUdV9oT1FDLVNJN28tNjVyS1Yxc0puaVVmNHZqNFRKSDRZLWQ3Rm1GV1YzbjQxTkdKd2tmWmc?oc=5"
+   },
+   {
+    "title": "금리는 오르고 집값은 내리고···주택사업경기 전망 악화",
+    "url": "https://www.koscaj.com/news/articleView.html?idxno=328001",
+    "source": "대한전문건설신문",
+    "pub_date": "26.12.15",
+    "section": "macro_industry",
+    "so_what": "금리 상승·집값 하락, 부동산 관련 여신·투자 리스크 점검 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81N3RGMEtCaFlsTXJtTzhROWJObERHSDVNYXlFUGNCUWIwY1hySDJ6eUctSUM2dUoyNnJFVHQyVXdJTkJwcmk0VjBfTmJTNkFoWlZ6Z2hITVVaNTV1Nk5sRmVFWjU5SUgx0gFsQVVfeXFMT255dUotS2k3dWtjamtxQk5fSVFrcUdNVXlnSUlZVVBOREpCUXFBTFJKSDBsRG10WmtQTF9FVG1KNnNFUkYwQTZlVFdMeTZZWjQycmhHMVdjbmF3eFpySFpvY245dzZTRVRpZHBw?oc=5"
+   },
+   {
+    "title": "독일 국채 수익률, 안전자산 매수세ㆍECB 금리 전망에 4개월 만의 최저치",
+    "url": "https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47Q0G8:0/",
+    "source": "TradingView",
+    "pub_date": "26.12.15",
+    "section": "macro_industry",
+    "so_what": "독일 국채 금리 하락, 해외 채권 운용 전략 점검 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMid0FVX3lxTE84NE5FZHhJTFk4WGM2MkE4M2JQeDNMTm5KS1BLcW9kTU01MmpEemVKcmRuX0NoUW5qYlNvNzJCc1lKcWE0VDViOG9IWVVacU5wQ1VtcW04U2NGZGV5OVNhNkhsSm9vTUNfZXA2YTJBUUt0aG5RVFh3?oc=5"
+   },
+   {
+    "title": "엔키화이트햇, 상장 후 이틀 연속 고공행진…공모가 4배 돌파",
+    "url": "https://www.mt.co.kr/stock/2026/12/14/2026121409291183634",
+    "source": "머니투데이",
+    "pub_date": "26.12.15",
+    "section": "invest_ma",
+    "so_what": "바이오·보안 공모 흥행 확인, 상장 투자 검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZdS1tamxJcEltbDl2a0hyS1M0NnJ6WnU0RFREZmRvTkxwVmpFa2lDZzJnYjhNenRCd0k3NGtPYVA0Z3h5alJBNlozSnE2SFVYdWlSRHNhRy1qbkNMcGZWYzFOTl82OFFF0gFuQVVfeXFMT1BwUVNacDN0SktCMFB4Z3R4T3o1Y2R2bmFYZ0hxUW92WlR4aVFUcDI2NERrRS1fek82Tzd4c0dLZ19YbDl0TEdORUZGX0xnSjFuLS1wNUlVM1J2cnBjbGlhd0RMc0g4VkZEMjVpT0E?oc=5"
+   },
+   {
+    "title": "올릭스, 450억 투자유치…로레알 벤처펀드 참여",
+    "url": "https://news.mtn.co.kr/article/2026121517322345585",
+    "source": "MTN 머니투데이방송",
+    "pub_date": "26.12.15",
+    "section": "invest_ma",
+    "so_what": "바이오 기업 450억 유치, 바이오 계열사 투자 유치 사례 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51N19qTGlfUEp2VjRscXpqcE1xYkxjNm9oV2xXQ1RGWkVJVHE4eG1sYV9wTXcxNkltNmF2WTRNYWE3U3NtOFBna0toOExWRWdrOUVzcDh6YUJDbDRGSGI4?oc=5"
+   },
+   {
+    "title": "다올 논란 후폭풍…규제 불확실성에 내년 M&A도 안갯속",
+    "url": "https://www.investchosun.com/site/data/html_dir/2026/12/14/2026121480175.html",
+    "source": "인베스트조선",
+    "pub_date": "26.12.15",
+    "section": "invest_ma",
+    "so_what": "규제 불확실성에 내년 M&A 전망 악화, 딜 일정 조정 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdWdJOS1id3NNX3c1cHR4QjFSbWdzR0J5Tmljemt4WHh5VHhBc3p4ZklNVUJJZE8xRU1HOGdDZnZVUHJ3TVpNaFN6WWNrMlRJM2xFaFVETS1ldG16QnV1cWJ5ZXpzNHJscmpnaDN4RDVHT1FoanhzSWRDQm1Rc05BajUwOA?oc=5"
+   },
+   {
+    "title": "PEF 끌어들인 NICE의 셈법 I 아이티엠반도체①",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=681456",
+    "source": "블로터",
+    "pub_date": "26.12.15",
+    "section": "invest_ma",
+    "so_what": "PEF 투자 참여 구조 사례, 사모펀드 연계 거래 검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wM2FyREdlMzVQUG8tN043NEIxTGtmam81cmdRa3ZpS1FOZGFxb0VsTnhlWERXbVEya1poR2doc0lHdXh5N19hMk9zQmxyNzJ0QW1fbFVpREJFWUhRNW5aZ3Bla3dGV21l0gFsQVVfeXFMT1hLaklnM2JXdHpmWEoyUXdvaUo4OG1lNFFqWkxSZWNzenpCd3BnMVgzaWlmc0xIYV83cjIxQ1diS3laZ25PSXVIbTNFTW5kU3RRcmRaN0tKOUJBMFBDa3gzTGZDT2U2VTR4ZnNW?oc=5"
+   },
+   {
+    "title": "약가개편 이후 판바뀌는 제약바이오…'혁신·연대'로 새판 짠다",
+    "url": "https://www.mk.co.kr/news/it/12234737",
+    "source": "매일경제",
+    "pub_date": "26.12.15",
+    "section": "innovation",
+    "so_what": "약가개편 후 제약바이오 재편, 바이오 계열사 전략 점검 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9XYWtYNlZjZnhYNTY2ei1jZmwwMGpXNUMzdlhzbDdEYTlQenJIMnY2RlUxZFpQZ0VOeTlISDZLOFBtTjdHN3U3ZW9qWHVxdw?oc=5"
+   },
+   {
+    "title": "美 세포·유전자치료제 품질 지침 15년 만에 개편…K바이오 영향은",
+    "url": "https://news.mtn.co.kr/article/2026121509304435544",
+    "source": "MTN 머니투데이방송",
+    "pub_date": "26.12.15",
+    "section": "innovation",
+    "so_what": "미국 세포·유전자치료제 품질 지침 개편, 바이오 규제 대응 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44RF83OURwNjc4cFRBbGdFdWt4eFJwczliamNZTldMZ0xLYUZubnVVS2s1SWZuV1M1ZkNtNGF6WEphYmdhc253WDVqNTVBZ3dhYXNFQ0xvQ1pxXzdaSVhN?oc=5"
+   },
+   {
+    "title": "에릭슨, '6G 테스트 플랫폼'서 센티미터파 이동성 검증…상용화 청신호",
+    "url": "https://www.theguru.co.kr/news/article.html?no=111066",
+    "source": "더구루",
+    "pub_date": "26.12.15",
+    "section": "innovation",
+    "so_what": "6G 테스트 검증 진전, 네트워크 계열사 중장기 기술 검토 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PeC1CYkNhQUdlZk0xMEdmbWJEdnd6LWgweDZRSTQ4dlY5Njd2cklzZ1ljbE5ENmpCYnhiRk5RUnJmRURHQUVrWUgxV3otcEJrcmF1OWgtUFdzOFN5c1VXSEdGYw?oc=5"
+   },
+   {
+    "title": "코그니전트, 네덜란드 대출 플랫폼 인수해 AI 모기지 서비스 출시",
+    "url": "https://www.tokenpost.kr/amp/news/ai/455633",
+    "source": "토큰포스트",
+    "pub_date": "26.12.15",
+    "section": "innovation",
+    "so_what": "금융 기관의 AI 모기지 도입 사례, 금융 계열사 디지털 전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YbXJpY1VhT3RBdVQzUFFCVXRSZTBMZmdIWndFQTM5d2w0MkpjSTQ3bG5pYkQ5dmRvYnpPaEtCSkx2Y3pkTWktajZqWHQxcmZmZDdQaVZR0gFWQVVfeXFMT1htcmljVWFPdEF1VDNQUUJVdFJlMExmZ0had0VBMzl3bDQySmNJNDdsbmliRDl2ZG9iek9oS0JKTHZjemRNaS1qNmpYdDFyZmZkN1BpVlE?oc=5"
+   }
+  ]
+ },
+ {
   "date": "2026-12-15",
   "sent_at": "06:30",
   "news": [
