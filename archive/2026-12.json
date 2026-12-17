@@ -1,5 +1,208 @@
 [
  {
+  "date": "2026-12-18",
+  "sent_at": "06:31",
+  "news": [
+   {
+    "title": "공무원 보수 3.9% 인상·16년만에 최대폭…9급 초임 월 300만",
+    "url": "https://stock.mk.co.kr/news/view/1151442",
+    "source": "매일경제 마켓",
+    "pub_date": "26.12.18",
+    "section": "hr",
+    "so_what": "공무원 보수 인상률 참고, 임금 인상 기준선 설정 시 활용",
+    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16dlg1TFdJTWRLbW9WN3BxUi1RNVpMU3A5bVliYS1GMTYwNVZEc3VXbVFNSGNtZHRKY2RPU2N0RHlkVlc3VnB0VWZrZGJWd2FBeGc?oc=5"
+   },
+   {
+    "title": "AI 활용도 인사고과에 반영하던 메타...내년부터 직원별 '토큰 예산제'",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218568",
+    "source": "AI타임스",
+    "pub_date": "26.12.17",
+    "section": "hr",
+    "so_what": "AI 사용량 기반 예산제 도입 사례, 그룹 AI 활용 평가 설계 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80RURJcHE0anhvQXh4S09lVi1ZbmE5RUFwdGRyYm5zeTNNVjl2a1l1ODBsQkpadHdBdW0wUTlKMUtqLW8xWEZSX2ZsaUFldnQtUF8yc0pFSVV6eVFBSXBNYm9IaXF5RjEtdnc?oc=5"
+   },
+   {
+    "title": "“三電 반도체 성과급 단협 대상 아냐”",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LbXhkbmpxWmpFTl9Pb0MxR1dPQlA3MW5zYzVHVFEtNkpGbHdYb0tnRG9Pdi00ZkJRT082NTgxdWlDTkFUWF9RX2swYk1rdk9TS1c4QmdISUxzQVh2UWJZM1FGQThQVi1PQTNkbnVn0gFyQVVfeXFMT0M0SEFLVWhiTlJ3Mzh6WXdHYzZRVmNxb0wtVmxkOFR3RWJxQzM1bmlKbHphUGFlM0NBbXM2aEI0RDk1SXNqaTRSekptbEdCUGNZOGxXeGJPM3BDbG9JRzBONGFISjJfV0FBSVIxd0lpTGdR?oc=5",
+    "source": "법률신문",
+    "pub_date": "26.12.17",
+    "section": "hr",
+    "so_what": "반도체 성과급 단협 적용 쟁점, 계열사 성과급 제도 점검 시 참고"
+   },
+   {
+    "title": "AI발 '대규모 실직' 아니었다…노동시장 덮친 기업들 결단",
+    "url": "https://m.ytn.co.kr/news_view.amp.php?param=0545_202612171420011350",
+    "source": "YTN",
+    "pub_date": "26.12.17",
+    "section": "hr",
+    "so_what": "AI 대량 실직 우려와 실제 고용 흐름 비교, 인력계획 수립 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XTDk1bVNnNWtuVTBBdC1tcHBnVGdMMVhEZDd6WllYRTNPaUh4Q1ZfT1E4Ny1LcHZZc0I0X2hGWHJYYXhxbVV2ZU5kajJXU1B5SC1NQWtEUHZMZy05TzBqZW1YaWc1ZlZkWFBMNWVLLVItRUFMQ1E?oc=5"
+   },
+   {
+    "title": "현대차그룹, 총 232명 승진·선임 임원인사…현대오토에버 대표에 삼성SDS 출신 신계영 영입",
+    "url": "https://www.etnews.com/20261217000154",
+    "source": "전자신문",
+    "pub_date": "26.12.17",
+    "section": "hr",
+    "so_what": "대형 그룹 임원인사 방향과 외부 영입 흐름, 그룹 임원 인사 비교용",
+    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfc0VxNk1iOWNHN01RUWpwQmcybVVYZFJTbC00RG9kMHd5QkNQdC1JTlNFanMzNDV1NkV6NkJmY1IwYzRuaGxFX2dhZjdOQQ?oc=5"
+   },
+   {
+    "title": "코웨이, '가족친화기업' 인증 6회 연속 획득…유연근무·출산·육아 지원 제도 운영",
+    "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515153",
+    "source": "핀포인트뉴스",
+    "pub_date": "26.12.17",
+    "section": "hr",
+    "so_what": "가족친화 인증 유지 사례, 그룹 일·가정 양립 제도 벤치마크로 활용",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Pd2wydnhUcDBBSXBsbDl3ZnpHT09Yc1hZS0RCVF9HNF93bWllbmZsTFEtVjI3dzRadlEwZHlIanR4U1JTOUpUZERseTFfNUF0OUsweEMzN1JoOGFYa0dWT1NBSGhrWmxjV3poVldoelVHOEnSAXdBVV95cUxNeG9UZUJVWmljaGJGX0V1aE1vNTQzU25ScEtMMi1qUTQtbkZabjdFZUdFeGstNWNmVmF3ampkOWlDbGhZanRobk9IR3ctTUFjaURvMk9yYlJMeS00T0tnd19IaUl4Qm1sSGFVQXg1S184U2h1SkEyWQ?oc=5"
+   },
+   {
+    "title": "일레븐랩스, AI 에이전트에 기억·업무 자동화 기능 탑재…고객 응대 혁신",
+    "url": "https://www.etnews.com/20261217000341",
+    "source": "전자신문",
+    "pub_date": "26.12.17",
+    "section": "ai_tech",
+    "so_what": "AI 에이전트 기억·업무자동화 기능, 고객응대 도입 검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZdTZvU0NiYnlhYWNEbkQ5Vzd5eEdjNEtkVUthenlJdi04czR0blROVW92aFJvcENHV010S0dsMk5aNGVfS29pV3VXMmdrQQ?oc=5"
+   },
+   {
+    "title": "“직원이 만든 AI 앱이 국가 특허심사 시스템으로”... 지식재산처, 현장 주도 AI 업무혁신 본격화",
+    "url": "http://www.e-patentnews.com/16152",
+    "source": "특허뉴스",
+    "pub_date": "26.12.18",
+    "section": "ai_tech",
+    "so_what": "현장 직원 주도 AI 업무혁신 사례, 계열사 AI 내재화 방식 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB6OV9PVm5kNy05OFlMS213X3BQVHpqT0xmTk5UVGUxdFJRcnMxT1pwanh4QmMtYnQ2QnRoSl9FUVhqc1J0ZlBmVg?oc=5"
+   },
+   {
+    "title": "JP모간, 자산관리사업에 AI 에이전트 도입…주가 3%↑",
+    "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01180806645679832",
+    "source": "마켓인",
+    "pub_date": "26.12.18",
+    "section": "ai_tech",
+    "so_what": "금융사 자산관리 AI 에이전트 도입 성과, 금융 계열사 도입 검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVZE4ydnk4bWNTOWxEaDI4WGctR0ZkSUl6UTZwUHRqRVUxelZEMzAxbU1JeHh5OVpUa3paQmFUU3VpV1dCVGh0bVpjQmgtZC1HeWVqb2NiVWJEVzJGamN4LUxyVmhuMnktNzh5NFhTVjdmNjA?oc=5"
+   },
+   {
+    "title": "에이아이브, 분산 GPU 클라우드 SOC 2 Type I 보고서 확보",
+    "url": "https://elec4.co.kr/contents/article_detail?article_idx=38998",
+    "source": "elec4",
+    "pub_date": "26.12.18",
+    "section": "ai_tech",
+    "so_what": "분산 GPU 클라우드 보안 인증 확보, 인프라 협력사 검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xN1hfXzBVeUYydkNMeEVZLTVONktZWE5XV0NjbDBjcTdfbDdxUjZuVVpIYVhQOVJPS05jaXVTOTBCTkZMb2paMHc5Z0xHRW5LV3JkZDRJQ2JtaVdRT2w5RE13ajFEenloblMzN2l3?oc=5"
+   },
+   {
+    "title": "캐피탈사, 2주 뒤 PF 자기자본 규제 시작…부동산 부실징후기업은 두 배로",
+    "url": "https://www.greened.kr/news/articleView.html?idxno=357754",
+    "source": "녹색경제신문",
+    "pub_date": "26.12.17",
+    "section": "macro_industry",
+    "so_what": "PF 자기자본 규제 시행, 금융 계열사 자본 여력 점검 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RZWQzU003Q3dnYVd5TzRxT0lja2RsRmdNWDEzME9TLThidUlSZXhLQWpaLVZkSVRLMXFrY2dibVAtUVZpYWFhS3JzTEg4RWl0a1F4dXpBaHZja1VkanAyelpZbG9vS3Vt?oc=5"
+   },
+   {
+    "title": "BOJ, 이달 기준금리 1.50%로 인상 전망…내년 추가 인상 주목",
+    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450152",
+    "source": "연합인포맥스",
+    "pub_date": "26.12.17",
+    "section": "macro_industry",
+    "so_what": "일본 금리 인상 전망, 해외 금리·조달비용 변수로 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44UG40YjRxUXdIZVIxTE1YclNVamUwUllFMGVkalpyUkhpeFpJYmVqaFowN3VkcTQ5R3dFRHk5Z3VuN21XSnVZa0RPVVlhOGtMaGptaGJ3c3NLblVyWTc3NWVIcS1BaWExdW1FS3pfdlk?oc=5"
+   },
+   {
+    "title": "반도체·K소비재 슈퍼사이클·AI대전환…성과급 갈등·노란봉투법 진통",
+    "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=770753",
+    "source": "소비자가 만드는 신문",
+    "pub_date": "26.12.18",
+    "section": "macro_industry",
+    "so_what": "성과급 갈등과 노란봉투법 쟁점, 그룹 보상·노무 리스크 점검 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kUGo1cklRdGtKRXpBcF9kWGJIbzVoWk5sRnY5VUpKODNkNm5SUzM3MzJEZUJMWlJJckdVLWd2dVFRQjF2b1RIalBhTkp2OGhPX18wS2lOQko1ZzkzeGhrODREY0k5aElZWVlQSFUtd2pCaEE?oc=5"
+   },
+   {
+    "title": "美 이어 유럽도 금리 인상…내년 물가 전망 대폭 상향",
+    "url": "https://www.hankyung.com/article/202612177515i",
+    "source": "한국경제",
+    "pub_date": "26.12.17",
+    "section": "macro_industry",
+    "so_what": "미국·유럽 금리 인상과 물가 전망, 금융 계열사 금리 전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDYUdrQmtBcGVQTl9LdnJQeU1HQlEzaG1xLUY5Q2wtVGV0M1JnZHlzVUpnMGhRb0xVSGcza3hzd0d1SDEta19kN0t6SUdIbFhMU0VkWXZ3QUhNdw?oc=5"
+   },
+   {
+    "title": "글로벌 의료기기 M&A 판도 변화…반독점 규제 속 사업 분리",
+    "url": "https://dailymedi.com/news/news_view.php?wr_id=943612",
+    "source": "데일리메디",
+    "pub_date": "26.12.18",
+    "section": "invest_ma",
+    "so_what": "글로벌 의료기기 M&A 규제 환경, 바이오 계열사 딜 구조 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BMjkxMHFwaGpwT192dFdWdWMxS21pNWFRY19tNFNiankwTlFIaGVQVVVTUnpJc18ycEdEV2Y3b2o2dGtpb0o0TlV2RFNtb3ZKUFZrYlNlRkV1QkNCdHN4VjIyMA?oc=5"
+   },
+   {
+    "title": "아시아 사모펀드, 상장사 인수에 526억 달러∙∙∙왜 증시 밖으로 데려가나",
+    "url": "https://www.kmnanews.com/news/articleView.html?idxno=20079",
+    "source": "한국M&A경제신문",
+    "pub_date": "26.12.17",
+    "section": "invest_ma",
+    "so_what": "아시아 사모펀드 상장사 인수 확대, 그룹 지배구조·인수 전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ucFlDUzBUZVpYRWx3OEZIQWxSQ2JPYTFDeENyd2dXWk1BT29QdktrSl9uNFMxbm5ld0Itd2JWOFp2MFZDVW5BcXZyUGtWTW9aZWRKOFV5YkdUMG5GZ1M4MFg2dm90TnY0bnc?oc=5"
+   },
+   {
+    "title": "사모펀드의 기업가치 제고 공식…20년 투자 노하우 담았다",
+    "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=03165206645679504",
+    "source": "마켓인",
+    "pub_date": "26.12.17",
+    "section": "invest_ma",
+    "so_what": "사모펀드 기업가치 제고 방법론, 계열사 밸류업 전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQQzNJU1lzaGM0VmYyWnhrNHBFWldTVHBlTjRZbVJpVGhENzlMNzRqV3prZ3VvcEhqWm14OGVfU0IzeUVqUDhOaXVuTmt1aDV1U2VfOWRpb2d6QXp4SXNPSHliZWxlTzJsQW4tNVhxSzFoOFk?oc=5"
+   },
+   {
+    "title": "피지티, 공모 철회 대신 수요예측 재도전···1월 공모주는 ‘패자부활전’",
+    "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425849",
+    "source": "시사저널e",
+    "pub_date": "26.12.17",
+    "section": "invest_ma",
+    "so_what": "공모주 수요예측 재도전 흐름, 상장 일정 판단 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kQUNNVHlCWTR3QW1fX2d5QzVlR3VjdEF6UXNJUEZ3V0J3SjFxV2tFc3RUd3habktveXEzNEozMUNIYU9WRTJoVnZKcEw0Qm9ZcFctTGxHN2NuMnlIN3Fnd3pjXzM3LVhjTW5JdHlLOXhWZ9IBdkFVX3lxTE9TNGVNbGl6dldWdUkzUllXbkNPVTUyYjg0SUh3VHpxenpUZUJwMGpTVEphekc1Tk1BYWllQVVZMHRXMDRlVnl3TWNBSFlCYTZmNktuaEdrWUpZU1JWZDhrVG5NRmNjV1h1REpQU203S3Utbk5oTWc?oc=5"
+   },
+   {
+    "title": "데이터 통합·클러스터 고도화·규제개선…韓 총리 \"바이오 산업 혁신\"",
+    "url": "https://www.mt.co.kr/politics/2026/12/16/2026121614471735919",
+    "source": "머니투데이",
+    "pub_date": "26.12.16",
+    "section": "innovation",
+    "so_what": "정부 바이오 데이터 통합·규제개선 방향, 바이오 계열사 전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42RjUtQnhDa0hPRGl5VkJGUE9IcU9BX3IzYTVLUnJlcTNwYWZFWm9mRkFXMTNheWFuS1k2bFE1QnVRaXJTN2F4UTVrV084OEZKNkJKWjlaQzlVcmtOaTVxZFJPLXVqRUVrbFN6R9IBckFVX3lxTE0zSXE0VUZPaXBuZGtBZnZ0UGsyai10bjJSdDZwakhHdVNvdExTZnVfdFo3VVk1ZnFidnNUa2p5eFNhd19lZFdWVmhfQVhGVlZnQUZIdEFRVE5fT3ZqajN0dUNDbFF1TW5OSnYtQ1JhWTV5QQ?oc=5"
+   },
+   {
+    "title": "HK이노엔 '케이캡' 미국·일본 이어 유럽 진출 예약...107개국 수출 계약",
+    "url": "https://www.apsk.co.kr/news/articleView.html?idxno=541359",
+    "source": "메디팜스투데이",
+    "pub_date": "26.12.17",
+    "section": "innovation",
+    "so_what": "국산 신약 유럽 진출 계약, 바이오 계열사 해외 확장 사례 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94bC1TUGw2eTZFcWlUZmlOblNxWlRvLUZNNjFzRDhiTEUzMTFGQTFGdjI2QlpyaWNnSHBKSk9fOTdxMlRMU2Y2aHhIaEZzWWtkaEVMTm1IbjdhMENGZEVJTmJUREx2MGFx?oc=5"
+   },
+   {
+    "title": "테슬라 FSD, EU 전역 승인… 국내는 中산 '금지' 속 규제 완화 압박",
+    "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515294",
+    "source": "핀포인트뉴스",
+    "pub_date": "26.12.17",
+    "section": "innovation",
+    "so_what": "해외 자율주행 승인과 국내 규제 격차, IT 사업 규제 리스크 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1ZVc0bm5hSmk3TW14cVlaS3oxcDZqZ3RpM2VydVV6eDk4c2lQZ0tnYjFIU09tbUJ2YUNKNDM3R1JLSzVjSDJra0haQlRjakhwbVB6UmhJNFdUaWVKSzF3Q2U5TUNVSGpEZjAzMGtrVDVaS0XSAXdBVV95cUxObG0yQnJNNW1GMlJERDhNLWR4YUlVNmV3T1JXTHg3T2dFamdVbFp4aUpqN2xBaTV6SUFvZlUxd184Q1VlRWNKVkctS0hwQ1pIZG9Ha3FMRU1FRzNaZThDOS1kMVJibFg5aGYwUV9DeUtxWEliUDV6Zw?oc=5"
+   },
+   {
+    "title": "롯데이노베이트, 통합 AI 플랫폼 기반 산업 특화 통번역 서비스 출시",
+    "url": "http://www.inews24.com/view/2038667",
+    "source": "아이뉴스24",
+    "pub_date": "26.12.17",
+    "section": "innovation",
+    "so_what": "통합 AI 플랫폼 기반 산업 특화 서비스, IT 계열사 상품화 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JelNDcnA1eUd2X09IME5YY3dkUTNJdUVXZ2t3ZTNqbXZiMXJBUmdidUwxdmpEMzdyS3M2M1dPTFg5R0tRdmRKUjZBUQ?oc=5"
+   }
+  ]
+ },
+ {
   "date": "2026-12-17",
   "sent_at": "07:51",
   "news": [
