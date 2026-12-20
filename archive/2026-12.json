@@ -1,5 +1,209 @@
 [
  {
+  "date": "2026-12-21",
+  "sent_at": "06:30",
+  "news": [
+   {
+    "title": "기업 AI 교육비 급증하는데…성과 측정은 7%뿐",
+    "url": "https://www.dhilbo.co.kr/news/articleView.html?idxno=2818",
+    "source": "동행일보",
+    "pub_date": "26.12.20",
+    "section": "hr",
+    "so_what": "AI 교육비 확대 시 성과 측정 체계 병행 필요",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lNjByckJocGxscnRiWnpJemwzcG1zM2I2SmZ3bkx3Slp6UEdqLV81R1BtNFRpV1lUTGVlQWFtMkpTZ0pGZEJteXE1VTBsbmFURGpNOVVFaVRXZmwtZnBJNnlpbWkzekIx?oc=5"
+   },
+   {
+    "title": "직원 퇴사 때 핵심 업무 노하우도 사라진다...기업 지식 손실 막는 3단계 전략",
+    "url": "https://www.gttkorea.com/news/articleView.html?idxno=28069",
+    "source": "지티티코리아",
+    "pub_date": "26.12.21",
+    "section": "hr",
+    "so_what": "퇴사자 핵심 노하우 이관 체계 점검 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5laFI1dEt5MU5OTlZEVmdmelNCWExkZDVfbXZibXY1bU5iNFRNRmZ5ajR0YW9PNnNiU1hZSE41SVNOUmI5S3drX2RySUxQUEJ6bHZIQ0ZWdzNudHBPaWhFN29jNTFPWjFoVlE?oc=5"
+   },
+   {
+    "title": "AI가 바꾸는 개발자 일자리…한국 기업이 따져야 할 채용·품질·공시 책임",
+    "url": "https://dailyan.com/news/article.html?no=788008",
+    "source": "데일리연합",
+    "pub_date": "26.12.20",
+    "section": "hr",
+    "so_what": "AI 개발 인력 채용·품질 기준 재점검 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEd1Btb1RWSTlrSVhDV1BPOGYtRFlsaGwzS3FDczdodTlibFNHdnhkMnpyTnBXV3FkUHBxRnFudVJJejJaTXg3Ym9YZFpkd05mZzJFdTFPVVhKVVk?oc=5"
+   },
+   {
+    "title": "미국취업비자·영주권 임금 문턱 대폭 높아진다…한인 기업·유학생 비상",
+    "url": "https://www.seattlen.com/hot/71923",
+    "source": "시애틀N",
+    "pub_date": "26.12.20",
+    "section": "hr",
+    "so_what": "해외 인력 비자·영주권 요건 변화 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9QRlpkQlE4TUxpTXpsWmd1WXYzZ0dldFRyRmE5UGZuUjFqUllvSUxBang0aVloNlp0LTk4YzJXYXFlTVFZYWt4c0V3?oc=5"
+   },
+   {
+    "title": "여수광양항만공사 노사, 임금 3.5% 인상 합의…15년 연속 무분규",
+    "url": "http://www.haesanews.com/news/articleView.html?idxno=154036",
+    "source": "해사신문",
+    "pub_date": "26.12.20",
+    "section": "hr",
+    "so_what": "임금 협상 수준 및 무분규 사례 벤치마크 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93U29fbUxqWmY0YXVWUWgwaThhQ2VSYjdjTlJxWjcxbTZ6UFVSRDVMMUFBd3otOXNXSzJiUlVQMmRIT1QxRDQzMTB2Z3N3TzVtMGcta0l2c1FPY1RET21WQlZzaDQyLXFKWHRz?oc=5"
+   },
+   {
+    "title": "DL이앤씨, 노조와 대화 나선다…조직문화 쇄신 기대",
+    "url": "https://www.greened.kr/news/articleView.html?idxno=358014",
+    "source": "녹색경제신문",
+    "pub_date": "26.12.20",
+    "section": "hr",
+    "so_what": "노사 대화 채널 재정비 사례로 참고 가능",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TaElmQU9YdTRZUTJRem1IRUJrTGVRMzBfSGh1cWxqZ3VadloyMElWSjRpM21SUk1YTGR1U2IzbkxsdEgxQUtoLTVNLUNFSjB2OEFybTlGR2RhSDdnQUl2ZDhUQzlTR3ZJ?oc=5"
+   },
+   {
+    "title": "클라우드도 무한하지 않다…AI 열풍에 용량 부족 심화",
+    "url": "https://zdnet.co.kr/view/?no=20261219114438",
+    "source": "지디넷코리아",
+    "pub_date": "26.12.20",
+    "section": "ai_tech",
+    "so_what": "AI 인프라 용량 부족, 클라우드 확보 계획 점검 필요",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wVXJ4NFE1WmkwVFE5TTVmYUhIU2lYTGI4WFA5cU5heXBuS3dVRTNtNm1UMjRxQXZIYnU5TWNQWmlhYWw3cGNKTmlWLWJGWWlnNWZZaE9B?oc=5"
+   },
+   {
+    "title": "은행권 혁신금융 25건 중 13건이 'AI'…토스뱅크 4건 최다, KB국민·카카오 3건",
+    "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=770812",
+    "source": "소비자가 만드는 신문",
+    "pub_date": "26.12.21",
+    "section": "ai_tech",
+    "so_what": "은행권 AI 혁신금융 확산, 금융계열사 벤치마크 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zVDh3QzNVM0RTY3AxY184R2NUSWU2TXZKVTJRSU9jQjc4eHdUMkFKOU9sSjVkcUkzU2hzWDFveF9MVm4xSEVkNFJPcms5VEJEYVY1VUtySWpNZmRySFR6UmxnOWRhcTdDZXk5eDBnQjZHeGs?oc=5"
+   },
+   {
+    "title": "\"AI 도입했는데 왜 여전히 바쁠까\"…업무방식 재설계 지침서 출간",
+    "url": "https://www.unicornfactory.co.kr/article/2026122015100021876",
+    "source": "유니콘팩토리",
+    "pub_date": "26.12.20",
+    "section": "ai_tech",
+    "so_what": "AI 도입 후 업무방식 재설계 필요성 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9maUUyZUhDeXpfT04zZjVtaU1YTVR0Zm56blYtblpKbnlSbDItZWVNOGlEdEZXb0pLcF91bERfTDk4Vld4bDQzVU4tVzY4TElDWjZZMldwdXRGOWpJY0hpUHdKQ1R2bzdZaHM3Rw?oc=5"
+   },
+   {
+    "title": "삼성중공업 10조·한화오션 3천억 투자…거제 조선소 'AI 대전환' 가속",
+    "url": "http://www.haesanews.com/news/articleView.html?idxno=154030",
+    "source": "해사신문",
+    "pub_date": "26.12.20",
+    "section": "ai_tech",
+    "so_what": "대형 제조 AI 투자 규모, 그룹 투자 비교 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IWFQ3RjVDN3dISjBEOHd4VklJSTd5MV9PVjJQcG01VFhKdzhNdnVNc1BzX0NGdDM5UjFrM0k4M29UX1d2ay1vcVh3V0dJYXN6RkVoQV9lNEhVNG15WjJJVXo4YzhkX0hnMGcw?oc=5"
+   },
+   {
+    "title": "美·유럽·日 줄줄이 금리 인상…내년에도 글로벌 긴축 이어진다",
+    "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01977846645680488",
+    "source": "마켓인",
+    "pub_date": "26.12.20",
+    "section": "macro_industry",
+    "so_what": "글로벌 긴축 지속, 금융·바이오 자금조달 비용 점검",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTSWhHTlJhd1lGM0s0dW5zSWV6cVdBSmtJUVdpWm5EQ0FsQU15YVo3Yzd1eXhCd05DVm5XOUx2c2FNdHJrWmVvbk5YaVJnc09EeDhQTFQ2LVlsbEFkcGp0TE5GWlhJMW9sMGdsT3laU3QyM0U?oc=5"
+   },
+   {
+    "title": "새해부터 전 증권사 ‘신(新)유동성 규제’ 시행…중소형사 조달·PF 영업 비상",
+    "url": "https://www.m-i.kr/news/articleView.html?idxno=2033113",
+    "source": "매일일보",
+    "pub_date": "26.12.20",
+    "section": "macro_industry",
+    "so_what": "증권 계열사 신유동성 규제 대응 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96clE2UklidlVSTEdLeUt5M1hLQ29ZLVlhOEhfbkEzSkFNZGJ3ME1YcmRmUE9fWlR1M21tTV9zX0lXazJYTmQ3amJ0dXRrUVJNek1NWjctXzdWVUJvRFVnLTgxQUo?oc=5"
+   },
+   {
+    "title": "네고 물량에 눌린 강달러···1330원선 하향 전망",
+    "url": "https://www.seoulfn.com/news/articleView.html?idxno=646286",
+    "source": "서울파이낸스",
+    "pub_date": "26.12.20",
+    "section": "macro_industry",
+    "so_what": "환율 하락 전망, 해외 매출·투자 환산 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HUUY2Yk1CNXpNTW5fcU5UdTgwNFVfcFplUEItaUQyb2IxMVpodWlwWVpIRWpHLWtjVTlvWlJ6WlNFQ0hqRC1BM3JaS0ZMa19hYldmaV9tVUdYNllMZExNcDBXOEdDdmVIR1E?oc=5"
+   },
+   {
+    "title": "삼성·SK 반도체, 초호황…삼성·LG 가전, B2B로 돌파구",
+    "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095918",
+    "source": "신아일보",
+    "pub_date": "26.12.21",
+    "section": "macro_industry",
+    "so_what": "반도체 호황 속 B2B 전환 흐름, 사업전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51eWZOZWhzYkJZcjhZVkhkNnR2VWJqTVBleEEya2phSmt1cGVVSDQ1a3pFcDNldGRqZ1FpR1ZzMHB1WE13WldHNWZwSEQydTZKWDVMSkxaNk5yOU5KakxDVWpweE1pcC1nei13dVFUZjM?oc=5"
+   },
+   {
+    "title": "사려고 투자했는데…팔아도 남는 F&F의 테일러메이드",
+    "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01804006645680160",
+    "source": "마켓인",
+    "pub_date": "26.12.19",
+    "section": "invest_ma",
+    "so_what": "인수 후 가치 실현 검토 사례, M&A 사후 관리 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5IRlBySnlCVGROUTkxSnExQThibE5tQ0N4ZjlLLThrQjZlWFlBNnF2aE51VlBwblZwWWEzRldjVnpGd3UyUFZtaEU4eEtnMTdIalRtSG84VGFxTFlOTTA0NE9tVmk0QldOYmFPNlFtZThaTkU?oc=5"
+   },
+   {
+    "title": "기업 실사, 왜 인수 후에는 하지 않는가?",
+    "url": "https://www.hankyung.com/article/2026122011951",
+    "source": "한국경제",
+    "pub_date": "26.12.20",
+    "section": "invest_ma",
+    "so_what": "인수 후 실사 부재의 리스크, 사후 점검 체계 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yN01iOWVOVXZ6QllNcmI1NWNYanNvNW80aVg5Z0tuanFSaC1IS2JrUURVOVdsX1lPYWxnTG9OaU9CcmNmbkFabGhBYzZ0bDlMNDYyamlQQ3VoQQ?oc=5"
+   },
+   {
+    "title": "앤트로픽 흥행에 ‘오픈AI’ 상장 급물살, 매출 부진·소프트뱅크 부채도 상장 재촉",
+    "url": "https://kr.economy.ac/news/2026/12/202612291086",
+    "source": "The Economy Korea",
+    "pub_date": "26.12.21",
+    "section": "invest_ma",
+    "so_what": "AI 기업 상장 움직임, 투자 밸류에이션 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12dFZrR29hMUd3WmxCNlZnSmlTTFFpMnFPblcxaDk5Ni1WTU8zUUZZdVhhc0ViSnZLa0V0MmFaNGRFZTU0MVZ0QmRwTGgxNy1JYVVOUE53eXVnTjg?oc=5"
+   },
+   {
+    "title": "\"검증된 옥석에 자금 집중\"…12월 VC 딜이 보여준 '릴레이 팔로온'",
+    "url": "https://www.news1.kr/industry/sb-founded/6391652",
+    "source": "뉴스1",
+    "pub_date": "26.12.21",
+    "section": "invest_ma",
+    "so_what": "12월 VC 투자 흐름, 벤처 투자 타이밍 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGUkZRSlEzME5lUU1rZHJySnNzQ1NXN3BpYVhQbktReGVzR2thMXJpcnR3Y1BjVmNib3NXYURuTWxfdk5uMTYzTXBKRS1UTTRFcklUdzl5d3JKTkNQ?oc=5"
+   },
+   {
+    "title": "위데이터랩, 인니 하나은행 수주…동남아 금융IT 공략",
+    "url": "https://ket.kr/news/article.html?no=42793",
+    "source": "경제타임스",
+    "pub_date": "26.12.20",
+    "section": "innovation",
+    "so_what": "동남아 금융IT 수주 사례, 해외 진출 전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93N1JPSTVEVGQzRng3c0xfWEg3QXpSRVMyWUI3Y0tFQXA4UENOUkdneWFSdHU3NWpKeXA0SmM0UlRjUHZRZy1jQlBPY3I4Rl9zZzNF?oc=5"
+   },
+   {
+    "title": "\"첨단바이오 혁신 도약, 다부처·다기관 협력으로 단축\"",
+    "url": "https://www.dailypharm.com/user/news/345905",
+    "source": "데일리팜",
+    "pub_date": "26.12.19",
+    "section": "innovation",
+    "so_what": "바이오 다부처 협력 체계, 규제 대응 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBOFA5cGNabW5UbklXdEdNTHBSR05OdmNBT1dXLXN6YVdjRkpUbE1PaE8yd1NWR2VoclNCakM5Wk9wTG5FbERUOUZnWUZLeFBWUVZ0WG1B?oc=5"
+   },
+   {
+    "title": "하나은행, 현대차·기아 협력사 해외진출에 4,000억 금융지원",
+    "url": "https://www.jeonguknews.co.kr/news/articleView.html?idxno=88858",
+    "source": "전국뉴스",
+    "pub_date": "26.12.19",
+    "section": "innovation",
+    "so_what": "협력사 해외진출 금융지원 사례, 금융계열사 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0TGJHQWVVNy12ZTNtQUp2bTdCSmxZWnZDRkE3UXF6VVhFNlJtbnRHOXVvQW9nSUQwTTBNLThTcVdKeld0VkE3OHNVMTExQ2VEbGdpTEFqV3FXSkF6T0dNbjRoX190YWNFREwxQkVMNzA?oc=5"
+   },
+   {
+    "title": "\"모든 위험 건건이 검증, 신산업 못키워…선허용·후검증 돼야\"",
+    "url": "https://www.edaily.co.kr/News/Read?newsId=01144726645680816&mediaCodeNo=257",
+    "source": "이데일리",
+    "pub_date": "26.12.21",
+    "section": "innovation",
+    "so_what": "신산업 규제 방식 전환 논의, 사업 인허가 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNekdyNFVBTE9sTHl2NVg3U0N6RU1ESy1MOEZOQXR4TnJKVHpwd0JmUE10R2ZlTFEyay1EU2F2MUNkRWxsQ2RJbUFIWktlUms1Ny10c19uakxaSUV6VlIzNDJ0dUk5VzRvQzdIMmpyLWt1by00aEJBbzNSa0Q0Rl8yRg?oc=5"
+   }
+  ]
+ },
+ {
   "date": "2026-12-18",
   "sent_at": "06:31",
   "news": [

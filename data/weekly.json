@@ -1,5 +1,5 @@
 {
-  "week_label": "12.14~12.18",
+  "week_label": "12.21~12.25",
   "enabled": true,
   "metrics": [
     {
@@ -72,27 +72,27 @@
       "_kosis": true
     },
     {
-      "title": "2027 채용시장 전망",
-      "org": "인지어스",
-      "desc": "현장 리더 63.2%가 AI·자동화를 일자리 재편의 최대 변수로 꼽음",
-      "url": "https://www.hankyung.com/article/202612101078O",
-      "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YeG9LTEdYRUlDdUdsdFhUNThpZ280VkZETk5SZUR5cFl6S2x6SlE3c3k5MEVZeFRXMTBnX3ZuV3AxcHNEQUNULThzTHAxbnl3aVFWdW9NRDgxQQ?oc=5"
+      "title": "전공의 통상시급 실태 조사",
+      "org": "의약뉴스",
+      "desc": "전공의 통상시급 평균 1만 2716원, 비수도권 절반은 최저임금 110% 미만으로 나타나",
+      "url": "https://www.newsmp.com/news/articleView.html?idxno=259985",
+      "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hY0s1ME1ZS0Jza2RvRHlELWQyYjc1R2t1eVB5UTMydzIwdFplNC1EeGR4OUF2WUh2NW1pdVBSclRWUW1JNzVYRjM0VW9vTEFKY3E4QmZkZ1FmV0U2UDUyeEgyNGptd3Zq?oc=5"
     },
     {
-      "title": "2026년 엔지니어링업체 임금실태조사",
-      "org": "국토교통부",
-      "desc": "엔지니어링업체 전체 평균임금 31만 7,823원으로 공표",
-      "url": "http://www.pmnews.co.kr/125018",
-      "gnews": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5CQmpydGxudnJpVlNYemxBZmhNX2hMU2VFSU1rMmFkczIzUW03ZFFnWXRhVFA5cEk4VmdfeGhVWTFkWDRn?oc=5"
+      "title": "AI 경제지수 보고서",
+      "org": "앤트로픽",
+      "desc": "AI는 노동생산성은 높였으나 고용·임금에는 아직 뚜렷한 영향이 없다고 분석",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43244",
+      "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hY1lwLU1nU2pBRnFxd2I3NHgyY2g4V0hmUms3czZaTDVYWTNRWHM2eEVXdDRrUlNPSUtrMXpUd01PYjdFTzBGVmk0VV9JdlF2X2dNMHZmZTRiOWNzV1pDazlzeFFoVFU?oc=5"
     },
     {
-      "title": "직장인 1년 내 구조조정 대상 인식 조사",
-      "org": "언론사명: 뉴시스",
-      "desc": "직장인 3명 중 1명이 1년 내 자신도 구조조정 대상이 될 수 있다고 답함",
-      "url": "https://www.newsis.com/view/NISX20261211_0003905472",
-      "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqNzVQRW40akxOWkE2OUh1cTh0akFOa2Uyb1FqYUxqVTNmcDJOS1VmLUs2VEJJcGp0VDBWS1ZUM2hMYlVVbk41eDlxOFdHMHE0OXlfQmpaYkxydm1wWUZIQ3FBM1BMdEpPcmZWejdsWE5PdTludF9xQdIBeEFVX3lxTFBqNzVQRW40akxOWkE2OUh1cTh0akFOa2Uyb1FqYUxqVTNmcDJOS1VmLUs2VEJJcGp0VDBWS1ZUM2hMYlVVbk41eDlxOFdHMHE0OXlfQmpaYkxydm1wWUZIQ3FBM1BMdEpPcmZWejdsWE5PdTludF9xQQ?oc=5"
+      "title": "주한외국기업 내년 임금인상률 전망",
+      "org": "<UNKNOWN>",
+      "desc": "주한외국기업 내년 임금인상률 3.6%로 둔화 전망, 올해는 3.9%",
+      "url": "http://www.signalnews.co.kr/2569900",
+      "gnews": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtSWJ3ZkdWYkJkODJMVmtBd095bnB3T0hNVktETVZEbkYxNU1MNk9hc215bUktYVUtbmVvV1hLbVB0NDhobV9hd1JnTQ?oc=5"
     }
   ],
   "_guide": "매월 고용동향 발표 후 수정 → main에 push. enabled=false면 섹션 숨김. trend: up|down|neutral",
-  "reports_week": "2026-12-14"
+  "reports_week": "2026-12-21"
 }
