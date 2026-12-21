@@ -1,5 +1,209 @@
 [
  {
+  "date": "2026-12-22",
+  "sent_at": "06:33",
+  "news": [
+   {
+    "title": "AI코딩도구 도입했더니…글로벌기업 기술직 신규채용 29% 감소",
+    "url": "https://stock.mk.co.kr/news/view/1221467",
+    "source": "매일경제 마켓",
+    "pub_date": "26.12.22",
+    "section": "hr",
+    "so_what": "AI 도입이 신규채용 감소로 이어질 수 있어 인력계획 재검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Uazk4dGFpVzNkN0JpdDhaUmdWMmdRMEFRemg2bk03ajZpRERBdDN4R0kxSy1GOW1sZ1ZDVmFnN2syYkZqVzFrVHFaVTZJenNkblE?oc=5"
+   },
+   {
+    "title": "사람인 조사 “기업 66.2%, AI 확산에 따라 신입사원 채용 평가 기준 바뀌었다”",
+    "url": "https://mustnews.co.kr/View.aspx?No=4368851",
+    "source": "머스트 뉴스",
+    "pub_date": "26.12.21",
+    "section": "hr",
+    "so_what": "신입 채용 평가 기준 변화 수치, 그룹 채용 기준 점검 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1la2QyM1gwM1ZBbGFZNmk0NEpUUFBNRjJ5QjlBVURBaFZzbFhCeDI0am9ZNHFDRUF3aU9vNW5fckIteDZmWDFFc2dkUmpuSUhjQjFPaHJB?oc=5"
+   },
+   {
+    "title": "\"노조에 우호적\" 기업들 '비상'…정년연장·성과급 폭탄 우려",
+    "url": "https://www.hankyung.com/article/202612212366g",
+    "source": "한국경제",
+    "pub_date": "26.12.21",
+    "section": "hr",
+    "so_what": "노조 성향에 따른 정년·성과급 부담 우려, 노사 전략 점검 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBidGY2MU1RbkxBSmZadEFOYkNtMzNaOURmTEk2b1ZWN3BFdGpGQ005NXNBT3U5VS0wRHR3M3RkX0JCNjZ2TzZpQXBoTFl6Q3EwN252UHlfSVhEdw?oc=5"
+   },
+   {
+    "title": "매출 늘어도 직원 줄인다…글로벌 기술업계 감원 16만명 넘어",
+    "url": "https://www.solnews.co.kr/news/articleView.html?idxno=85405",
+    "source": "솔루션뉴스",
+    "pub_date": "26.12.21",
+    "section": "hr",
+    "so_what": "매출 증가에도 감원 확산, 인력 효율화 기준 마련 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IcWI2dmhzT0FEZXJyZ0FVWmtUbVdPLUZLaEp2X0RsYnNMcVZLVmdTYWdxQzJvekNMbkNzaFNqTVVHa2lIVkhybTN1YnJmQnBtOXoycEVaQTViNU9QU25OcWprTTJEYlYxSzVv?oc=5"
+   },
+   {
+    "title": "우리은행, 내년부터 임원 성과평가에 AI 활용 여부도 평가",
+    "url": "https://www.dailybrief.co.kr/news/articleView.html?idxno=7644",
+    "source": "데일리브리프",
+    "pub_date": "26.12.21",
+    "section": "hr",
+    "so_what": "임원 성과평가에 AI 활용 평가 도입, 금융 계열사 평가체계 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80Q1FjS2Q0dXhuem1ZdmRibTk5ODgzWnJmYnRJakgyeHlqOGtycEVteFRnMzVrWW5PY29EZmpVT1FoQmp1bEJlZkdmUWswQ3cza21KdHdvVkhJMkVrVWtzT29BVWh6OHFTSGlFeUFR?oc=5"
+   },
+   {
+    "title": "HUG, 24년 연속 무분규 임단협 타결…",
+    "url": "https://www.sentv.co.kr/article/view/sentv202612210071",
+    "source": "서울경제TV",
+    "pub_date": "26.12.21",
+    "section": "hr",
+    "so_what": "24년 연속 무분규 임단협, 공기업형 노사 안정 사례로 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xb3hpZ2xGd2RYV1ZwbkhtVHV2R3ZrTHhMZ0YtbkppUGJkU3AzWVVTQ3h4c0Y5cXk5S1dLaFVUWDNQNEwxTV84aWEyN0c3bW1Na1RQXzNBRlpCVHhuYXI5bzhZbzU?oc=5"
+   },
+   {
+    "title": "우리은행 AI 에이전트 250개 도입한다…대출 심사기간 40% 단축",
+    "url": "https://www.hankyung.com/article/202612213623i",
+    "source": "한국경제",
+    "pub_date": "26.12.21",
+    "section": "ai_tech",
+    "so_what": "금융권 AI 에이전트 도입 성과 수치, 금융 계열사 업무 자동화 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuVXJtNHl3YkI2M1FiUFA4R0VaM0FFYWMtX1Vndm9pZWxLeUg3TDhWelNqSWNTU1dPMkxiWE56dVZTMkpYQS1hYUtuY1hEYWNtZDJHU1pCRUpHQQ?oc=5"
+   },
+   {
+    "title": "CEO 95% AI 혁신 기대, 실제 달성 7%...2027년 최우선 과제는 AI·사이버보안 대응",
+    "url": "https://www.gttkorea.com/news/articleView.html?idxno=28080",
+    "source": "지티티코리아",
+    "pub_date": "26.12.22",
+    "section": "ai_tech",
+    "so_what": "CEO 대다수 AI 기대 대비 실제 달성 저조, 투자 성과 관리 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91RWdqMzVfREdHZDNpSE1JTUdad2JzaGxlaVFJbUd6ZVg3TUtIT0FGamRQcFEtOVNHSGJHYkNmWFBObnlSR1dIUzFXX01QVlk2bzNqNlRxX082N0JQT013aGpEOHV1cExJOXc?oc=5"
+   },
+   {
+    "title": "오라클 클라우드 매출 146%↑, 나흘 연속 반등에도 FCF -244억 달러 '버블 경계'",
+    "url": "https://ceoeconomy.com/kr/article/usstock-2026-12-22-00",
+    "source": "CEO Economy",
+    "pub_date": "26.12.22",
+    "section": "ai_tech",
+    "so_what": "클라우드 성장 대비 잉여현금흐름 적자, AI 인프라 투자 부담 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aWTRjREU2Y1BCaWtFWmF1Qldza0hXbWhZdE11NS1MN1hTTXpQTC04WElXckpiQUZkQ01PYjZ6QVFYblU4dXk0cl9Zd19FMTRlZ1dzVXFlR1ZPampNbjR2SjNmcW9ndw?oc=5"
+   },
+   {
+    "title": "데이터센터 짓는 구글·메타, 왜 오라클 GPU도 빌릴까",
+    "url": "https://www.ddaily.co.kr/page/view/2026122109582942707",
+    "source": "디지털데일리",
+    "pub_date": "26.12.21",
+    "section": "ai_tech",
+    "so_what": "빅테크 GPU 임차 수요 동향, AI 인프라 조달 전략 검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54TFVmTGU4blF0aWI4RndkZlBqT0ZMZXNDZlhLLVpvTXBVX042ek1lOWI3X3R6dGczMllnRHQ3dU5HSUo4Nmd4OGhnQXg4M1hHZzgwSFp0Tms3ZmZvZnk3TUt0Ui0?oc=5"
+   },
+   {
+    "title": "발등에 불 떨어진 중소형 증권사…새해 벽두부터 유동성 규제",
+    "url": "https://www.newspim.com/news/view/20261221000855",
+    "source": "뉴스핌",
+    "pub_date": "26.12.22",
+    "section": "macro_industry",
+    "so_what": "중소형 증권사 유동성 규제 강화, 증권 계열사 자금 관리 점검 필요",
+    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hV3l0M2JjQ0lGaHlCMFk1QWhoMDhmRk1PcXU5dndOSTcxckFBSzF5aGNYQXBpUVpQeWNwUTVJUnltdTgxeDhrWnZOVnZ3MnU1SUkxTFpSVlNsRVBR?oc=5"
+   },
+   {
+    "title": "‘중국 바이오 굴기’ 벌써 영향권?…K바이오 기술수출 감소세",
+    "url": "https://www.ekn.kr/web/view.php?key=20261221020596061",
+    "source": "에너지경제신문",
+    "pub_date": "26.12.21",
+    "section": "macro_industry",
+    "so_what": "K바이오 기술수출 감소세, 바이오 계열사 파이프라인 전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XUVJwNE9ScHo1VG5hYlc3TU1FeVlKOC1mRWNlNUt3emdGVmZXSmFaQ3JCZGJCZXFybmVOVTBiMWRzdHRFMEt0ZkxxdUpiQ2pmMThEQUxxcS1Fbjgzc29vN3V3NA?oc=5"
+   },
+   {
+    "title": "\"동시 부실 땐 강원·경북권 PF 최대 24.3% 부실화\"",
+    "url": "https://www.tbc.co.kr/news/view?c1=&c2=&pno=20261221091043AE00449&id=214816",
+    "source": "Tbc.co.kr",
+    "pub_date": "26.12.21",
+    "section": "macro_industry",
+    "so_what": "지역 PF 부실 확대 수치, 저축은행 여신 리스크 관리 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWlRGX3QxY0hucldQOFdVYTlKMmRPcWE0cHF0LXBBZmZqM3R6NzFqdEhXZWZUYXZyaE8yOWVNSnRaVEZmNlM3ZG5RejZpaEF3dFM0MFdqb1FXWF9LMGl1V2RfRVN6b013VExKUnVOblF0M2F3RDd0eXpKMGtka2o2Vg?oc=5"
+   },
+   {
+    "title": "12월 1~20일 수출 789억 달러…역대 최대 실적 기록",
+    "url": "http://seonamtoday.com/news/view.php?idx=57534",
+    "source": "서남투데이",
+    "pub_date": "26.12.21",
+    "section": "macro_industry",
+    "so_what": "12월 수출 역대 최대 실적, 경기 흐름 판단 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hQ3FseEltZXJrMEhiT0N6VkZQVTZYdW51ZDk4T2xFbndRSnFqN3lQLXVGdVFFZjNqMjhaU0pIbXVMeFdIWlB2M1hXZkJ3WGdLQ2xTb3VHeVViZw?oc=5"
+   },
+   {
+    "title": "'공모가 하향' 인터엑스, 상장 첫날 공모가比 58.5%↑",
+    "url": "https://m.ddaily.co.kr/page/view/2026122117302224783",
+    "source": "디지털데일리",
+    "pub_date": "26.12.21",
+    "section": "invest_ma",
+    "so_what": "공모가 하향에도 상장 첫날 급등, 바이오·IT 상장 투자 검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JRlBXNnhQbDhUTEMxcnJWR0hzeXlWcjJXYXNLclByUS0yZ0V6bnpyckNoVnltSlYxR0xMNnJCb0hnX0tfRkM5aG9JN2tfTFZza0ZZOWRqVlhKaEl2SUNEMUhn?oc=5"
+   },
+   {
+    "title": "사업 재편 속도 낸 韓 대기업…PE들 투자 기회에 '방긋'",
+    "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02145126645680816",
+    "source": "마켓인",
+    "pub_date": "26.12.21",
+    "section": "invest_ma",
+    "so_what": "대기업 사업 재편에 PE 투자 기회 확대, 매각·제휴 검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GX2VjdmFGWjdBNkNvYmVkREdUZFgzODUtcEY2VWs4UUtPVlJmaGwzUkNiQ3kxTkRaSXNGRjljSDc4djd1VmFDaGMxeGlMZnZzN2NxMWJ1bjQ0czBMaDdCUXZXYy11YmxzRUdNRmJoR1JETGs?oc=5"
+   },
+   {
+    "title": "엠디에스코리아, 23일 코스닥 상장…공모가 1만1500원",
+    "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56253",
+    "source": "코리아리포트",
+    "pub_date": "26.12.21",
+    "section": "invest_ma",
+    "so_what": "바이오 기업 코스닥 상장 공모가 정보, 상장 밸류에이션 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02Um9UVDAtLXV2X3RNQUU1eHd5REhRREV2ZUJLcFhPamt5R0VNZWpMTnprZi1fNHFUNHo5Y29yN0pIenJSeGRTQnBRakhEYWJQMm1BWVFxN25MdEtoWXM0VzAzMTNaSmRuWW15TFFtalY?oc=5"
+   },
+   {
+    "title": "‘농슬라’ 대동 회생에…카카오모빌리티·사모펀드·산은도 불똥",
+    "url": "https://stock.mk.co.kr/news/view/1221243",
+    "source": "매일경제 마켓",
+    "pub_date": "26.12.21",
+    "section": "invest_ma",
+    "so_what": "농기계 기업 회생 과정 이해관계자 리스크, 투자 실사 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iZTBtYkZ6N2R3M1p6TUdrVjhNSlVNYjdaYV9ZUDZDdG1tQWdUYTZieTAtaTdiNmJFbEs4T2d4dTk0bVV4U3NIb3lnQnRDb2NZZlE?oc=5"
+   },
+   {
+    "title": "국민이 혁신신약에 바라는 것, '완치' 넘어 '일상 회복'",
+    "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81906",
+    "source": "히트뉴스",
+    "pub_date": "26.12.22",
+    "section": "innovation",
+    "so_what": "혁신신약 환자 가치 변화, 바이오 계열사 개발 방향 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fSU04YVdINFJaMXNoTW5RUkZOc25leHEtR0xSRnhOZnpTaHZZVlJTYUVxaEIzUTlaa3d4emlaR0pHZEdPR29HZFc0TWlBc21QYlpCS3o4SGV3RUNsTWp4Q2swRjNnYW5SNmlF?oc=5"
+   },
+   {
+    "title": "코오롱베니트, 자체 개발 AI 에이전트 결합 지능형 AIoT 서비스 출시",
+    "url": "https://www.thelec.kr/news/articleView.html?idxno=67144",
+    "source": "디일렉",
+    "pub_date": "26.12.21",
+    "section": "innovation",
+    "so_what": "IT 기업 자체 AI 에이전트 결합 서비스 출시, 네트워크/IT 사업 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03cUc5eTkweHJuS0dBb1hfOUxPRjJxTi12QlBfS3hDXy1CejJXVE94dExSdFYtT3A0aUxnTkNpZFJCVTdlQU5hU3VXNTkxa0pIWWRsS3Z3cU1UMTdzYWFvM3RSQ215Zw?oc=5"
+   },
+   {
+    "title": "뉴빌리티, 국내 기업 최초 美 대학 캠퍼스 4곳서 로봇 배달 상용화",
+    "url": "https://icnweb.kr/%EB%89%B4%EB%B9%8C%EB%A6%AC%ED%8B%B0-%EA%B5%AD%EB%82%B4-%EA%B8%B0%EC%97%85-%EC%B5%9C%EC%B4%88-%E7%BE%8E-%EB%8C%80%ED%95%99-%EC%BA%A0%ED%8D%BC%EC%8A%A4-4%EA%B3%B3%EC%84%9C-%EB%A1%9C%EB%B4%87-%EB%B0%B0/",
+    "source": "아이씨엔매거진",
+    "pub_date": "26.12.22",
+    "section": "innovation",
+    "so_what": "로봇 배달 해외 상용화 사례, 신사업 검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPRnJtUzhNbm5UdUdXZzNKUndpZThhRExtdzdtSGUxV0FjY2Nfakd5UVp6YlpfV0Nqc1czNHdJZVZFYXF6OVUxOEdKMEdpTUVIRmRoNWFEcnplcHVIV0ZtcmNUbzBXYUI4cDBCd2ZIU2NBUEN0bDNLQmc5TXlyYlB6c0Ezb2JfalhwcEJROW5BWEVLUTBpTElDVHo1UHRmSTZYczdjQlNkSlRBNkNyR2Z4bHBCeVY0Q21KZHYyUG9DSVlrTmFXY0JuX05EeDNZUXBGSVBxUUtKeDI5QTZZTGhHOFppV1JETTBSZ0dTQS11XzNsZ3Z5UWJPdlZOSjlhSjRMdHhTRFEwdFktMzZPYmZ4WS15LWtfTERfNERsNTctbDRBaW1kMC1kVlQtN1J3NUdYOFVGN3d0VFZfbzZMNUsw?oc=5"
+   },
+   {
+    "title": "정혜경 의원·시민사회단체 “초광역특구법 제정 중단하라”",
+    "url": "https://www.idomin.com/news/articleView.html?idxno=2022766",
+    "source": "경남도민일보",
+    "pub_date": "26.12.21",
+    "section": "innovation",
+    "so_what": "초광역특구법 제정 중단 요구, 규제 환경 변화 모니터링 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRbWJTbzJaTGNWem9HSnRsXzl6TlFBWUlJVF9EMll0ekktZzZva3pQUkc1dnZmakZhVDBjTElHRDI4NmExNWY1ZmxIRUFyUGZCTlZwanBmMkp5WmFBNkNSeWN3Y2plY2JYMUE?oc=5"
+   }
+  ]
+ },
+ {
   "date": "2026-12-21",
   "sent_at": "06:30",
   "news": [
