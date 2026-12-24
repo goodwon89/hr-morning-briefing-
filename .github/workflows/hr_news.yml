@@ -18,6 +18,10 @@ on:
         description: '공휴일·중복 발송 확인을 무시하고 전체 발송'
         type: boolean
         default: false
+      resend_today:
+        description: '오늘 발송분(아카이브 기사 그대로) 전체 재발송 — 새로 수집하지 않음'
+        type: boolean
+        default: false
 
 concurrency:                  # 여러 트리거가 겹쳐도 한 번에 하나씩 실행
   group: morning-briefing
@@ -57,6 +61,7 @@ jobs:
           GITHUB_REPO:       ${{ github.event.repository.name }}
           DRY_RUN:           ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
           FORCE_SEND:        ${{ github.event_name == 'workflow_dispatch' && inputs.force_send }}
+          RESEND_TODAY:      ${{ github.event_name == 'workflow_dispatch' && inputs.resend_today }}
         run: python hr_news.py
 
       - name: 아카이브 커밋

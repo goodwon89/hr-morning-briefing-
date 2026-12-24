@@ -1435,6 +1435,39 @@ def write_step_summary(lines: list) -> None:
 # 메인
 # ──────────────────────────────────────────────────────────────
 
+def resend_today(now: datetime, today_key: str, dry_run: bool) -> None:
+    """오늘 발송분(아카이브)의 기사 그대로 전체 재발송 — 새로 수집하지 않고 아카이브도 바꾸지 않는다."""
+    owner = os.environ.get("GITHUB_OWNER", "")
+    repo  = os.environ.get("GITHUB_REPO", "")
+    entry = next((e for e in reversed(load_recent_entries(now)) if e.get("date") == today_key), None)
+    if not entry or not entry.get("news"):
+        raise RuntimeError(f"{today_key} 발송 기록이 아카이브에 없어 재발송할 수 없습니다.")
+    news_items = entry["news"]
+    day_map = {"Mon": "(Mon)", "Tue": "(Tue)", "Wed": "(Wed)", "Thu": "(Thu)",
+               "Fri": "(Fri)", "Sat": "(Sat)", "Sun": "(Sun)"}
+    today_str = now.strftime("%y.%m.%d") + " " + day_map.get(now.strftime("%a"), "")
+    logo_url  = f"https://raw.githubusercontent.com/{owner}/{repo}/main/logo.png" if owner and repo else ""
+    pages_url = f"https://{owner}.github.io/{repo}" if owner and repo else "#"
+    refresh_weekly_data(now)
+    html_body = build_email_html(news_items, today_str, logo_url, pages_url)
+    text_body = build_email_text(news_items, today_str, pages_url)
+    subject   = f"[Morning Briefing] {today_str} 주요 뉴스 {len(news_items)}선 (재발송)"
+    print(f"\n[재발송] {today_key} 아카이브 기사 {len(news_items)}건")
+    if dry_run:
+        target = [os.environ["GMAIL_USER"]] if os.environ.get("GMAIL_USER") else []
+        if target:
+            send_newsletter("[TEST] " + subject, html_body, text_body, target)
+        print(f"  DRY RUN — 발신 계정에만 테스트 발송 (실제 수신자 {len(resolve_recipients())}명)")
+        return
+    recipients = resolve_recipients()
+    if not recipients:
+        raise RuntimeError("수신자 명단이 비어 있습니다.")
+    send_newsletter(subject, html_body, text_body, recipients)
+    write_step_summary([f"### 🔁 Morning Briefing {today_key} 재발송 완료",
+                        f"- {datetime.now(KST):%H:%M} KST · 수신자 {len(recipients)}명 · 기사 {len(news_items)}건"])
+    print("\n=== 재발송 완료 ===")
+
+
 def run() -> None:
     global ISSUE_DATE
     dry_run, force = env_flag("DRY_RUN"), env_flag("FORCE_SEND")
@@ -1446,6 +1479,10 @@ def run() -> None:
     print(f"  인재경영실 Morning Briefing  |  {today_key}  |  "
           f"{'DRY RUN' if dry_run else 'LIVE'}{' / FORCE' if force else ''}")
     print("=" * 50)
+
+    if env_flag("RESEND_TODAY"):
+        resend_today(now, today_key, dry_run)
+        return
 
     # 0. 발송일·중복 발송 확인
     reason = skip_reason(now)
