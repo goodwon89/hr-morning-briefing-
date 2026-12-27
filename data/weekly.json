@@ -1,5 +1,5 @@
 {
-  "week_label": "12.21~12.25",
+  "week_label": "12.28~01.01",
   "enabled": true,
   "metrics": [
     {
@@ -72,27 +72,27 @@
       "_kosis": true
     },
     {
-      "title": "전공의 통상시급 실태 조사",
-      "org": "의약뉴스",
-      "desc": "전공의 통상시급 평균 1만 2716원, 비수도권 절반은 최저임금 110% 미만으로 나타나",
-      "url": "https://www.newsmp.com/news/articleView.html?idxno=259985",
-      "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hY0s1ME1ZS0Jza2RvRHlELWQyYjc1R2t1eVB5UTMydzIwdFplNC1EeGR4OUF2WUh2NW1pdVBSclRWUW1JNzVYRjM0VW9vTEFKY3E4QmZkZ1FmV0U2UDUyeEgyNGptd3Zq?oc=5"
-    },
-    {
-      "title": "AI 경제지수 보고서",
-      "org": "앤트로픽",
-      "desc": "AI는 노동생산성은 높였으나 고용·임금에는 아직 뚜렷한 영향이 없다고 분석",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43244",
-      "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hY1lwLU1nU2pBRnFxd2I3NHgyY2g4V0hmUms3czZaTDVYWTNRWHM2eEVXdDRrUlNPSUtrMXpUd01PYjdFTzBGVmk0VV9JdlF2X2dNMHZmZTRiOWNzV1pDazlzeFFoVFU?oc=5"
-    },
-    {
-      "title": "주한외국기업 내년 임금인상률 전망",
+      "title": "기업 노사관계 전망 조사",
       "org": "<UNKNOWN>",
-      "desc": "주한외국기업 내년 임금인상률 3.6%로 둔화 전망, 올해는 3.9%",
-      "url": "http://www.signalnews.co.kr/2569900",
-      "gnews": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtSWJ3ZkdWYkJkODJMVmtBd095bnB3T0hNVktETVZEbkYxNU1MNk9hc215bUktYVUtbmVvV1hLbVB0NDhobV9hd1JnTQ?oc=5"
+      "desc": "기업 74%가 내년 노사관계가 올해보다 불안하다고 응답, 10년 내 최고치",
+      "url": "https://www.etnews.com/20261221000342",
+      "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBUdXlXS3dwYXVnYng1WFpBeVQwVjctR1lzaWN6cXFoN0pwRlBROUhJS0VBNGJDdktudUtEQ0tvYnJMSGFoTXptbFU4cHQ4UQ?oc=5"
+    },
+    {
+      "title": "AI시대 신입 필요 역량 조사",
+      "org": "사람인",
+      "desc": "AI시대 신입에 필요한 역량 1위는 소통·협업으로 나타남",
+      "url": "https://www.yna.co.kr/view/AKR20261221024300003",
+      "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NNVBUYzQ5czkxVUw2M0NEcnMwUVJFOE1fMndOWXhybnBpVzAtcHBrNHFjY3BrVGZZWWV3MDZTOGtnZEdQMWhIdXE2eXpnRm53ZHpaaUZoeWpkZ2PSAWBBVV95cUxNYUtQT1pBZlQ1NmNSZjV5c1BsbVgxMWR0bGVRYVU1WHhKQ005WGRHZkRfQ015ZzJkc19DaTNfUUF4WFo3UGVqMF9CWExGRklCb0VqRDNzMU5LMnhYcm9aeEM?oc=5"
+    },
+    {
+      "title": "AI 전환기의 노동시장 분석",
+      "org": "<UNKNOWN>",
+      "desc": "AI 전환기에 전체 고용은 늘었으나 청년층 고용은 감소",
+      "url": "https://kidd.co.kr/news/248611",
+      "gnews": "https://news.google.com/rss/articles/CBMiREFVX3lxTE01cmNEazJ6NG80MTA1c2MwbTZYUGNNZ0VMYUZIQkdJbVpMRXNsUEV3bUJhZG5EdlIwOENxQTNqc2hZUnls?oc=5"
     }
   ],
   "_guide": "매월 고용동향 발표 후 수정 → main에 push. enabled=false면 섹션 숨김. trend: up|down|neutral",
-  "reports_week": "2026-12-21"
+  "reports_week": "2026-12-28"
 }
