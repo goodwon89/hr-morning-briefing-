@@ -1,5 +1,209 @@
 [
  {
+  "date": "2026-12-29",
+  "sent_at": "06:30",
+  "news": [
+   {
+    "title": "지난해 희망퇴직 2470명…퇴직금 부담",
+    "url": "https://www.jabon.co.kr/news/articleView.html?idxno=10548",
+    "source": "자본시장뉴스",
+    "pub_date": "26.12.28",
+    "section": "hr",
+    "so_what": "희망퇴직 규모·퇴직금 부담 점검 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9EYUNaTWlDRXhSLTBTbVgyX2U5RVFOUTlDSHBSM0RhWmdvcWhuUWVNU0phVHhkU2pHU1BjQ1lmVTN2Vk1BeUl2S19idERHUU1qMGtjSFFSbXU1MnZuTEluMFZ4ZVlueGNC?oc=5"
+   },
+   {
+    "title": "대기업 내년 R&D 채용 축소 전망…'AI 인력 대체' IT서 가속",
+    "url": "https://stock.mk.co.kr/news/view/1224498",
+    "source": "매일경제 마켓",
+    "pub_date": "26.12.28",
+    "section": "hr",
+    "so_what": "AI 대체에 따른 R&D 채용 계획 재검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rYXI5Q054MTRNRDRBOTZuZEdUOWhKY0VPN0VVcEpSMm1nWTZ4UnFQeXdyRDh2cnE0ZWhyQm0wUXZiRVVobko0ZjV4RExDX3FjM0E?oc=5"
+   },
+   {
+    "title": "산기협 \"새해 기업 R&D 투자 5년만에 증가세 전환…대기업은 감소세\"",
+    "url": "https://www.dongascience.com/ko/news/81615",
+    "source": "DongA Science",
+    "pub_date": "26.12.28",
+    "section": "hr",
+    "so_what": "대기업 R&D 투자 감소세, 그룹 인력 계획 반영 필요",
+    "gnews": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CdDF2QVNrcThFVzhqcUR5WS1hUnRVaUZqZWZ5ZFBNZlB4VmdWSmxaU3k2M2FMRlk3YXdhaWVZVG12S3E5ZWR3Zm1ZYUJHbWdCUllvaA?oc=5"
+   },
+   {
+    "title": "시험 끝나도 부정행위 추적…인사처, 공직 채용 관리 강화",
+    "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261228010011067",
+    "source": "아시아투데이",
+    "pub_date": "26.12.28",
+    "section": "hr",
+    "so_what": "공직 채용 부정행위 관리 강화, 채용 검증 절차 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03UnVwSmVPNFJPV2tNdGNwNEtfVnNFR3F1cDFLeUJlSFhieGt1UWs1cm1HZy0xN0UteHNWYXNIZVNfZlpfdlkxanRLNVpMSWVPeWNndEFOVWJQYTV6dUV3NGNuN0dCbWp0eFFkNmJR?oc=5"
+   },
+   {
+    "title": "녹십자, 성과급 자사주 오너일가로 몰아줘...지배력 확대수단 변질",
+    "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17931",
+    "source": "ESG경제",
+    "pub_date": "26.12.28",
+    "section": "hr",
+    "so_what": "성과급 자사주 배분 구조의 지배력 논란 리스크 점검",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FSWdla1NvTGVWWGkzZTVsX2VxYm9ULTdFMFdQb2xGVXI3MnF2djVJdEtDRmxOdXhPUGt1NERkTm5vaTV4YW1VVHJSRG5wYkVEZmU0RlVGUGgxYW91Mi1CSzJ3MGZwSEZLdEJFaA?oc=5"
+   },
+   {
+    "title": "해외법인 없이 90개국 이상 인력 고용…HR 아웃소싱의 새 시장 ‘글로벌 고용대행(EOR)’",
+    "url": "https://www.outsourcing.co.kr/news/articleView.html?idxno=204706",
+    "source": "아웃소싱타임스",
+    "pub_date": "26.12.29",
+    "section": "hr",
+    "so_what": "해외법인 없이 글로벌 채용하는 EOR 모델 검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fR3pHVEJVcU5jenlINVQzNWtlLXFfalB4eGJyNjhfTXRXTUNpQTk4RnN5NTA2MkdyMDZGZ2trX0dwMUtIN2pSVEVCeHlWRVRmcWJGRGRrZ1N1R01ISlFWMFdqYlBWLWhoYThlUnFyVlBFQQ?oc=5"
+   },
+   {
+    "title": "삼성SDS, 그룹 의존 낮추고 외부 AX 시장 공략…사업구조 다변화",
+    "url": "https://www.press9.kr/news/articleView.html?idxno=91094",
+    "source": "PRESS9",
+    "pub_date": "26.12.29",
+    "section": "ai_tech",
+    "so_what": "그룹 의존 낮추는 외부 AX 시장 확장 사례로 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aMXBnOVZkZjRwX0gydGRiMFlUcENKcDJfNThIN0prdHJkeVpsOVU4UjJMTHpGMDhwbF9TOEVENjc3NDdXMHNLVDFEOG9aLTltMUdBRmtOc0V3TU14RENaWmFwcHp2UQ?oc=5"
+   },
+   {
+    "title": "“인력난 돌파구” 조선업계 파고든 피지컬 AI, 생산성 혁신은 휴머노이드보다 산업용 로봇이 앞선다",
+    "url": "https://kr.economy.ac/news/2026/12/202612291237",
+    "source": "The Economy Korea",
+    "pub_date": "26.12.29",
+    "section": "ai_tech",
+    "so_what": "제조 현장 생산성 투자는 산업용 로봇 중심 검토 필요",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UWlBDUTNEd3JaOEhqdEUtZEI5M1BJLUtTemhYQV9Yd01CYW1JbnRYT1VFNHYtam5DMm4wWTdpbHB1UnA4S3A0N3lvTm9hOW1URUZudXViZzJyakU?oc=5"
+   },
+   {
+    "title": "카카오클라우드도 해킹 피해…관리자 계정 탈취·개인정보 유출",
+    "url": "https://zdnet.co.kr/view/?no=20261228181612",
+    "source": "지디넷코리아",
+    "pub_date": "26.12.28",
+    "section": "ai_tech",
+    "so_what": "관리자 계정 보안 점검 및 개인정보 유출 대응 필요",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02ZlNfajRzYXNqb1V5bEZTandhSFJmaUNmdlhfSGJzVUJsQXlrcHVCX2sxeHZ4Mk5vZUJmd3ZGUVlZT0ZOVTFINnY3WXJnOHNuazZjZlh3?oc=5"
+   },
+   {
+    "title": "컴투스홀딩스, AI·클라우드로 새 승부수…자회사 컴투스플랫폼 수익성 ‘쑥’",
+    "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=771357",
+    "source": "소비자가 만드는 신문",
+    "pub_date": "26.12.29",
+    "section": "ai_tech",
+    "so_what": "AI·클라우드 자회사 수익성 개선 사례, 계열사 전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MVHFpMFlpVm14TWdFRUJfNzZMdDVmQ1k4MGY0SmM5WGxGTVQxMHk3cHdLUzNZekhGRUJoTTZjUE9LeGY1LUlqcUFkR0ozc01Oa1FwWk5ydkFEQkdHMGRNWW9ibkt2OWJzSVlLOFYyZ2x5VG8?oc=5"
+   },
+   {
+    "title": "美 관세 환급길 넓어졌는데…수출 중소 절반은 신청도 안했다",
+    "url": "https://www.mk.co.kr/news/society/12244085",
+    "source": "매일경제",
+    "pub_date": "26.12.28",
+    "section": "macro_industry",
+    "so_what": "관세 환급 제도 활용 여부 점검 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4ZGxtWEJqYlNXZDEwZG9LbkxGdThZLUI1T2xUTmNZY280T21haEwxVW81Q3ZmTktNZGR3aHotWDFBN0Q2dF8xMV9DYWdfTld4UmFMbQ?oc=5"
+   },
+   {
+    "title": "부동산 PF 대출 줄고 채무보증은 2010년 이후 최대",
+    "url": "https://www.facton.co.kr/news/articleView.html?idxno=3090",
+    "source": "팩트공감",
+    "pub_date": "26.12.28",
+    "section": "macro_industry",
+    "so_what": "부동산 PF 채무보증 확대, 금융 계열사 리스크 점검 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iVVpuMVZLSkZIU0R0VFMzQk00NXk1OGNBRUJEQmxEbThkQ3I2a2NkeXNGRy1JMHBubU83UVdkVG51S1VUc1FyV0xlYXdYRlpuNEtvdk96STN2aUZZUVN1WmxqLURCN0Ro?oc=5"
+   },
+   {
+    "title": "내년 집값 엇갈린 전망…건산연 3% 상승 vs 주산연 0.7% 하락",
+    "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261228010010837",
+    "source": "아시아투데이",
+    "pub_date": "26.12.28",
+    "section": "macro_industry",
+    "so_what": "내년 집값 전망 엇갈려 부동산 투자 판단 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fUktGV2ctbTFoOENVaGNjeWsyeDlPZVlBSm05TjhqVE5UTm9BODJYY2pGVzJXZk5ZQWM3NFg1R1NaMG40T1ZXN2pZd21OS1hZc0lnUm9hQnpLdExPX1o4TWxBa3c4Q25kRWxrNHZ3?oc=5"
+   },
+   {
+    "title": "'화장품·반도체' 업고 수출 신기록…'중고차'는 발목",
+    "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099259",
+    "source": "신아일보",
+    "pub_date": "26.12.29",
+    "section": "macro_industry",
+    "so_what": "반도체·화장품 수출 호조, 수출 업황 판단 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xOXZhV1dnSmk2MVN6cnlkdWFoQWJPTGdNSzQ0NWRyblZMdklEWmxxbzB6NGVyU1JCNFpkdU9BYkN6b01McC1nSFl3R3FhdjZGSmtfdXBxb1JPOVpmTGtxUXpHTWxuREltQlMyUnlkV0E?oc=5"
+   },
+   {
+    "title": "① 길어지는 상장예비심사…증시 입성 내년으로",
+    "url": "https://www.topdaily.kr/articles/113655",
+    "source": "톱데일리",
+    "pub_date": "26.12.28",
+    "section": "invest_ma",
+    "so_what": "상장예비심사 지연, 상장 일정 계획 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5yMnRuS1dYdTlsSWlQZjM1cGl1b1RycjVsS3FDdVUwdnJyLVkwWl8yZmhzYl92WURSWEp1WTA3NnFYbHI4X2ZsTnQ2dDg2cElu?oc=5"
+   },
+   {
+    "title": "\"K뷰티 인수했던 사모펀드, 투자금 회수 부담 커질듯\"",
+    "url": "https://www.junggi.co.kr/news/articleView.html?idxno=39066",
+    "source": "중기이코노미",
+    "pub_date": "26.12.28",
+    "section": "invest_ma",
+    "so_what": "사모펀드 투자회수 압박, 인수 매각 구조 점검 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HalJEVTk3dVJBMlhSRFNjbUZwOVBSNmIzY05YTGRtNExPSGY4dEpISVYwSmVoRTNkYlZxVmM4dEhzcmZMVGFkR1Y4TlpMSGpyaUVvak9xcVh3UVVDV0xXejR6X0RHc2V5THc?oc=5"
+   },
+   {
+    "title": "국내 농기계 1위 '대동' ··· 인수합병 기대와 우려 교차",
+    "url": "https://www.datasom.co.kr/news/articleView.html?idxno=211466",
+    "source": "데이터솜",
+    "pub_date": "26.12.28",
+    "section": "invest_ma",
+    "so_what": "농기계 1위 인수합병 기대·우려, M&A 검토 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1RnIwTFc0LTBRWVBNT090S1l0X1pLQzRVS2RPTkl3OS1Dbk9DMkVsY1NHS19NeHUtcXlRdmpVb3haRDV5bkRJRFlWdVFyQzhuUkhNOE9fdW5TSE0yV0t4dzRFeV9KOFhtYUYzUdIBcEFVX3lxTFB4SEprdVAxSWFxR251VlE3N2VOcGFpeDRIaHFDODViaU56YW9PSVNlRkdOU3lRakRvVHhlQTdpcktodzg1QV9HaUVqV1VDamdINUhjTGlPWEpUeXFQS2pzZktzYTMzMlNSN3J6Z3NkOU4?oc=5"
+   },
+   {
+    "title": "사모펀드의 더피플라이프 인수, 이대로 괜찮은가",
+    "url": "https://www.sjnews.co.kr/news/articleView.html?idxno=76123",
+    "source": "상조장례뉴스",
+    "pub_date": "26.12.28",
+    "section": "invest_ma",
+    "so_what": "사모펀드 인수 사례, 투자 후 사후 관리 리스크 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16QXh5TnZNbUFaZ2t5V0xPS0RxUFlucE9aWG5DSWZmRlJwbWx2VHJDZ05RVks2M3Vpa053M0ZKdzhjYmVJOTVtd1l3VlhyZWtNdVpVdkxCZlRmekNCV1p2QkN4SnNqNGYyanc?oc=5"
+   },
+   {
+    "title": "노연홍 제약바이오협회장 “약가제도 개편 우려…어려울수록 연구개발·투자 매진해야”",
+    "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633913",
+    "source": "메디컬투데이",
+    "pub_date": "26.12.28",
+    "section": "innovation",
+    "so_what": "약가제도 개편 우려, 바이오 R&D 투자 계획 점검 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qS0Z4SVRrQWViZkRUQzZMLXZEbllockRoNkJaR1JzM3k3T2hQa25DMGI2QjQ0Nk5FQnAtekIzMEluenF6dkNHQjBUX0xGNF80bEZTdXBISzNwaFh0T3ZGS0thQjc1VS1pSUZrcA?oc=5"
+   },
+   {
+    "title": "의료기기 해외 진출, 제품보다 시장부터 이해해야",
+    "url": "https://www.rapportian.com/news/articleView.html?idxno=244111",
+    "source": "라포르시안",
+    "pub_date": "26.12.28",
+    "section": "innovation",
+    "so_what": "해외 진출 시 시장 이해 우선, 바이오·의료기기 전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BM1R4LTZHTjBMNjNqVjFNQy1oZ1JKQ3NibU5QMWZ6S04tMi1Iem9DdGxDREthdDB5OEUxaE9NMkdEOVNnWjZ2d092OW5LTUZkRUk3M2FuOGNHVEQ5Q2lSZW0xWlBvbWJ0QzBadEZR?oc=5"
+   },
+   {
+    "title": "경과원, 바이오 AI산업 대전환 청사진 마련…4대 전략·10대 과제 제시",
+    "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045439",
+    "source": "기호일보",
+    "pub_date": "26.12.28",
+    "section": "innovation",
+    "so_what": "바이오 AI 전략 방향, 바이오 계열사 과제 설정 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uYnIxZ28ycHRjM3I5emZxWWRGbm1DV0RaNlliWFdMY3oxOXNtVTFtWTVERGM5RDVvVFBodTZtM1VJVVZmSG5qVk9kNjFRUFk0c2ZULVF2SlpRb0xJNGZURE5rb04wNlFwY2FKSmZPUQ?oc=5"
+   },
+   {
+    "title": "AI가 바꾼 플랫폼 권력···수익모델 재편",
+    "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898650",
+    "source": "한스경제",
+    "pub_date": "26.12.28",
+    "section": "innovation",
+    "so_what": "AI 플랫폼 수익모델 재편, 디지털 사업 전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2bkZER0ZiZEZfYVJneFJ4bThJV1hwTXA3OVluWTFEeVNBNWlZYU1QUW11a2NvSkhBbTlXdWhnWjAtSk8wSERwcnZGSWZVOGE3UkNUejdITldlcUwtU2tSWlBfZEcwbERQTzk40gFvQVVfeXFMUDVFNWVUbG0yb3J3SlNhWkgzUkFOZ2R1YVExc3lqek9wYm91WHZYY2p3SldOYnlOZHM1RkU5bS1MZE9YWFhyZGM3c0IzY1FOT2M5X0tsNHZSRGNSNUpsaVFxUXBrTTB3RUNUS19Fbkhv?oc=5"
+   }
+  ]
+ },
+ {
   "date": "2026-12-28",
   "sent_at": "06:30",
   "news": [
