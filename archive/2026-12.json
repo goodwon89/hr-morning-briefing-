@@ -1,5 +1,208 @@
 [
  {
+  "date": "2026-12-31",
+  "sent_at": "08:34",
+  "news": [
+   {
+    "title": "청년은 ‘일자리 눈물’...기업 상용직 채용 4년 새 32.4% 급감",
+    "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17966",
+    "source": "ESG경제",
+    "pub_date": "26.12.30",
+    "section": "hr",
+    "so_what": "청년 상용직 채용 급감, 신규 채용 계획 점검 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjUG9tV0dtZVRnYjRrRlpwTWY2cUdZMmRGUFVGR2U4dmxFZFBhZ2F5ZW02Ukh0c29HWnlHaXAxRHFyVTBLcDlZRkVSc2JuZXR3Tmt0Sk5faHhKeFF2dTZxdXY3VncyNzZEcmJvOA?oc=5"
+   },
+   {
+    "title": "“채용·인사평가 AI에만 맡겨선 안 돼”…일터 인공지능 윤리원칙 발표",
+    "url": "https://www.khan.co.kr/article/202612301411001/amp",
+    "source": "경향신문",
+    "pub_date": "26.12.30",
+    "section": "hr",
+    "so_what": "AI 채용·평가 활용 시 윤리 기준 정비 필요성 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiNi1QVWN6WEtZa3oyclkzdXVRQ3RnNWtVLVc5QTk5czFJNkxtd1ZFdWVDYmNEdGc5VnAwUHZuejdrM3pZbHQyalNWdHRtcGQtbjhlSFRSWUJfdTFTOUs40gFfQVVfeXFMUGI2LVBVY3pYS1lrejJyWTN1dVFDdGc1a1UtVzlBOTlzMUk2TG13VkV1ZUNiY0R0ZzlWcDBQdm56N2szellsdDJqU1Z0dG1wZC1uOGVIVFJZQl91MVM5Szg?oc=5"
+   },
+   {
+    "title": "삼성바이오 노사 임단협 타결…1년 파업 갈등 일단락",
+    "url": "https://www.sentv.co.kr/article/view/sentv202612300099",
+    "source": "서울경제TV",
+    "pub_date": "26.12.30",
+    "section": "hr",
+    "so_what": "바이오 계열 임단협 타결 사례, 노사 협상 벤치마크 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SWDNrSDhheUpxdjlhWi1ySE42akFRUmF1czJmMlkyZ1pabDh0d3hkWnVva2RSeDZ0VkN5UDFOYkgtVnJtREsxU2d2M3lVTlkybFAyQnQtWjUxRW1BVWtlM3NMb2o?oc=5"
+   },
+   {
+    "title": "\"주식 계좌 박살 나니 회식도 복지\"…회식 거부하던 MZ직장인의 변심",
+    "url": "https://www.mt.co.kr/society/2026/12/30/2026123017131819513",
+    "source": "머니투데이",
+    "pub_date": "26.12.30",
+    "section": "hr",
+    "so_what": "MZ 직원 복지 선호 변화, 회식 대체 복지 설계 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BS1lBUlhMUzlzZzYzZVNGLW5odHdnazZNS3dfSlZsOXUwa0NmZG4tUW93X2NwR0FVMjNBZ3kwbEVBRmFJUzVFQlUwZVcxWjFLWktPeXlyM29EUHVEckgzYzNQWUF0NEszNFFj0gFwQVVfeXFMT2RKQlgzVGJhQkVvbEdqVW9naEhfMTRIdWhnd2pEM003MkxIMDc1eHpzZVpzQ0JQVEJHR3RxRWVVVHZZRkE2TXFzRGppeXE0dkpvbUhxeTRacTNpU3J1ZW1MbjFlczEwOWk4TEZnSUd0dA?oc=5"
+   },
+   {
+    "title": "'재택근무보다 출근이 낫다'…직장인 홀린 '특급 사무실'",
+    "url": "https://www.hankyung.com/article/202612300220i",
+    "source": "한국경제",
+    "pub_date": "26.12.30",
+    "section": "hr",
+    "so_what": "출근 선호 확산, 사무환경 투자 판단 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10QndwYTh3NkY3TlhObkozeHQ2MnJBWHhrLVZFbDg0akxwQ0UydWlUcU5wLTVMenlFd190SDdzQVhTbXdPVHlQcC0yVTFmdGViMVB1bWVCdWx3Zw?oc=5"
+   },
+   {
+    "title": "AI가 낮춘 일의 문턱, 임금 격차도 좁아질까",
+    "url": "https://www.dginclusion.com/news/1776",
+    "source": "디지털포용뉴스",
+    "pub_date": "26.12.31",
+    "section": "hr",
+    "so_what": "AI 확산에 따른 일자리 접근성·임금격차 변화 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1WMjdHQW9pM2FDUFR5QXZrUjQyb3F5eWx3cjFCUlNQbnl4RkV3OTZWV2tyV2prRm5xU3lYbzJtWE9xWlJocFVVVlJzS25tQQ?oc=5"
+   },
+   {
+    "title": "포스코DX-더존비즈온, 피지컬 AI·ERP 결합해 제조 AX 박차",
+    "url": "https://zdnet.co.kr/view/?no=20261230224019",
+    "source": "지디넷코리아",
+    "pub_date": "26.12.30",
+    "section": "ai_tech",
+    "so_what": "ERP·피지컬 AI 결합 사례, 그룹 IT 계열사 협업 모델 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlbER0ZHExbjhZYkc2bkhkSFFmM0tFV29UUUdyUGRacmYyTVBqaWI5VU1WTEdScjFramtFOTVBSV85Zm82NmpsWjRFMVRUbVFkRmhCN0dn?oc=5"
+   },
+   {
+    "title": "삼성전자, 직원 업무 대신하는 AI 첫 도입…DX부문에 적용",
+    "url": "https://www.ngetnews.com/news/articleView.html?idxno=557562",
+    "source": "뉴스저널리즘",
+    "pub_date": "26.12.30",
+    "section": "ai_tech",
+    "so_what": "삼성전자 내부 업무 AI 도입, 사내 AI 도입 범위 설정 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDNllPWk81S2hKcTlFNzVOb0tUNGlTRTRsM0Z5TTlSekpzSEN5OXBRUlZ3NEh3a1dyVDdPc2tnT0tjVTQxdFhieFRnQUF0dFpqWVlXWC0xM0N5UnFpTjBPNjZCMzBRNVRFYVdN?oc=5"
+   },
+   {
+    "title": "빅테크 AI 인프라 투자 확대 ··· 클라우드 성장 속 투자 회수 시험대",
+    "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301763",
+    "source": "데이터넷",
+    "pub_date": "26.12.30",
+    "section": "ai_tech",
+    "so_what": "빅테크 AI 인프라 투자 회수 우려, IT 투자 규모 판단 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WWUVxaUVFR3dPX3hLYTBOd3FxMFJRVlRrNmJBSUFBVWNIeHBkUHFBZXE1M1c4cFZKdElsbzFkWVBCVjl3NlVPM0dnSHhYS1hzbzRldHFfSEM0c1NCRVo1SHBFM1hLY0R2MTJndw?oc=5"
+   },
+   {
+    "title": "건설 자동화·로봇…콘테크에 2.4조 몰렸다",
+    "url": "https://m.dnews.co.kr/m_home/view.jsp?idxno=202612301021041920295",
+    "source": "대한경제",
+    "pub_date": "26.12.31",
+    "section": "ai_tech",
+    "so_what": "콘테크 투자 2.4조 규모, 건설 IT 신규 투자 기회 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NOTFZYlpmMVR5ZDEzRkxyWUxGSm9ldGFHRmY5LWdTenljNFBCYndHRXVxRV85V2VRVnpLek9rVEJ1T2ZsUlFEMllxV2RlRHNUSTFnN2o1TlRKZkh0Y0tBTEdGODk3T0gwT2xmUURmanVNYkk?oc=5"
+   },
+   {
+    "title": "12월 소비자물가 2.9%↑·예상치 상회…근원물가 3.0% 상승",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1IZWphUnF3N0dxZVN4VEN1aXFRVmRkMkNrY2pxS3gtT3ozREczMFZEaUtoeEp1THhhNGNvaEZmUE0tTkRYajhrNGxJRldidnI3TEdBeU1SNExRczVvbUlDOWhVT0NxOVlzZ2RXcU1zbEo3dw?oc=5",
+    "source": "KB Think",
+    "pub_date": "26.12.31",
+    "section": "macro_industry",
+    "so_what": "근원물가 3.0% 상승, 임금·비용 인상 계획 반영 시 참고"
+   },
+   {
+    "title": "AI가 바꾼 K반도체…HBM 주도권·역대급 실적에 수출 견인",
+    "url": "https://www.press9.kr/news/articleView.html?idxno=91185",
+    "source": "PRESS9",
+    "pub_date": "26.12.31",
+    "section": "macro_industry",
+    "so_what": "HBM 중심 반도체 실적 호조, 반도체 관련 투자 흐름 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OWlJZZkIxSEFTZFg1RGg4bnVMd3RybHFuMk94TldEVjJENGU2a3o0dkhvRUJBTEVEOV9EZWxIV3h0QTM3bjUzYk9PS0ZQRnBieUY4VU82QURSUDZFNWFmZlpDTEtvdw?oc=5"
+   },
+   {
+    "title": "트럼프 뿌리친 연준…내년 금리 전망은?",
+    "url": "https://biz.sbs.co.kr/article/20000356001",
+    "source": "SBS Biz",
+    "pub_date": "26.12.31",
+    "section": "macro_industry",
+    "so_what": "연준 금리 전망, 차입·금융 조달 비용 점검 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zcjM0WkVRby02RlU5SWVUcWJ2ZGVsd1JmeGRjeTBWRFI0TFFUdXhONmVCdGRpTXV1aGhzRjA0WU9BZVJRVV9kN3lVWldpWXdydnRj0gFYQVVfeXFMTWNTTjRveWRpNEwyMWx4SmQweHhPbjRIeEFaNFJRTktGYThxMXlPalRubFo3bWxQUXZTV1o0aEFQTzl2TVlOblVSV0puRjVYN0ZHbGxFdUxhVQ?oc=5"
+   },
+   {
+    "title": "안전자금 5조원 몰린 파킹형 ETF…뜯어보니 부동산 PF",
+    "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1735458",
+    "source": "www.ebn.co.kr",
+    "pub_date": "26.12.30",
+    "section": "macro_industry",
+    "so_what": "파킹형 ETF 자금의 PF 쏠림, 부동산 리스크 노출 점검 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GUmFnNnRYbjUtb0tNc3VGTzJ0UHNHRklTNHZBX0RoYU5GeUZPd292WVRYVWtvMTU1QnpxcUdsZ1VFNTFZbTdTckZxcmxvZHc0OXliSXE0bk1kQU1BdnBaaFJ3NGxoU3Q0?oc=5"
+   },
+   {
+    "title": "기술이전 성공해도 IPO는 불발…바이오 벤처 ‘돈줄’ 막혔다",
+    "url": "https://www.biotimes.co.kr/news/articleView.html?idxno=37365",
+    "source": "바이오타임즈",
+    "pub_date": "26.12.30",
+    "section": "invest_ma",
+    "so_what": "바이오 벤처 IPO 막힘, 바이오 계열 투자 회수 전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCUEhDbTRMa1Jxd1NoQ3ZST3gwQUFQLTlOVkFjQng1Y1VCbk1rWjlHd3ZMVFZMSm9CMzhoT2hqaFk5bTZOQ2ZiZjNrc0g2YmNLRUpERl85Sm9xYXB1bFpvbmQ4cmxUSmQyYUhRUQ?oc=5"
+   },
+   {
+    "title": "글로벌은 '메가딜의 해'…삼성·SK에 쏠린 한국의 2026년",
+    "url": "https://www.investchosun.com/site/data/html_dir/2026/12/30/2026123080097.html",
+    "source": "인베스트조선",
+    "pub_date": "26.12.30",
+    "section": "invest_ma",
+    "so_what": "삼성·SK 중심 메가딜 집중, 국내 대형 M&A 동향 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSWRvVklPWWRUYzJPNFNjUm9QLU9hQmJIbFFuZ0FZaHM2Q1FpODU4RW0xUmFBQ3NOV3FSRjVjT3c4X3V5V2ROekNPOFBRSWxyUEtxMzFQWE5pZWkxX1hkM2ZrbDhDcDlGRHNvRzNjYWZxWFZoWEp3dnBMMm5mOVRJOVdTOA?oc=5"
+   },
+   {
+    "title": "사업 재편이 바꾼 유럽 M&A 지형…내년에도 카브아웃 큰 장",
+    "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=05992566645683768",
+    "source": "마켓인",
+    "pub_date": "26.12.30",
+    "section": "invest_ma",
+    "so_what": "유럽 카브아웃 확대, 사업 재편형 M&A 검토 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00YlBnX1liQnhBNlFmTDU5RTZPSFF5Z3pKYTRrRi1PM21leFRwT3B4UmNLbEdnRHoyd3g3ZEFvUmNucklrbU1KalBQWjFaNUFNOWJKMnVNTXZQV0xoSXdYQkVaV1FIY1lPemJ1OXNiMGhDcjg?oc=5"
+   },
+   {
+    "title": "“해외투자·현지법인 운영자금 지원”…기업은행, 신보와 2000억원 규모 금융지원",
+    "url": "https://www.ddaily.co.kr/page/view/2026123016164817385",
+    "source": "디지털데일리",
+    "pub_date": "26.12.30",
+    "section": "invest_ma",
+    "so_what": "해외현지법인 운영자금 지원 제도, 해외 투자 자금 조달 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9STHZhZ0hsQWt1UFV4VzBLSnBpV1pDTTF5eEFNMkdFWFducTd3T0pKYUl4ZWxKUk5JVVFyVmhkbGk3dkxZeFRSZWNzaGw2eDBRTUdiUjMzdDJ0VUE2N1NvME1WbjQ?oc=5"
+   },
+   {
+    "title": "美 바이오시밀러 규제완화 3법 시행…개발·시장 진입 장벽 낮아진다",
+    "url": "https://www.thebionews.net/news/articleView.html?idxno=31911",
+    "source": "더바이오",
+    "pub_date": "26.12.30",
+    "section": "innovation",
+    "so_what": "미국 바이오시밀러 규제 완화, 바이오 파이프라인 전략 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pTXRFaGYtNlNQVUpBN3NVcV9RZFJJYndKM2JXcUZydy01UTlKa0ZMcnYyalV6TWhaV2JCM2ctQzBNM3JMam5XSkdNZTN4UUdra1BWZU0yTzNGZTJhYWFxZ2VmMVdQNndYRDZaM9IBcEFVX3lxTE1rdXZHWnlaZHo4M1A0b0VBaVJMckc4VmZ2d0I5WnRBdHMybG1aVzA0ZTdLeGl6aEV4TkpNQTh0bzdNSnBUa056Qy1oUVlMSWx2R2laZDJXZnN4RDczSzhVaXZuSEwtZUpxOHVxb1hYLVY?oc=5"
+   },
+   {
+    "title": "약값 낮추는 美, 혁신신약 우대하는 中…K바이오 기술수출 시험대",
+    "url": "https://www.etnews.com/20261230000281",
+    "source": "전자신문",
+    "pub_date": "26.12.30",
+    "section": "innovation",
+    "so_what": "약가 정책 차이, K바이오 기술수출 전략 수립 시 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11ZENWUjhLU1Q4R3BPSWN1aGJVa1N2aTU0ZzVFdnV5Zjg3MlUxeU1JUzJKNllTYzFNeldzT1NqV3NxeEdzMXg2TkhETnl6QQ?oc=5"
+   },
+   {
+    "title": "딥테크 사업화 이끌 민간 연구개발 거점 육성…과기정통부, 우수 기업부설연구소 30곳 지정",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43495",
+    "source": "인공지능신문",
+    "pub_date": "26.12.30",
+    "section": "innovation",
+    "so_what": "기업부설연구소 지정 확대, 계열사 R&D 조직 설계 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rVXJIVUpxOFZNOEpLT1dXdHBhSE5CU1lfbjcwMDR1dmY5UGVfRlFqTTViWFVtYmlfd3owN3JKbW1EanB6ckRFV2VtV0N2VEk4RkpJTUlBRENNWG5hUmJUUU0tQlJPd1U?oc=5"
+   },
+   {
+    "title": "신한은행, 해외 진출 스타트업에 213억원 금융지원",
+    "url": "https://www.mediaus.co.kr/news/articleView.html?idxno=319873",
+    "source": "미디어스",
+    "pub_date": "26.12.30",
+    "section": "innovation",
+    "so_what": "해외 진출 스타트업 금융지원 확대, 그룹 투자 연계 참고",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13MUdaa3BELUZSdmlzNVd5QXJzUE1zcVpSYjF4b01kSFp4ZVBCNEJFT2F3b3RKY0VFU1hrWUROOTBFTUMzTUwxV3JEWmhvWS1jLUhwV2pjT1VxSHBDckJoanl1ZmhNSkJpN2JQctIBcEFVX3lxTE96V2NXYTRaOFRCRHNHZGNtM1pkUFhBSHhyN0pNUm51cHhKX0pIcmZQRUotdXcybWRVQXZNenFLSjIxU3l4NGtrWENNM2REdFdsTEltTkdXRTBmUGZNTGZINlg5OXJ3YzJhOENKMmhPRXQ?oc=5"
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "sent_at": "06:32",
   "news": [
